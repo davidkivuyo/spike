@@ -1,0 +1,340 @@
+{
+  "generated_at": "2026-12-08T09:26:31+00:00",
+  "sources": {
+    "duckduckgo": {
+      "url": "https://raw.githubusercontent.com/duckduckgo/tracker-blocklists/main/app/android-tds.json",
+      "licence": "CC BY-NC-SA 4.0",
+      "tracker_domains": 337,
+      "entities": 128,
+      "package_names": 407
+    },
+    "exodus": {
+      "url": "https://etip.exodus-privacy.eu.org/trackers/export",
+      "licence": "ODbL 1.0 (database)",
+      "trackers": 715,
+      "trackers_in_exodus": 432,
+      "trackers_with_network_signature": 308
+    }
+  },
+  "merged": {
+    "unique_domains": 987,
+    "blocked_domains": 922,
+    "ignored_domains": 64,
+    "allowlisted_domains": 14,
+    "unique_sdks": 715,
+    "domain_sources": {
+      "duckduckgo": 337,
+      "exodus": 689
+    },
+    "categories": {
+      "Analytics": 293,
+      "Advertisement": 219,
+      "Location": 93,
+      "Profiling": 86,
+      "Identification": 43,
+      "Crash reporting": 28
+    },
+    "top_owners_by_domain": [
+      [
+        "Google",
+        35
+      ],
+      [
+        "Inmobi",
+        20
+      ],
+      [
+        "Smart",
+        17
+      ],
+      [
+        "Mintegral",
+        16
+      ],
+      [
+        "AutoNavi / Amap",
+        15
+      ],
+      [
+        "Vungle",
+        15
+      ],
+      [
+        "Startapp",
+        13
+      ],
+      [
+        "ironSource",
+        13
+      ],
+      [
+        "Supersonic Ads",
+        13
+      ],
+      [
+        "Google AdMob",
+        12
+      ],
+      [
+        "Microsoft",
+        11
+      ],
+      [
+        "AdColony",
+        11
+      ],
+      [
+        "Fyber",
+        11
+      ],
+      [
+        "PubMatic",
+        11
+      ],
+      [
+        "Taboola",
+        10
+      ],
+      [
+        "Unity3d Ads",
+        10
+      ],
+      [
+        "Moat",
+        10
+      ],
+      [
+        "AppLovin",
+        8
+      ],
+      [
+        "Twitter",
+        8
+      ],
+      [
+        "Integral Ad Science",
+        8
+      ],
+      [
+        "Airpush",
+        8
+      ],
+      [
+        "Sino Weibo SDK",
+        8
+      ],
+      [
+        "AppsFlyer",
+        8
+      ],
+      [
+        "Amazon",
+        7
+      ],
+      [
+        "Verizon Media",
+        7
+      ],
+      [
+        "Anet channel library",
+        7
+      ],
+      [
+        "Tapjoy",
+        7
+      ],
+      [
+        "Persona.ly",
+        7
+      ],
+      [
+        "Index Exchange",
+        7
+      ],
+      [
+        "Foresee",
+        6
+      ]
+    ],
+    "top_companies_by_domain": [
+      [
+        "Google",
+        55
+      ],
+      [
+        "Alibaba / Umeng",
+        37
+      ],
+      [
+        "ironSource / Supersonic",
+        26
+      ],
+      [
+        "Fyber",
+        23
+      ],
+      [
+        "InMobi",
+        21
+      ],
+      [
+        "Vungle / Liftoff",
+        18
+      ],
+      [
+        "Microsoft",
+        17
+      ],
+      [
+        "Mintegral",
+        16
+      ],
+      [
+        "Smart",
+        15
+      ],
+      [
+        "Adobe",
+        14
+      ],
+      [
+        "Startapp",
+        13
+      ],
+      [
+        "Amazon",
+        12
+      ],
+      [
+        "Unity",
+        12
+      ],
+      [
+        "AppLovin",
+        11
+      ],
+      [
+        "AdColony",
+        11
+      ],
+      [
+        "PubMatic",
+        11
+      ],
+      [
+        "Yandex",
+        11
+      ],
+      [
+        "Tencent",
+        11
+      ],
+      [
+        "Taboola",
+        10
+      ],
+      [
+        "Magnite / Rubicon",
+        10
+      ],
+      [
+        "Moat",
+        10
+      ],
+      [
+        "Verizon / Yahoo",
+        9
+      ],
+      [
+        "Twitter / X",
+        8
+      ],
+      [
+        "Integral Ad Science",
+        8
+      ],
+      [
+        "The Trade Desk",
+        8
+      ],
+      [
+        "Airpush",
+        8
+      ],
+      [
+        "AppsFlyer",
+        8
+      ],
+      [
+        "Meta",
+        8
+      ],
+      [
+        "LiveRamp / Neustar",
+        7
+      ],
+      [
+        "Salesforce / Krux",
+        7
+      ]
+    ]
+  },
+  "allowlist": [
+    {
+      "domain": "alt1-mtalk.google.com",
+      "reason": "FCM MCS alternate host"
+    },
+    {
+      "domain": "alt2-mtalk.google.com",
+      "reason": "FCM MCS alternate host"
+    },
+    {
+      "domain": "alt3-mtalk.google.com",
+      "reason": "FCM MCS alternate host"
+    },
+    {
+      "domain": "alt4-mtalk.google.com",
+      "reason": "FCM MCS alternate host"
+    },
+    {
+      "domain": "alt5-mtalk.google.com",
+      "reason": "FCM MCS alternate host"
+    },
+    {
+      "domain": "alt6-mtalk.google.com",
+      "reason": "FCM MCS alternate host"
+    },
+    {
+      "domain": "alt7-mtalk.google.com",
+      "reason": "FCM MCS alternate host"
+    },
+    {
+      "domain": "alt8-mtalk.google.com",
+      "reason": "FCM MCS alternate host"
+    },
+    {
+      "domain": "android.clients.google.com",
+      "reason": "Legacy FCM/GCM MCS fallback endpoint used when mtalk is unreachable"
+    },
+    {
+      "domain": "fcm.googleapis.com",
+      "reason": "FCM HTTP v1 API endpoint"
+    },
+    {
+      "domain": "fcmregistrations.googleapis.com",
+      "reason": "FCM device registration / token refresh"
+    },
+    {
+      "domain": "firebaseinstallations.googleapis.com",
+      "reason": "Firebase Installations, used to scope FCM tokens"
+    },
+    {
+      "domain": "mtalk.google.com",
+      "reason": "Firebase Cloud Messaging MCS socket; push notifications use TCP 5228-5230 to this host"
+    },
+    {
+      "domain": "mtalk4.google.com",
+      "reason": "FCM MCS alternate host"
+    }
+  ]
+}

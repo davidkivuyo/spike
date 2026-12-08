@@ -1,0 +1,716 @@
+name,company,website,categories,domains,code_signature,network_signature
+360Dialog,360Dialog,https://www.360dialog.com,Advertisement;Analytics;Identification;Location;Profiling,,com.threesixtydialog.sdk.,
+39Geopla,39Geopla,https://www.39geopla.net/,Advertisement;Analytics;Location,,com.geopla.,
+3bitter Beacon,3bitter Beacon,https://3bitter.com/,Advertisement;Analytics,,com.threebitter.sdk.,
+7Moor SDK,7Moor SDK,https://developer.7moor.com/Android_sdk_2/,Analytics;Identification,,com.m7.imkfsdk.|com.moor.imkf.,
+Aarki,Aarki,https://www.aarki.com,Advertisement;Analytics;Identification;Profiling,,com.aarki,
+ABTasty,ABTasty,https://www.abtasty.com,Analytics,abtasty.com,com.abtasty,abtasty\.com
+AccountKit,Meta,https://www.accountkit.com/,Identification,graph.accountkit.com,com.facebook.accountkit,graph\.accountkit\.com
+ACRA,ACRA,https://www.acra.ch/,Crash reporting,,org.acra.|ch.acra.,
+Acrarium,Acrarium,https://github.com/F43nd1r/Acrarium,Crash reporting,,com.faendir.acra.,
+ACRCloud,ACRCloud,https://acrcloud.com/,Analytics,acrcloud.com;hb-minify-juc1ugur1qwqqqo4.stackpathdns.com,com.acrcloud,acrcloud.com|hb-minify-juc1ugur1qwqqqo4.stackpathdns.com
+ActMobile,ActMobile,https://www.actmobile.com/,Identification,,com.actmobile,
+Actv8me,Actv8me,https://www.actv8me.com/,Advertisement;Identification;Location;Profiling,actv8technologies.com,me.actv8,actv8technologies\.com
+Acuant,Acuant,https://www.acuantcorp.com,Profiling,frm.acuant.net;medicscan.acuant.net;services.assureid.net,com.acuant.acuantcamera,frm\.acuant\.net|medicscan\.acuant\.net|services\.assureid\.net
+Ad Generation,Ad Generation,https://supership.jp/business/adgeneration/,Advertisement,,com.socdm.d.adgeneration.,
+AD(X),AD(X),https://adxcorp.kr/,Advertisement,,com.adxcorp.ads|com.adxcorp.nativead,
+Ad2,Ad2,https://www.ad2iction.com/,Advertisement,,com.ad2iction.,
+Ad4Game,Ad4Game,https://ad4game.com,Advertisement,ad4game.com,com.a4gpublisher.,ad4game\.com
+Ad4Screen,Ad4Screen,http://www.ad4screen.com,Advertisement,a4.tl;accengage.com;ad4push.com;ad4screen.com,com.ad4screen.sdk,a4\.tl|accengage\.com|ad4push\.com|ad4screen\.com
+AdAdapted,AdAdapted,https://www.adadapted.com,Advertisement;Analytics,ads.adadapted.com,com.adadapted.android.sdk.,ads\.adadapted\.com
+adboost,adboost,https://www.adboost.sk/,,,.com.ew.sdk.adboost,
+Adbrix,Adbrix,http://ad-brix.com/,Analytics;Profiling,ad-brix.com,com.igaworks.adbrix,ad-brix\.com
+AdBuddiz,AdBuddiz,http://www.adbuddiz.com/abuse?hl=fr,Advertisement,sdk.adbuddiz.com,com.purplebrain.adbuddiz.sdk.,sdk\.adbuddiz\.com
+Adcash,Adcash,https://adcash.com,Advertisement,,com.adcash.mobileads.,
+Adcenix,Adcenix,http://adcenix.com,Advertisement,,com.adcenix.,
+Adchina,Adchina,http://adchina.io,Advertisement,,com.adchina.android,
+AdColony,AdColony,http://adcolony.com/,Advertisement,adc3-launch.adcolony.com;adcolony.com;ads30.adcolony.com;androidads20.adcolony.com;androidads21.adcolony.com;androidads23.adcolony.com;events3alt.adcolony.com;wd.adcolony.com,com.adcolony.|com.jirbo.adcolony.,adc3-launch\.adcolony\.com|adcolony\.com|ads30\.adcolony\.com|androidads20\.adcolony\.com|androidads21\.adcolony\.com|androidads23\.adcolony\.com|events3alt\.adcolony\.com|wd\.adcolony\.com
+Add Apt Tr,Add Apt Tr,https://www.addapptr.com,,aatkit.com,com.intentsoftware.addapptr.,aatkit\.com
+AdFalcon,AdFalcon,http://adfalcon.com,Advertisement,,com.noqoush.adfalcon.android.sdk,
+AdFit (Daum),AdFit (Daum),https://www.daum.net,,analytics.ad.daum.net;statistics.videofarm.daum.net,com.kakao.adfit.,analytics\.ad\.daum\.net|statistics\.videofarm\.daum\.net
+Adflake,Adflake,http://www.made-apps.com/,,api.adflake.com;metrics.adflake.com,com.adflake,api\.adflake\.com|metrics\.adflake\.com
+AdFlex,AdFlex,https://adflex.asia,Advertisement,,mobi.mclick.ad.,
+Adform,Adform,https://site.adform.com,,adform.com;adformdsp.net;adx.adform.net;files.adform.net;track.adform.net,com.adform.sdk.,adform\.com|adformdsp\.net|adx\.adform\.net|files\.adform\.net|track\.adform\.net
+Adfurikun,Adfurikun,https://adfurikun.jp/adfurikun/,Advertisement,adfurikun.jp;ginf.adfurikun.jp,jp.tjkapp.adfurikunsdk.|com.glossomads.sdk.,adfurikun\.jp|ginf\.adfurikun\.jp
+AdGateMedia,AdGateMedia,https://adgatemedia.com/,Advertisement,,com.adgatemedia.,
+AdGem,AdGem,https://adgem.com/,Advertisement,,com.adgem.android.,
+Adincube,Adincube,https://www.adincube.com/,,sdk.adincube.com,com.adincube.sdk.,sdk\.adincube\.com
+Adjoe,Adjoe,https://adjoe.io/,Advertisement,,io.adjoe.sdk.|io.adjoe.protection.,
+Adjust,Adjust,https://www.adjust.com/,Analytics,adj.st;adjust.com;go.link,com.adjust.sdk.|com.adjust.android.sdk.,adj\.st|adjust\.com|go\.link
+Adjust Unbotify,Adjust,https://www.adjust.com/product/unbotify/,Analytics,,com.unbotify.mobile.sdk.,
+ADLIB,ADLIB,https://adlibr.com,,adlibr.com,com.mocoplex.adlib.,adlibr\.com
+AdLocus,AdLocus,https://adlocus.com,Advertisement;Identification;Location;Profiling,,com.adlocus.,
+ADman Media,ADman Media,https://admanmedia.com/,Advertisement,,com.admanmedia.,
+AdMarvel,AdMarvel,https://www.crunchbase.com/organization/admarvel,Advertisement,,com.admarvel.,
+Admitad,Admitad,https://www.admitad.com,Advertisement,admitad.com,ru.tachos.admitadstatisticsdk,.*\.admitad.com
+Admixer,Admixer,http://admixer.co.kr/,Advertisement,admixer.co.kr;admixer.net,com.admixer|net.admixer.sdk,admixer\.co\.kr|admixer\.net
+Admost,Admost,https://admost.com/,Advertisement,cdn-api.admost.com;go.admost.com;med-api.admost.com,admost.sdk.|admost.adserver.,cdn\-api\.admost\.com|go\.admost\.com|med\-api\.admost\.com
+AdMuing,AdMuing,https://github.com/admuing,Advertisement,,com.admuing.danmaku.,
+Adobe Experience Cloud,Adobe,https://www.adobe.com/experience-cloud.html,,,com.adobe.marketing.mobile,
+ADOP,ADOP,http://adop.cc/,Advertisement,,com.adop.sdk.,
+Adot,Adot,https://we-are-adot.com/,,sdk.adotmob.com;sync.adotmob.com;tracker.adotmob.com,com.adotmob,sdk\.adotmob\.com|sync\.adotmob\.com|tracker\.adotmob\.com
+adPOPcorn,adPOPcorn,https://adpopcorn.com/,Advertisement,,com.igaworks.adpopcorn|com.igaworks.ssp.,
+Adscend Media,Adscend Media,http://adscendmedia.com/,Advertisement,,com.adscendmedia.sdk.|.AdscendFiles.AdscendOffersActivity,
+AdsWizz,AdsWizz,http://www.adswizz.com/,,adswizz.com;cdn.adswizz.com.edgesuite.net,.adswizz.,adswizz\.com|cdn\.adswizz.com\.edgesuite\.net
+AdTech,AdTech,https://www.ad-tech.vn/en/sdk/,Advertisement,,com.adtech.adtechmobile,
+AdTheorent,AdTheorent,https://adtheorent.com,Analytics;Location;Profiling,adtheorent.com;bm.adentifi.com;rtb.adentifi.com,com.adtheorent.,adtheorent\.com|bm\.adentifi\.com|rtb\.adentifi\.com
+AdTiming,AdTiming,https://www.adtiming.com/,Advertisement,,com.aiming.mdt.|com.adtiming.,
+AdTrial,AdTrial,https://adtrial.com/,Advertisement,,com.adtrial.sdk.,
+Advangelists,Advangelists,https://advangelists.com/,Advertisement;Analytics,,com.advangelists.,
+AdView,AdView,https://www.adview.com/,Advertisement,,com.kuaiyou.loader.,
+AdWhirl (AdMob),Google,http://www.adwhirl.com,,,com.adwhirl.,
+AerServ,AerServ,https://www.aerserv.com/,Advertisement,ads.aerserv.com;debug.aerserv.com,com.aerserv.sdk.,ads\.aerserv\.com|debug\.aerserv\.com
+Agoop,Agoop,https://www.agoop.co.jp/,Analytics;Location,,jp.co.agoop.,
+Agora Analytics,Agora Analytics,https://www.agora.io/en/products/agora-analytics/,Analytics,,io.agora.rtc.|io.agora.utils.,
+Ai.type *Malverting related,Ai.type *Malverting related,https://lab.secure-d.io/com-aitype-android/,Advertisement;Identification;Profiling,,com.aitype.android|com.holly.marge|com.bear.data|com.mb.num,
+AIHelp,AIHelp,https://docs.aihelp.net/,,,com.ljoy.chatbot.|com.aihelp.alice.,
+Airbridge,Airbridge,https://airbridge.io/,Analytics;Location,,io.airbridge.,
+Airpush,Airpush,https://airpush.com/,Advertisement,api.airpush.com;apidm.airpush.com;apistaging.airpush.com;apportal.airpush.com;appwall.api.airpush.com;beta.airpush.com;cdnap.airpush.com;m.airpush.com,com.airpush.,api\.airpush\.com|apidm\.airpush\.com|apistaging\.airpush\.com|apportal\.airpush\.com|appwall\.api\.airpush\.com|beta\.airpush\.com|cdnap\.airpush\.com|m\.airpush\.com
+Akamai MAP,Akamai MAP,https://www.akamai.com/,Analytics,,com.akamai.android.sdk.AkaMap,
+Algorix,Algorix,https://doc.svr-algorix.com/,Advertisement;Profiling,,com.anythink.|com.alxad.|anythink.,
+Alibaba analytics,Alibaba / Umeng,https://www.alibaba.com/,Analytics,,com.alibaba.analytics.|com.aliexpress.module.imsdk.|com.aliexpress.module.traffic.DDLAccsService|com.aliexpress.module.ugc.adapter.powermsg.PowermsgAccsReceiveService|com.aliexpress.sky.user.service.SkyAccsService|com.taobao.artc.accs.|com.taobao.orange.accssupport.|com.taobao.sophix.,
+Alibaba Cloud Messaging,Alibaba / Umeng,https://www.alibabacloud.com/product/message-service,,aliyuncs.com,com.alibaba.sdk.android.mns,mns\..*\.aliyuncs\.com
+Alibaba HTTPDNS,Alibaba / Umeng,https://cn.aliyun.com/product/httpdns,,httpdns-sc.aliyuncs.com,com.alibaba.sdk.android.httpdns,httpdns-sc\.aliyuncs\.com|203\.107\.1\.97|203\.107\.1\.100|203\.107\.1\.1
+Alibaba UserTrack Device IDentity (UTDID),Alibaba / Umeng,https://alibabatech.medium.com/does-your-mobile-say-a-lot-about-you-it-should-and-heres-why-a70b63bf95eb,,,com.ta.utdid2,
+Alimama (formerly AdsMogo),Alibaba / Umeng,https://www.alimama.com/,Advertisement,,com.adsmogo.|com.alimama.,\.alimama\.|\.adsmogo\.
+Alipay SDK,Alipay SDK,https://global.alipay.com/docs/ac/alipaysdks/sdks,,,com.alipay.sdk.,
+Alohalytics,Alohalytics,https://github.com/biodranik/Alohalytics,Analytics,,org.alohalytics.,
+Alooma,Alooma,https://www.alooma.com,Analytics,inputs.alooma.com,com.github.aloomaio.androidsdk,inputs\.alooma\.com
+Alphonso,Alphonso,http://alphonso.tv,Analytics,api.alphonso.tv;prov.alphonso.tv,tv.alphonso.service,api\.alphonso\.tv|prov\.alphonso\.tv
+Altamob,Altamob,https://www.altamob.com/en/index.html,Advertisement,api.altamob.com,com.altamob.sdk,api\.altamob\.com
+AltBeacon,AltBeacon,https://altbeacon.org,,altbeacon.org,org.altbeacon.beacon.|com.altbeacon.beacon.|org.altbeacon.bluetooth.,data.\altbeacon\.org
+Amazon Advertisement,Amazon,https://developer.amazon.com/public/apis/earn/mobile-ads/docs/quick-start,,,com.amazon.device.ads,
+Amazon Analytics (Amazon insights),Amazon,https://developer.amazon.com/docs/apps-and-games/sdk-downloads.html,Analytics,mobileanalytics.us-east-1.amazonaws.com,com.amazon.insights|com.amazonaws.mobileconnectors.pinpoint.analytics.|com.amazonaws.mobileconnectors.amazonmobileanalytics,mobileanalytics\.us-east-1\.amazonaws\.com
+Amazon GameCircle,Amazon,https://www.developer.amazon.com/gamecircle,Analytics;Identification,,,
+Amazon Mobile Analytics (Amplify),Amazon,https://aws.amazon.com/amplify/,Analytics,,com.amplifyframework.analytics.,
+Amazon Mobile Associates,Amazon,https://developer.amazon.com/mobile-associates,,,com.amazon.device.associates,
+Amber Weather Ad SDK,Amber Weather Ad SDK,https://amberweather.com/,Advertisement,,com.amberweather.sdk.amberadsdk.,
+AMoAd,AMoAd,https://www.amoad.com,,,com.amoad.,
+Amobee,Amobee,https://amobee.com,,amobee.com,com.amobee.,amobee\.com
+Amplitude,Amplitude,http://www.amplitude.com,Analytics;Profiling,amplitude.com;api.amplitude.com,com.amplitude.,amplitude\.com|api\.amplitude\.com
+Anagog,Anagog,https://anagog.com,Analytics;Location,,com.anagog.jedai,
+Analytics by NPAW (Youbora Suite),Analytics by NPAW (Youbora Suite),https://nicepeopleatwork.com/,Analytics;Location;Profiling,,com.npaw.youbora.,
+Anet channel library,Alibaba / Umeng,https://help.aliyun.com/document_detail/87884.html,Crash reporting;Identification;Profiling,amdc.m.taobao.com;amdc.taobao.net;amdc.wapa.taobao.com;dorangesource.alicdn.com;guide-acs.m.taobao.com;gw.alicdn.com;ossgw.alicdn.com,anet.channel,amdc\.m\.taobao\.com|amdc\.wapa\.taobao\.com|amdc\.taobao\.net|dorangesource\.alicdn\.com|guide-acs\.m\.taobao\.com|gw\.alicdn\.com|ossgw\.alicdn\.com
+Anvato (A Google Company),Google,https://cloud.google.com/solutions/media-entertainment/?a=2,Advertisement;Analytics;Identification;Location;Profiling,anvato.net,com.anvato.androidsdk.,.*\.anvato\.net
+AnySDK,AnySDK,http://www.anysdk.com/,Advertisement;Analytics,,com.anysdk.framework.AnalyticsWrapper|com.anysdk.framework.AdsWrapper,
+Anzu,Anzu,https://www.anzu.io/,Advertisement,,com.anzu.sdk.,
+Aotter,Aotter,https://aotter.net,,aotter.net,,aotter\.net
+APICloud,APICloud,https://www.apicloud.com/,,,com.apicloud.,
+APM Insight,APM Insight,https://www.manageengine.com/products/applications_manager/help/java-transaction-monitoring.html,Analytics,,com.apm.insight,
+App Samurai,App Samurai,https://appsamurai.com/,Advertisement,,com.appsamurai.,
+AppAnalytics,AppAnalytics,http://appanalytics.io/,Analytics,,io.appanalytics.sdk,
+AppBrain,AppBrain,https://www.appbrain.com/info/help/sdk/index.html,,sdk.appbrain.com,com.appbrain.,sdk\.appbrain\.com
+Appcelerator Analytics,Appcelerator Analytics,https://www.appcelerator.com,Analytics,appcelerator.com;appcelerator.net,com.appcelerator.aps.|org.appcelerator.titanium.analytics,appcelerator\.com|appcelerator\.net
+AppConsent CMP,AppConsent CMP,https://sfbx.gitbook.io/appconsent/,,,com.sfbx.appconsent.,
+Appdynamics,Appdynamics,https://www.appdynamics.com/,Analytics;Profiling,appdynamics.com;eum-appdynamics.com,com.appdynamics.,eum-appdynamics\.com|appdynamics\.com
+Appenda,Appenda,http://www.appenda.com,,,com.appenda.,
+Apperhand,Apperhand,https://unknown-website.unknown,,,com.apperhand.device.,
+appgeneration,appgeneration,http://www.appgeneration.com/,,,com.appgeneration.ituner.ad,
+Appirits,Appirits,https://appirits.com/,Advertisement;Analytics,,com.appirits.pusher.,
+Applause,Applause,http://www.applause.com,Analytics;Crash reporting,,com.applause.android.,
+Applift,Applift,https://applift.com/,Advertisement;Analytics,,com.hf.appliftsdk.,
+AppLink.io,AppLink.io,https://support.applink.io/hc/en-us/articles/360021172012-Getting-Started-with-the-React-Native-SDK,,,io.applink.applinkio.AppLinkIO|com.applink.security.,
+AppLovin (MAX and SparkLabs),AppLovin,https://www.applovin.com/,Advertisement;Analytics;Identification;Profiling,applovin.com;applvn.com,com.applovin,applovin\.com|applvn\.com
+AppMetrica,Yandex,https://tech.yandex.com/metrica-mobile-sdk/,,analytics.mobile.yandex.net;appmetrica.yandex.com;banners-slb.mobile.yandex.net;banners.mobile.yandex.net;mc.yandex.ru;report.appmetrica.yandex.net;startup.mobile.yandex.net,com.yandex.metrica.,analytics\.mobile\.yandex\.net|appmetrica\.yandex\.com|banners-slb\.mobile\.yandex\.net|banners\.mobile\.yandex\.net|mc\.yandex\.ru|report\.appmetrica\.yandex\.net|startup\.mobile\.yandex\.net
+AppMonet,AppMonet,http://appmonet.com,,,com.monet.,
+Appnext,Appnext,https://www.appnext.com/,,appnext.com,com.appnext.sdk,appnext.com
+AppNexus,Microsoft,https://www.appnexus.com/,,247realmedia.com;adnxs.com;appnexus.com;appnexus.net,com.appnexus.opensdk.,247realmedia\.com|adnxs\.com|appnexus\.com|appnexus\.net
+Appodeal,Appodeal,https://www.appodeal.com,,appodeal.com;appodealx.com,com.appodeal.ads.|com.appodealx.,appodeal\.com|appodealx\.com
+Appodeal Stack,Appodeal Stack,https://appodealstack.com/about/,Advertisement;Analytics,,com.explorestack.,
+AppOnboard (Enterprise + Studio),AppOnboard (Enterprise + Studio),https://apponboard.com/,Advertisement;Analytics;Location;Profiling,,,
+appPlant,appPlant,http://www.appplant.de/,,,de.appplant.,
+AppRight (by Gryphonet),AppRight (by Gryphonet),https://www.safedk.com/marketplace/sdks/gryphonet-gryphonet,Analytics,,com.gryphonet:appright,
+AppSee,AppSee,https://www.appsee.com/,Analytics;Identification;Profiling,api.appsee.com,com.appsee.,api\.appsee\.com
+AppsFlyer,AppsFlyer,http://AppsFlyer.com,Analytics,appsflyer.com,com.appsflyer.,appsflyer\.com
+AppsGeyser,AppsGeyser,https://appsgeyser.com/,Advertisement,,com.appsgeyser.sdk|com.appsgeyser.multiTabApp.VideoPlayerActivity,
+Apptentive,Apptentive,https://www.apptentive.com/,Analytics,api.apptentive.com,com.apptentive.,api\.apptentive\.com
+Apptimize,Apptimize,http://www.apptimize.com,Analytics,brahe.apptimize.com;md-a-c.apptimize.com;md-a-s.apptimize.com,com.apptimize.,brahe\.apptimize\.com|md-a-c\.apptimize\.com|md-a-s\.apptimize\.com
+appTV,appTV,https://www.apptv.com/apptv-android-sdk,Advertisement,,com.apptv.android.,
+AppVador,AppVador,http://www.appvador.com/,Advertisement,,com.appvador.ads.,
+AppZilo,AppZilo,https://www.appzilo.com/,Advertisement,,com.appzilo.sdk.,
+Apsalar,Singular,https://singular.net,Advertisement;Analytics;Profiling,e-ssl.apsalar.com;e.apsalar.com,com.apsalar.sdk.,e-ssl\.apsalar\.com|e\.apsalar\.com
+Apteligent by VMWare (formerly Crittercism),Apteligent by VMWare (formerly Crittercism),http://www.apteligent.com,,api.crittercism.com;appload.ingest.crittercism.com;txn.ingest.crittercism.com,com.crittercism.app.Crittercism,api\.crittercism\.com|appload\.ingest\.crittercism\.com|txn\.ingest\.crittercism\.com
+Areametrics,Areametrics,https://areametrics.com/,Analytics,areametrics.com,com.areametrics.areametricssdk|com.areametrics.nosdkandroid,areametrics\.com
+Askingpoint,Askingpoint,https://www.askingpoint.com/blog/document/add-sdk-to-project,,,com.askingpoint.,
+ATInternet,ATInternet,https://www.atinternet.com/en/,Analytics,ati-host.net,com.atinternet.,ati-host\.net
+Audience Studio (Krux),Salesforce / Krux,https://www.salesforce.com/products/marketing-cloud/data-management/?mc=DMP,Analytics;Profiling,krxd.net,com.krux.androidsdk,krxd\.net
+Auditude,Adobe,https://www.adobe.com/privacy/policies/auditude.html,,auditude.com,com.auditude.ads,auditude\.com
+AutoNavi / Amap,Google,https://mobile.amap.com/,Location,abroad.apilocate.amap.com;apiinit.amap.com;apilocate.amap.com;cgicol.amap.com;google.cn;grid.amap.com;is.autonavi.com;lbs.amap.com;logs.amap.com;m5.amap.com;restapi.amap.com;tm.amap.com;wap.amap.com;wb.amap.com;yuntuapi.amap.com,com.amap.api,grid\.amap\.com|tm\.amap\.com|mst[0-9]*\.is\.autonavi\.com|mt[0-9]*\.google\.cn|abroad\.apilocate\.amap\.com|apilocate\.amap\.com|restapi\.amap\.com|yuntuapi\.amap\.com|m5\.amap\.com|wb\.amap\.com|wb\.amap\.com|wb\.amap\.com|wb\.amap\.com|apiinit\.amap\.com|restapi\.amap\.com|logs\.amap\.com|cgicol\.amap\.com|lbs\.amap\.com|wap\.amap\.com
+Avazu aNative,Avazu aNative,http://avazuinc.com,Advertisement;Analytics,avazutracking.net,az.nativead.|com.avazu.tracking.,avazutracking\.net
+AWS Kinesis,Amazon,https://github.com/aws-amplify/aws-sdk-android,,,com.amazonaws.metrics.|com.amazonaws.util.AWSRequestMetrics.,
+Axonix,Axonix,http://axonix.com/,,ads.mobclix.com;axonix.com;data.mobclix.com;mobclix.com;s.mobclix.com,com.axonix.android.sdk|com.mobclix.android.sdk,ads\.mobclix\.com|axonix\.com|data\.mobclix\.com|mobclix\.com|s\.mobclix\.com
+ayeT-Studios,ayeT-Studios,https://www.ayetstudios.com,Advertisement,,com.ayetstudios.publishersdk.,
+B4A,B4A,https://www.b4x.com/,,,,
+Babator,Babator,https://www.babator.com/,Analytics;Profiling,,com.babator.babatorui.,
+"Babel Street (Babel X, Locate X, Babel Box)","Babel Street (Babel X, Locate X, Babel Box)",https://www.babelstreet.com/,Analytics;Identification;Location;Profiling,,,
+Backelite,Backelite,https://www.backelite.com/,Analytics,backelite.com,com.backelite.android.|com.backelite.bkdroid.,backelite\.com
+Backendless,Backendless,https://backendless.com/docs/android/quick_start_guide.html,,,com.backendless.,
+Backtrace,Backtrace,https://backtrace.io,Crash reporting,backtrace.io,com.github.backtrace-labs.|backtraceio.library.,backtrace\.io
+Baidu APPX,Baidu,https://app.baidu.com/,,,com.baidu.appx,
+Baidu Crash Reporter,Baidu,https://www.baidu.com/,,,com.baidu.crashpad.|com.baidu.xenv.,
+Baidu Location,Baidu,https://developer.baidu.com/,,,com.baidu.location,
+Baidu Map,Baidu,http://lbsyun.baidu.com/,,,com.baidu.mapapi,
+Baidu Maps,Baidu,https://map.baidu.com,,map.baidu.com,com.baidu.BaiduMap,map\.baidu\.com
+Baidu Mobile Ads,Baidu,https://developer.baidu.com/,,,com.baidu.mobads,
+Baidu Mobile Stat,Baidu,https://developer.baidu.com/,Analytics,,com.baidu.mobstat,
+Baidu Navigation,Baidu,http://lbsyun.baidu.com/index.php?title=android-navsdk,,,com.baidu.navi,
+Batch,Batch,https://batch.com,Analytics;Profiling,batch.com,com.batch.android.,batch\.com
+Bazaarvoice,Bazaarvoice,https://www.bazaarvoice.com/,Analytics;Location,,com.bazaarvoice.bvandroidsdk,
+BeaconBank,BeaconBank,https://www.beaconbank.jp/signups,Analytics;Location,,jp.beaconbank.,
+BeaconsInSpace (Fysical),BeaconsInSpace (Fysical),https://beaconsinspace.com,Location,,com.beaconsinspace.android.beacon.detector.,
+beaconstac/NearBee (MobStac Inc.),beaconstac/NearBee (MobStac Inc.),https://www.beaconstac.com,Analytics,,co.nearbee,
+Beemray,Beemray,https://www.beemray.com,Advertisement;Location;Profiling,,com.beemray.,
+Beintoo,Beintoo,https://beintoo.com/,Advertisement;Analytics;Location;Profiling,,com.beintoo.nucleon,
+BidMachine,BidMachine,https://bidmachine.io/,Advertisement,,io.bidmachine.,
+Bigo,Bigo,https://www.bigoads.com/,Advertisement,,sg.bigo.ads,
+BitLabs,BitLabs,https://bitlabs.ai/,Advertisement,,ai.bitlabs.sdk.,
+Bitly,Bitly,https://bitly.com/,,,com.bitly.Bitly,
+Blesh,Blesh,https://www.blesh.com/,Location,,com.blesh.sdk.,
+Bluecats,Bluecats,https://www.bluecats.com/,Location,,com.bluecats.sdk,
+BlueConic,BlueConic,https://www.blueconic.com,Analytics,,com.blueconic,
+BlueKai (acquired by Oracle),Oracle,http://bluekai.com/registry/,Analytics,stags.bluekai.com;tags.bluekai.com,com.bluekai.sdk.,stags\.bluekai\.com|tags\.bluekai\.com
+Bolts,Bolts,https://github.com/BoltsFramework/Bolts-Android,Analytics,,com.parse.bolts,
+Braintree,Braintree,https://developer.paypal.com/braintree/docs/,,,com.braintreepayments.api,
+Branch,Branch,https://branch.io/,Analytics,api.branch.io,io.branch.,api\.branch\.io
+Brandio,Brandio,https://brandio.io/,Advertisement,,com.brandio.ads,
+Braze (formerly Appboy),Braze,https://www.braze.com,Advertisement;Analytics;Location,appboy.com,com.appboy,appboy\.com
+Brightcove,Brightcove,https://www.brightcove.com,,metrics.brightcove.com,com.brightcove,metrics\.brightcove\.com
+buddybuild,buddybuild,https://www.buddybuild.com/,Crash reporting,,,
+BugClipper,BugClipper,https://bugclipper.com/sdk-doc/android,,,com.bugclipper.android.,
+Bugfender,Bugfender,https://bugfender.com/,Analytics;Crash reporting,,com.bugfender.sdk.,
+Buglife,Buglife,https://buglife.com/docs/android,,,com.buglife.sdk.,
+Bugly,Tencent,https://bugly.qq.com/v2/,,bugly.qq.com,com.tencent.bugly.,bugly\.qq\.com
+Bugsee,Bugsee,https://www.bugsee.com/,Crash reporting,,com.bugsee.library.Bugsee,
+BugSense,BugSense,http://www.bugsense.com/,Crash reporting,,com.bugsense.trace.,
+Bugsnag,Bugsnag,https://www.bugsnag.com/,Crash reporting,,com.bugsnag.,
+Buildbox (AppOnboard),Buildbox (AppOnboard),https://www.buildbox.com/,Advertisement,,,
+Button,Button,https://www.usebutton.com,Analytics;Identification;Profiling,usebutton.com,com.usebutton.sdk.,\.usebutton.com
+BuzzAd Benefit,BuzzAd Benefit,https://buzzvil.atlassian.net/wiki/spaces/BDG/pages/486834313/BuzzAd-Benefit+Android+SDK,Advertisement,,com.buzzvil.,
+Byyd (Adfonic),Byyd (Adfonic),https://byyd.me,,,com.adfonic.,
+CallDorado,CallDorado,http://calldorado.com,Advertisement,,com.calldorado.android,
+CaramelAds,CaramelAds,http://caramelads.com/,Advertisement,,com.caramelads.,
+Carnival,Carnival,http://carnival.io/,Analytics,devices.carnivalmobile.com,com.carnival.sdk|com.carnivalmobile,devices\.carnivalmobile\.com
+Carto (formerly Nutiteq),Carto (formerly Nutiteq),https://carto.com,Advertisement;Location,,com.nutiteq|com.carto,
+Cauly,Cauly,https://www.cauly.net,Advertisement,ad.cauly.co.kr,com.fsn.cauly|com.trid.tridad|com.cauly.android.ad.,ad\.cauly\.co\.kr
+Cedexis Radar,Cedexis Radar,https://www.cedexis.com/,Location,cedexis-radar.net;cedexis.com;radar.cedexis.com,com.cedexis,cedexis\-radar\.net|cedexis\.com|radar\.cedexis\.com
+Chartbeat,Chartbeat,https://chartbeat.com/,Analytics,chartbeat.com;chartbeat.net,com.chartbeat.androidsdk,.chartbeat\.com|.chartbeat\.net
+ChartBoost,Chartboost,https://answers.chartboost.com/en-us/,,chartboost.com,com.chartboost.sdk.,\.chartboost\.com
+Cheetah Ads,Cheetah Ads,https://www.cmcm.com/,,cmcm.com,com.cmcm.,cmcm\.com
+Cifrasoft,Cifrasoft,http://cifrasoft.com,Advertisement;Identification;Location,tele.fm,com.cifrasoft.,\.tele\.fm
+CleanInsights,CleanInsights,https://github.com/cleaninsights/cleaninsights-android-sdk/blob/master/cleaninsights-piwik-sdk,Analytics,,io.cleaninsights.sdk.piwik.,
+ClearBlade,ClearBlade,https://www.clearblade.com,Analytics;Location;Profiling,,com.clearblade.platform.api.,
+CleverTap,CleverTap,https://clevertap.com/,Analytics;Location;Profiling,wzrkt.com,com.clevertap.,wzrkt\.com
+Cloudmobi,Cloudmobi,http://www.cloudmobi.net/,,api.cloudmobi.net;cloudmobi.net;logger.cloudmobi.net;vast.cloudmobi.net,com.cloudtech.,api\.cloudmobi\.net|cloudmobi\.net|logger\.cloudmobi\.net|vast\.cloudmobi\.net
+Colocator,Colocator,https://developers.colocator.net,Analytics,colocator.net,net.crowdconnected.androidcolocator,colocator\.net
+Complementics,Complementics,https://www.complementics.com/,Analytics;Location;Profiling,,,
+ComScore,ComScore,https://comscore.com/,Advertisement;Analytics,comscore.com,com.comscore.,comscore\.com
+Contentsquare,Contentsquare,https://contentsquare.com/,Analytics,,com.contentsquare.android.,
+Conversant,Conversant,https://www.conversantmedia.com,,conversantmedia.com,com.conversantmedia|com.greystripe.android.,conversantmedia\.com
+Conviva,Conviva,https://www.conviva.com/,,cws.conviva.com,com.conviva.,cws\.conviva\.com
+CoolaData,CoolaData,https://www.cooladata.com/,Analytics;Profiling,,com.cooladata.android.,
+Copilot,Copilot,https://www.copilot.cx/,Analytics,,com.copilot.analytics.,
+Coulus Coelib,Coulus Coelib,https://measurementsys.com/index.php#appdev,Advertisement,,coelib.c.couluslibrary,
+Countly,Countly,https://count.ly/,Analytics;Profiling,,ly.count.android.,
+CrashSDK,CrashSDK,https://github.com/SummerOak/CrashSDK,Crash reporting,,com.summer.crashsdk.,
+Criteo,Criteo,https://www.criteo.com/,,criteo.com,com.criteo.,criteo\.com
+Critic,Critic,https://github.com/inventivtools/inventiv-critic-android,Crash reporting,,io.inventiv.critic.android,
+CrowdTangle,CrowdTangle,https://www.crowdtangle.com/,,api.crowdtangle.com,,api\.crowdtangle\.com
+Crownpeak,Crownpeak,https://www.crownpeak.com/,,c.betrad.com,com.evidon.,c\.betrad\.com
+Cuebiq,Cuebiq,http://www.cuebiq.com/,Analytics;Location,cuebiq.com,com.cuebiq.cuebiqsdk.model.Collector|com.cuebiq.cuebiqsdk.receiver.CoverageReceiver,cuebiq\.com
+Custom Activity On Crash,Custom Activity On Crash,https://github.com/Ereza/CustomActivityOnCrash,Crash reporting,,cat.ereza.customactivityoncrash,
+DaoCheng(Thinkyeah),DaoCheng(Thinkyeah),https://www.thinkyeah.com/main,Advertisement;Analytics;Crash reporting,,com.thinkyeah.common.,
+Databox,Databox,https://github.com/databox/databox-java,,,com.databox.,
+Datadog,Datadog,https://www.datadoghq.com/,,mobile-http-intake.logs.datadoghq.com;public-trace-http-intake.logs.datadoghq.com;rum-http-intake.logs.datadoghq.com,com.datadoghq,rum-http-intake.logs.datadoghq.com|mobile-http-intake.logs.datadoghq.com|public-trace-http-intake.logs.datadoghq.com
+Dawin,Dawin,https://click.dawin.tv/poc/#/init,Advertisement,adotsolution.com;click.dawin.tv,com.incross.dawin,adotsolution\.com|click\.dawin\.tv
+DearOne(LocationValue),DearOne(LocationValue),https://www.dearone.io/,Advertisement;Location,,com.locationvalue.,
+DebugDrawer,DebugDrawer,https://github.com/palaima/DebugDrawer,,,io.palaima.debugdrawer.,
+deltaDNA,deltaDNA,https://deltadna.com/,Analytics,deltadna.net,com.deltadna,deltadna\.net
+Demdex,Adobe,https://www.adobe.com/data-analytics-cloud/audience-manager.html,Analytics,demdex.net,com.adobe.mobile.Analytics|com.adobe.mobile.Config.,demdex\.net
+deploygate,deploygate,https://deploygate.com/,Analytics,,com.deploygate.sdk.,
+devtodev,devtodev,https://www.devtodev.com/,Analytics;Profiling,,,
+Didomi,Didomi,https://www.didomi.io/,Analytics,,io.didomi.sdk.,
+Digital Union (shuzilm),Digital Union (shuzilm),https://www.shuzilm.cn/,Analytics,,cn.shuzilm.core.,
+Discord Telemetry,Discord Telemetry,https://discord.com/,Analytics,,com.discord.analytics,
+Display,Display,https://www.display.io/en/,,display.io,io.display.,display.io
+DOV-E,DOV-E,https://www.dov-e.com/,Advertisement,dov-e.com,com.dv.DVSDK,\.dov-e\.com
+Duapps,Duapps,http://ad.duapps.com/,,duapps.com,com.duapps.,duapps\.com
+Dynamic Yield,Dynamic Yield,https://www.dynamicyield.com,Analytics,adm.dynamicyield.com;api.dynamicyield.com;cdn.dynamicyield.com;px.dynamicyield.com;st.dynamicyield.com,com.dynamicyield.,adm\.dynamicyield\.com|api\.dynamicyield\.com|cdn\.dynamicyield\.com|px\.dynamicyield\.com|st\.dynamicyield\.com
+Dynatrace,Dynatrace,https://www.dynatrace.com,Analytics,dynatrace.com,com.dynatrace.android.app|com.dynatrace.agent|com.dynatrace.tools,\.dynatrace\.com
+Effective Measure (Narratiive),Effective Measure (Narratiive),https://www.narratiive.com/,,effectivemeasure.net,,.*\.effectivemeasure.net
+Ehawk,Ehawk,http://en.ehawk.com/,,ehawk.com,com.hawk,ehawk\.com
+Elephant Data,Elephant Data,https://www.elephantdata.net,Analytics;Profiling,,,
+Emarsys Engage,Emarsys Engage,https://emarsys.com/,Analytics;Profiling,emarsys.net,com.emarsys.core.,.emarsys.net
+Emarsys Predict,Emarsys Predict,https://help.emarsys.com/hc/categories/115000670425-Predict,,recommender.scarabresearch.com,com.emarsys.predict,recommender\.scarabresearch\.com
+Embrace,Embrace,https://embrace.io/,Analytics;Crash reporting,,io.embrace.android.embracesdk.,
+Enhance,Enhance,https://enhance.co,,app-config.enhance.co;data-location.enhance.co,co.enhance.Enhance,app-config\.enhance\.co|data-location\.enhance\.co
+Ensighten,Ensighten,https://www.ensighten.com,Analytics,nexus.ensighten.com,com.ensighten.,nexus\.ensighten\.com
+Epic games analytics,Epic games analytics,https://www.epicgames.com/,Analytics,,.services.analytics.AnalyticsProviderService|.services.analytics.HeartbeatJobService,
+Esri ArcGIS,Esri ArcGIS,https://www.arcgis.com/,Location,,com.esri.arcgisruntime.,
+Estimote,Estimote,https://estimote.com/,Analytics;Location,estimote.com,com.estimote.,.*\.estimote\.com
+Eulerian,Eulerian,https://www.eulerian.com/en/,Analytics,eulerian.com,com.eulerian.android.sdk,eulerian\.com
+EVRYTHNG,EVRYTHNG,https://evrythng.com,,mqtt.evrythng.com,com.evrythng,mqtt\.evrythng\.com
+ExactTarget,ExactTarget,http://help.exacttarget.com/en/technical_library/API_Overview/,Analytics,,com.exacttarget.,\.exacttarget\.
+Exelate (A Nielsen Company),Exelate (A Nielsen Company),http://www.exelate.com,,loadus.exelator.com,,loadus\.exelator\.com
+Exponea,Exponea,https://exponea.com,Analytics,api.infinario.com;sygic-api.infinario.com,com.infinario.android.infinariosdk.|com.exponea.sdk|com.sygic.aura.,api.infinario.com|sygic-api.infinario.com
+Eyewind,Eyewind,http://incolor.cc/en/privacy.html,,,com.ew.sdk.adboost.|.adboost.,
+F.O.X(appadforce),F.O.X(appadforce),https://docs.mobage.com/display/GLHOME,Advertisement;Analytics,,jp.appAdForce.android.,
+Facebook Ads,Meta,https://developers.facebook.com/docs/android,Advertisement,facebook.com,com.facebook.ads,\.facebook\.com
+Facebook Analytics,Meta,https://developers.facebook.com/docs/android,Analytics,facebook.com,com.facebook.appevents|com.facebook.marketing.|com.facebook.CampaignTrackingReceiver,\.facebook\.com
+Facebook Audience,Meta,https://developers.facebook.com/docs/android/,Analytics,facebook.com,com.facebook.audiencenetwork,\.facebook\.com
+Facebook Flipper,Meta,https://fbflipper.com,Analytics,,com.facebook.flipper,
+Facebook Login,Meta,https://developers.facebook.com/docs/android,Identification,facebook.com,com.facebook.login,\.facebook\.com
+Facebook Notifications,Meta,https://developers.facebook.com/docs/android,,facebook.com,com.facebook.notifications,\.facebook\.com
+Facebook Places,Meta,https://developers.facebook.com/docs/android,,facebook.com,com.facebook.places,\.facebook\.com
+Facebook Share,Meta,https://developers.facebook.com/docs/android,,facebook.com,com.facebook.share,\.facebook\.com
+Factual,Factual,https://www.factual.com,,api.factual.com,com.factual.engine|com.factual.Factual,api.factual.com
+FidZup,FidZup,https://www.fidzup.com,Analytics,,com.fidzup.,fidzup
+Fiksu,Fiksu,https://fiksu.com,,a.fiksu.com;sdk.fiksu.com,com.fiksu.asotracking,a\.fiksu\.com|sdk\.fiksu\.com
+fineapptech,fineapptech,http://fineapptech.com/,Advertisement,,com.fineapptech.fineadscreensdk.|com.fineapptech.finechubsdk.|com.mfine.sdk.capp.|com.fineapptech.finead.,
+fineboost,fineboost,http://www.yifants.cn/,Advertisement;Analytics,,com.fineboost.,
+Flatiron Media,Flatiron Media,http://flatironmedia.com,,,com.pontiflex.mobile.,
+Flowsense,Flowsense,https://flowsense.com.br/,Analytics;Location;Profiling,,com.flowsense.flowsensesdk.,
+FlowUp,FlowUp,https://github.com/flowupio/FlowUpAndroidSDK,,,io.flowup,
+FluctSDK,FluctSDK,https://voyagegroup.github.io/FluctSDK-Doc/#/,Advertisement,,jp.fluct.fluctsdk.,
+Flurry,Verizon / Yahoo,http://www.flurry.com,Advertisement;Analytics,flurry.com,com.flurry.,flurry\.com
+FLUZO,FLUZO,https://www.fluzo.com/,Analytics,,com.fluzo.sdk.,
+flymob,flymob,https://flymob.com/,,,com.flymob.sdk.,
+FollowAnalytics,FollowAnalytics,https://www.followanalytics.com,,sdk.follow-apps.com,com.followanalytics.,sdk\.follow-apps\.com
+Footmarks,Footmarks,https://www.footmarks.com,Location,,com.footmarks.footmarkssdkm2,
+Foresee,Foresee,https://www.foresee.com,Analytics,4seeresults.com;analytics.foresee.com;foresee.com;foreseeresults.com;i.4see.mobi;rec.replay.answerscloud.com,com.foresee.sdk.ForeSee,4seeresults\.com|analytics\.foresee\.com|foresee\.com|foreseeresults\.com|i\.4see\.mobi|rec\.replay\.answerscloud\.com
+FreeWheel,FreeWheel,http://freewheel.tv/,Advertisement,fwmrm.net,tv.freewheel.ad.,fwmrm\.net
+froger_mcs,froger_mcs,http://frogermcs.github.io/FrameMetrics-realtime-app-smoothness-tracking,,,com.frogermcs.activityframemetrics,
+fullstory,fullstory,https://www.fullstory.com/,Analytics,,com.fullstory.instrumentation.|com.fullstory.util.|com.fullstory.jni.|com.fullstory.FS|com.fullstory.rust.|com.fullstory.FSSessionData,
+Fyber,Fyber,https://www.fyber.com/,Advertisement,adproxy.fyber.com;appengage-video.fyber.com;banner.fyber.com;engine.fyber.com;interstitial.fyber.com;mbe-cdn.fyber.com;offer.fyber.com;service.fyber.com;tracker.fyber.com;video-interstitial-assets-cdn.fyber.com;video.fyber.com,com.fyber.,adproxy\.fyber\.com|appengage-video\.fyber\.com|banner\.fyber\.com|engine\.fyber\.com|interstitial\.fyber\.com|mbe-cdn\.fyber\.com|offer\.fyber\.com|service\.fyber\.com|tracker\.fyber\.com|video-interstitial-assets-cdn\.fyber\.com|video\.fyber\.com
+Fyber SponsorPay,Fyber,http://www.sponsorpay.com,,appengage-video.sponsorpay.com;cdn1.sponsorpay.com;cdn2.sponsorpay.com;cdn3.sponsorpay.com;cdn4.sponsorpay.com;engine.sponsorpay.com,com.sponsorpay,appengage-video\.sponsorpay\.com|cdn1\.sponsorpay\.com|cdn2\.sponsorpay\.com|cdn3\.sponsorpay\.com|cdn4\.sponsorpay\.com|engine\.sponsorpay\.com
+Gamania Beanfun,Gamania Beanfun,https://beanfun.com/,Advertisement,,com.gamania.beanfunsdk.,
+Game Sparks,Game Sparks,https://docs.gamesparks.com/sdk-center/android.html,,,com.gamesparks.sdk.,
+GameAnalytics,GameAnalytics,https://gameanalytics.com/features,Analytics;Profiling,,com.gameanalytics.sdk,
+Gameloft,Gameloft,https://www.gameloft.com/,Identification,,,gameloft/
+Gemius HeatMap,Gemius HeatMap,https://heatmap.gemius.com,,gemius.pl,com.gemius.sdk,gemius\.pl
+Geniee,Geniee,https://geniee.co.jp/,Advertisement,,jp.co.geniee.gnadsdk.,
+GeoUniq (Cloud4Win),GeoUniq (Cloud4Win),https://cloud4wi.com/,Analytics;Location,,com.geouniq.android.,
+GetCake (CAKE),GetCake (CAKE),https://getcake.com/,Analytics;Location;Profiling,,,
+Gimbal,Gimbal,https://gimbal.com/,,analytics-server.gimbal.com;api.gimbal.com;registration.gimbal.com;sdk-info.gimbal.com,com.gimbal.android,analytics-server\.gimbal\.com|api\.gimbal\.com|registration\.gimbal\.com|sdk-info\.gimbal\.com
+GIPHY Analytics,GIPHY Analytics,https://giphy.com/,Analytics,api.giphy.com;pingback.giphy.com,com.giphy.sdk.analytics|com.giphy.sdk.tracking,api\.giphy\.com|pingback\.giphy\.com
+Glassbox,Glassbox,https://glassboxdigital.com/,Analytics;Profiling,glassboxdigital.io,,.*\.glassboxdigital\.io
+Glispa Connect (Formerly Avocarrot),Glispa Connect (Formerly Avocarrot),https://www.glispa.com,,ads.glispa.com;avocarrot.com;exp.glispa.com;rtb.platform.glispa.com;templates.glispaconnect.com;trk.glispa.com,com.avocarrot.sdk,\.avocarrot\.com|ads\.glispa\.com|exp\.glispa\.com|rtb\.platform\.glispa\.com|templates\.glispaconnect\.com|trk\.glispa\.com
+Glympse,Glympse,https://glympse.com,Location,glympse.com,com.glympse.android.,\.glympse\.com
+GMobi - Go2Reach (General Mobile Corporation),GMobi - Go2Reach (General Mobile Corporation),http://www.generalmobi.com,Advertisement;Analytics,api.generalmobi.com,com.reach.ActionMonitor|com.reach.ActionService|com.reach.AdServiceManager|com.reach.IActivity|com.reach.IBackgroundManager|com.reach.IBackgroundService|com.reach.IBannerAd|com.reach.IConfigService|com.reach.IInterstitialAd|com.reach.INativeAd|com.reach.INativeReceiverProxy|com.reach.INativeServiceProxy|com.reach.IPushService|com.reach.IService|com.reach.ITrackService|com.reach.OverlayActivity|com.reach.PeerActivity|com.reach.widget,api\.generalmobi\.com
+GOM Factory AdPie,GOM Factory AdPie,http://www.gomfactory.com,Advertisement,,com.gomfactory.adpie.,
+Google AdMob,Google,https://admob.google.com,Advertisement,2mdn.net;ads.google.com;adservice.g.cn;adservice.google;dmtry.com;doubleclick.com;doubleclick.net;googleads.g.doubleclick.net;googleadservices.com;googlesyndication.com;mng-ads.com;mobileads.google.com,com.google.ads.|com.google.android.gms.ads.AdView|com.google.android.gms.ads.AdActivity|com.google.android.gms.ads.AdRequest|com.google.android.gms.ads.mediation|com.google.android.gms.ads.doubleclick|com.google.android.ads.|com.google.unity.ads.|com.google.android.gms.admob|com.google.firebase.firebase_ads.,2mdn\.net|dmtry\.com|doubleclick\.com|doubleclick\.net|mng-ads\.com|mobileads\.google\.com|ads\.google\.com|googlesyndication\.com|googleadservices\.com|googleads\.g\.doubleclick\.net|adservice\.google\..*|adservice\.g\.cn
+Google Ads,Google,https://developers.google.com/admob/android,,google.com,,\.google\.com
+Google Analytics,Google,http://www.google.com/analytics/,Analytics,google-analytics.com,com.google.android.apps.analytics.|com.google.android.gms.analytics.|com.google.analytics.,google-analytics\.com
+Google Analytics Plugin (Cordova),Google,https://analytics.withgoogle.com/,Analytics,,com.danielcwilson.plugins.analytics,
+Google Awareness,Google,https://developers.google.com/awareness/overview,,,,
+Google Cloud Audit,Google,https://cloud.google.com/logging/docs/audit/understanding-audit-logs,Analytics,cloudaudit.googleapis.com,com.google.cloud.audit,cloudaudit\.googleapis\.com
+Google CrashLytics,Google,http://crashlytics.com,Crash reporting,crashlytics.com,io.fabric.|com.crashlytics.|com.google.firebase.crashlytics|com.google.firebase.crash.|io.invertase.firebase.crashlytics.,crashlytics\.com
+Google DoubleClick,Google,https://www.doubleclickbygoogle.com/,,2mdn.net;dmtry.com;doubleclick.com;doubleclick.net;mng-ads.com,,2mdn\.net|dmtry\.com|doubleclick\.com|doubleclick\.net|mng-ads\.com
+Google Firebase Analytics,Google,https://firebase.google.com/,Analytics,firebase.com;firebaseinstallations.googleapis.com;firebaselogging-pa.googleapis.com,com.google.firebase.analytics.FirebaseAnalytics|com.google.android.gms.measurement.|com.google.firebase.firebase_analytics,firebase\.com|firebaselogging-pa\.googleapis\.com|firebaseinstallations\.googleapis\.com
+Google ML Kit,Google,https://developers.google.com/ml-kit,Identification,,com.google.mlkit,
+Google Play Billing Library / Service,Google,https://developer.android.com/google/play/billing,,,com.android.billingclient,
+Google Play Services,Google,https://play.google.com/store/apps/details?id=com.google.android.gms,,play.google.com,,play\.google\.com
+Google Tag Manager,Google,https://www.google.com/analytics/tag-manager/,Analytics,www-googletagmanager.l.google.com;www.googletagmanager.com;www.googletagservices.com,com.google.tagmanager|com.google.android.gms.tagmanager,www\.googletagmanager\.com|www\.googletagservices\.com|www-googletagmanager\.l\.google\.com
+GPA KOREA,GPA KOREA,http://gpakorea.com/,Advertisement,,com.gad.sdk.,
+GPShopper,GPShopper,https://www.crunchbase.com/organization/gpshopper,Analytics,sdk.gpshopper.com;sypi.gpshopper.com,com.gpshopper,sdk\.gpshopper\.com|sypi\.gpshopper\.com
+Grab Analytics,Grab Analytics,https://www.grab.com/sg/merchant/food/,Analytics;Profiling,,com.grab.grabidpartnersdk,
+Gravy Analytics,Gravy Analytics,https://gravyanalytics.com,Analytics;Location,api.findgravy.com;ws.findgravy.com,com.timerazor.gravysdk.,api\.findgravy\.com|ws\.findgravy\.com
+GreedyGame,GreedyGame,https://greedygame.com/advertiser/,Advertisement;Location;Profiling,,com.greedygame.legacy,
+GreenRobot,GreenRobot,https://greenrobot.com/about/,Advertisement,,com.greenrobot.,
+GroundTruth,GroundTruth,https://www.groundtruth.com,,,com.groundtruth.sdk,
+GrowingIO,GrowingIO,https://growing.io/,,,com.growingio.,
+Growth Push,Growth Push,https://growthpush.com/,Analytics,,com.growthpush.|com.growthbeat.,
+Heap,Heap,https://heap.io/,Analytics,heapanalytics.com,com.heapanalytics,heapanalytics.com
+HelpShift,HelpShift,https://www.helpshift.com,,helpshift.com,com.helpshift,helpshift\.com
+Herow,Herow,https://herow.io/,Analytics;Location;Profiling,,com.connecthings.herow,
+HeyTap,HeyTap,https://brand.heytap.com/en/index.html,Identification,,com.heytap.nearx.track|com.heytap.msp.,
+Heyzap (bought by Fyber),Fyber,https://www.heyzap.com,,ads.heyzap.com;fyc.heyzap.com;img-cloudflare-2.haizap.com;img-cloudflare.haizap.com;med.heyzap.com;x.heyzap.com,com.heyzap.sdk.ads.|com.heyzap.mediation.,ads\.heyzap\.com|fyc\.heyzap\.com|img-cloudflare-2\.haizap\.com|img-cloudflare\.haizap\.com|med\.heyzap\.com|x\.heyzap\.com
+HockeyApp,HockeyApp,http://hockeyapp.net,Crash reporting,hockeyapp.net,net.hockeyapp.,hockeyapp\.net
+Hotmob SDK,Hotmob SDK,https://www.hot-mob.com/hotmob-sdk/,Advertisement,,com.hotmob.sdk.,
+Houndify,Houndify,https://www.houndify.com/,Identification;Location,houndify.com,com.hound,houndify\.com
+Houseads,Houseads,https://github.com/ItzNotABug/HouseAds,Advertisement,,.houseads,
+Huawei Mobile Services (HMS) Core,Huawei,https://developer.huawei.com/consumer/en/hms,Advertisement;Analytics;Location,dbankcloud.cn;dbankcloud.com;dbankcloud.ru;hicloud.com,com.huawei.hms.analytics|com.huawei.hms.location|com.huawei.hms.plugin.analytics|com.huawei.hms.plugin.ads|com.huawei.updatesdk.|com.huawei.agconnect.|com.huawei.hms.support.api.push.|com.huawei.hms.flutter.analytics.,hicloud\.com|dbankcloud\.ru|dbankcloud\.cn|dbankcloud\.com
+Huq Sourcekit,Huq Sourcekit,https://huq.io/,Analytics;Location,,io.huq.sourcekit.,
+HyperTrack,Amazon,http://hypertrack.com,Location,api.hypertrack.com;hypertrack.amazonaws.com;trck.at,com.hypertrack|com.hypertracklive.|io.hypertrack,api\.hypertrack\.com|hypertrack\.amazonaws\.com|trck\.at
+HyprMX,HyprMX,https://www.hyprmx.com,Advertisement,hyprmx.com,com.hyprmx.android.sdk.,hyprmx\.com
+i-mobile,i-mobile,https://www2.i-mobile.co.jp/en/index.aspx,Advertisement,,jp.co.imobile.sdkads.android.,
+IAB Open Measurement,IAB Open Measurement,https://iabtechlab.com/,Advertisement;Identification,,com.iab.omid.library|com.prime31.util.IabHelperImpl|com.prime31.IAB.,
+IAC,IAC,https://iac.com,,,com.iac.notification.,
+IBM Digital Analytics,IBM Digital Analytics,https://www.ibm.com/customer-engagement/coremetrics-software,Analytics,data.de.coremetrics.com,com.digitalanalytics.,data\.de\.coremetrics\.com
+IBM Mobile Marketing (Acoustic),IBM Mobile Marketing (Acoustic),https://acoustic.co/,Advertisement;Analytics,sdk6.ibm.xtify.com,com.ibm.mce.sdk.|co.acoustic.mobile.push.sdk.|com.xtify.mce.sdk.|com.xtify.android.sdk.,sdk6\.ibm\.xtify\.com
+Igexin,Igexin,https://www.lookout.com/blog/igexin-malicious-sdk,Advertisement;Analytics;Identification,,com.igexin.sdk.,
+IGG.com,IGG.com,http://igg.com/,Advertisement;Analytics,,com.igg.android.ad.|com.igg.android.gamecenter.|com.igg.libs.|com.android.skyunion.ad.|com.android.skyunion.statistics.|com.skyunion.android.,
+In Loco,In Loco,https://inloco.com.br,,inlocomedia.com,com.inlocomedia.android,inlocomedia\.com
+InBrainSurveys SDK,InBrainSurveys SDK,https://www.inbrain.ai/,Advertisement;Analytics,,com.inbrain.sdk.,
+IndoorAtlas,IndoorAtlas,http://www.indooratlas.com/,Analytics;Location,ipsws.indooratlas.com,com.indooratlas.android.sdk,ipsws\.indooratlas\.com
+INFOnline,INFOnline,https://www.infonline.de,,de.ioam.de,de.infonline.,de\.ioam\.de
+InMarket,InMarket,https://inmarket.com/,,m2m-api.inmarket.com,com.inmarket,m2m-api\.inmarket\.com
+Inmobi,InMobi,http://inmobi.com,,c.w.inmobi.com;china.inmobi.com;config-ltvp.inmobi.com;config.inmobi.com;et.w.inmobi.com;i.l.inmobicdn.net;i.w.inmobi.com;inmobi.cn;inmobi.com;inmobi.info;inmobi.net;inmobi.us;inmobicdn.com;inmobicdn.net;inmobisdk-a.akamaihd.net;japan.inmobi.com;r.w.inmobi.com;sdkm.w.inmobi.com;sdktm.w.inmobi.com;w.inmobi.com,com.inmobi|in.inmobi.,c\.w\.inmobi\.com|china\.inmobi\.com|config-ltvp\.inmobi\.com|config\.inmobi\.com|et\.w\.inmobi\.com|i\.l\.inmobicdn\.net|i\.w\.inmobi\.com|inmobi\.cn|inmobi\.com|inmobi\.info|inmobi\.net|inmobi\.us|inmobicdn\.com|inmobicdn\.net|inmobisdk\-a\.akamaihd\.net|japan\.inmobi\.com|r\.w\.inmobi\.com|sdkm\.w\.inmobi\.com|sdktm\.w\.inmobi\.com|w\.inmobi\.com
+Inneractive,Inneractive,https://www.crunchbase.com/organization/inneractive,Advertisement,,com.inneractive.api.ads,
+Inrix,Inrix,http://inrix.com/,,inrix.com;inrix.io,com.inrix.sdk,inrix\.com|inrix\.io
+Insider,Insider,https://useinsider.com/,Analytics,,com.useinsider.insider,
+Instabug,Instabug,https://instabug.com/crash-reporting,Crash reporting,,com.instabug.,
+Instal,Instal,https://instal.com/,Advertisement;Analytics,,com.instal.mobileads.|com.instal.common|com.instal.mopub.|com.instal.nativeads|com.instal.discovery|com.instal.userprofile,
+Instreamatic (Adman),Instreamatic (Adman),http://instreamatic.com/,Advertisement;Analytics,instreamatic.com,com.instreamatic,instreamatic\.com
+Integral Ad Science,Integral Ad Science,https://integralads.com,,adsafeprotected.com;iasds01.com;integralads.com,com.integralads.avid.library,adsafeprotected\.com|iasds01\.com|integralads\.com
+Intrasonics,Intrasonics,http://www.intrasonics.com/,,,com.intrasonics.,
+IntroMi,IntroMi,http://intromi.co,Location,,com.ad.intromi.,
+IPQualityScore,IPQualityScore,https://www.ipqualityscore.com,Location;Profiling,ipqualityscore.com,com.ipqualityscore.,ipqualityscore\.com
+IQV,IQV,https://github.com/pubnative/iqv-android-sdk-demo,Advertisement;Analytics,,com.iqv.,
+IQzone,IQzone,https://iqzone.com,Advertisement,,com.iqzone,
+iridge popinfo,iridge popinfo,https://iridge.jp/,Advertisement;Analytics;Location,,jp.iridge.popinfo.,
+ironSource,ironSource / Supersonic,https://www.ironsrc.com,Analytics,,com.ironsource.,
+Ironsource mobileCore,ironSource / Supersonic,https://www.ironsrc.com/,Advertisement;Analytics;Profiling,,,
+Janrain,Janrain,https://en.wikipedia.org/wiki/Janrain,Identification,,com.janrain.android|com.janrain.android.engage|com.janrain.android.capture,
+JiGuang Aurora Mobile JPush,JiGuang Aurora Mobile JPush,https://ir.jiguang.cn/corporate-profile,Analytics,jiguang.cn,cn.jpush.android,.*\.jiguang\.cn
+Jolt,Jolt,https://www.jolt.com/,Location,,,
+Jumio,Jumio,https://www.jumio.com/,Identification,mobile-sdk-resources.jumio.com;nv-sdk.jumio.com,com.jumio.MobileSDK,mobile-sdk-resources.jumio.com|nv-sdk.jumio.com
+JumpTap,JumpTap,http://www.millennialmedia.com,Advertisement,,com.jumptap.adtag.,
+JW Player,JW Player,https://jwplayer.com,,g.jwpsrv.com;jwpltx.com;p.jwpcdn.com,com.longtailvideo.jwplayer.,g\.jwpsrv\.com|jwpltx\.com|p\.jwpcdn\.com
+Kakao AD SDK,Kakao AD SDK,https://developers.kakao.com/,,,com.kakao.ad.,
+KakaoTalk Link,KakaoTalk Link,http://www.kakao.com/services/api/kakao_link_en,,kapi.kakao.com;kauth.kakao.com;sharer.kakao.com;wguide.kakao.com,com.kakao.kakaolink,.*kauth\.kakao\.com|.*kapi\.kakao\.com|.*kauth\.kakao\.com|.*wguide\.kakao\.com|.*kauth\.kakao\.com|.*sharer\.kakao\.com
+KARTE,KARTE,https://karte.io/,Analytics,,io.karte.android.tracker.,
+Keen,Keen,https://keen.io,Analytics,api.keen.io,io.keen.client.,api\.keen\.io
+Kevel (formerly Adzerk),Kevel (formerly Adzerk),https://www.kevel.co/,Advertisement,adzerk.com;adzerk.net;engine.adzerk.net;static.adzerk.net,com.adzerk,adzerk\.com|adzerk\.net|engine\.adzerk\.net|static\.adzerk\.net
+KIDOZ,KIDOZ,https://kidoz.net/kidoz-sdk/,Advertisement,,com.kidoz.sdk,
+Kiip,Kiip,https://www.ninthdecimal.com/,Advertisement,kiip.me,me.kiip.sdk,kiip\.me
+Kissmetrics,Kissmetrics,https://www.kissmetricshq.com/,Analytics,,com.kissmetrics,
+Kochava,Kochava,https://www.kochava.com/,Advertisement;Analytics;Profiling,control.kochava.com;kvinit-prod.api.kochava.com,com.kochava.base.|com.kochava.android.tracker.|.kochavaccpa.,control\.kochava\.com|kvinit\-prod\.api\.kochava\.com
+Komli Mobile (ZestAdz),Komli Mobile (ZestAdz),https://www.komli.com/,,,com.zestadz.android.,
+Kontakt,Kontakt,https://kontakt.io/,Analytics,kontakt.io,com.kontakt.sdk.android.,kontakt\.io
+LeadBolt,LeadBolt,https://www.leadbolt.com,,,com.apptracker.android.|com.pad.android.xappad.|com.Leadbolt.,
+LeanPlum,Leanplum,https://www.leanplum.com/,Analytics;Location;Profiling,leanplum.com,com.leanplum.,leanplum\.com
+Lenddo,Lenddo,https://www.lenddo.com/,Analytics;Identification;Location,partner-service.link,com.lenddo.mobile,\.partner-service\.link
+Liftoff,Vungle / Liftoff,https://liftoff.io/,Advertisement,,io.liftoff.liftoffads.,
+Ligatus,Ligatus,http://ligatus.com,,ligatus.com,.LigatusManager|.LigatusViewClient|com.ligatus.android.adframework,ligatus\.com
+LINE Admolin,LINE Admolin,https://line.me/,Advertisement,,com.linecorp.line.admolin,
+LINE Ads Five,LINE Ads Five,https://www.linebiz.com/lp/line-ads-network/,Advertisement,,com.five_corp.ad.,
+LINE Telemetry,LINE Telemetry,https://line.me/en/,Analytics,,jp.naver.line.android.analytics.|jp.naver.line.android.beacon.|com.linecorp.line.analytics.tracking,
+Lisnr,Lisnr,http://lisnr.com,Analytics,lisnr.com,com.lisnr.,lisnr\.com
+Localytics,Localytics,http://localytics.com,Analytics;Profiling,analytics.localytics.com;manifest.localytics.com;profile.localytics.com;sdk-assets.localytics.com,com.localytics.android.|com.localytics.androidx|com.localytics.react.,analytics\.localytics\.com|manifest\.localytics\.com|profile\.localytics\.com|sdk-assets\.localytics\.com
+Locuslabs,Locuslabs,http://locuslabs.com,,locuslabs.com,com.locuslabs.sdk,locuslabs\.com
+Loggly,Loggly,http://loggly.com/,Analytics,loggly.com,com.github.tony19.timber.loggly|com.github.tony19.loggly|com.visiware.sync2ad.logger.loggly.,loggly\.com
+LoopMe,LoopMe,https://loopme.com/,Advertisement,,com.loopme.,
+LotaData,LotaData,http://lotadata.com,Analytics;Location;Profiling,,com.lotadata.moments.,
+Lotame,Lotame,https://www.lotame.com/,,ad.crwdcntrl.net,com.lotame.android,ad\.crwdcntrl\.net
+Madhouse,Madhouse,https://www.madhouse-media.com/,Advertisement;Analytics,,com.madhouse.android.ads,
+MAdvertise,MAdvertise,http://madvertise.com,,dispatcher.mng-ads.com;mobile.mng-ads.com,com.mngads.sdk|com.mngads.views|com.mngads.,dispatcher\.mng\-ads\.com|mobile\.mng\-ads\.com
+Mail.ru,Mail.ru,http://mail.ru,,,ru.mail.mrgservice.advertising|ru.mail.mrgservice.analytics,
+maio by i-mobile,maio by i-mobile,https://adpf-info.i-mobile.co.jp/en/,,,jp.maio.sdk.,
+Malverting/Adfrauds,Malverting/Adfrauds,https://there-is-no-website.com,Advertisement;Identification,,com.deflocculent.fecklessness.|.BxcActivity|.B2sActivity|.MdService|.LoReceiver|.OxgReceiver|.PdsReceiver|org.gg.msdns.noroxi.|com.shahenshah.mathematics.|com.warison.authigene|com.apld.av.|com.kdeamon.libe.|net.fivefive.tek.|com.unfreezable.moze.|com.kinmall.common.|com.cleanmaster.security.heartbleed.|com.insight.sdk.|coelib.c.couluslibrary.,
+Malverting/Adfrauds#2,Malverting/Adfrauds#2,http://there-is-no-website.nowebsite,,,com.cs.bd.ad.|com.cs.bd.daemon.|com.cs.bd.hicon.|com.cs.bd.service.|com.cs.bd.receiver.|com.cs.bd.buychannel.|com.cs.bd.commerce.|com.cs.statistic.|com.cpcphone.abtestcenter.|com.fungame.advertisingsdk|com.hz.keep.|cn.rs.keepalive.,
+Mapbox,Mapbox,https://www.mapbox.com/,,a.tiles.mapbox.com;api.tiles.mapbox.com,com.mapbox.mapboxsdk.module.telemetry|com.mapbox.mapboxsdk.maps.TelemetryDefinition|com.mapbox.android.telemetry.,a\.tiles\.mapbox\.com|api\.tiles\.mapbox\.com
+Marketo (an Adobe Company),Adobe,https://marketo.com,Analytics,marketo.com;marketo.net;mktoedge.com;mktorest.com;mktossl.com,com.marketo.,marketo\.com|marketo\.net|mktoedge\.com|mktossl\.com|\.mktorest\.com
+Matomo (Piwik),Matomo (Piwik),https://matomo.org/mobile,Analytics,matomo.org,org.piwik|org.piwik.mobile|org.matomo,matomo\.org
+MDOTM,MDOTM,http://mdotm.com/,Advertisement,ads.mdotm.com,com.mdotm.android,ads\.mdotm\.com
+MediaMath,MediaMath,https://www.mediamath.com,,pixel.mathtag.com,,pixel.mathtag.com
+mediba,mediba,https://www.mediba.jp,Advertisement,,com.mediba.jp|mediba.ad.sdk.android.openx,
+MEGVII,MEGVII,https://www.megvii.com/,Analytics;Identification,,com.megvii.zhimasdk.,
+Metaps,Metaps,http://www.metaps.com,Advertisement,,com.metaps,
+Metrics,Metrics,https://metrics.dropwizard.io,Analytics,,com.codahale.metrics,
+Mezzomedia AD Platform,Mezzomedia AD Platform,http://www.mezzomedia.co.kr/m/,Advertisement,,com.mapps.android.|com.mz.common.|com.mmc.common|com.mezzomedia.,
+Microsoft Azure,Microsoft,https://azure.microsoft.com/en-us/product-categories/analytics/,Analytics,,,
+Microsoft Visual Studio App Center Analytics,Microsoft,https://appcenter.ms/,Analytics,,com.microsoft.appcenter.analytics|com.microsoft.azure.mobile.analytics,
+Microsoft Visual Studio App Center Crashes,Microsoft,https://appcenter.ms/,Crash reporting,,com.microsoft.appcenter.crashes,
+Millennial Media,Millennial Media,https://www.millennialmedia.com/,,adtech.de;contextual.media.net;media.net;millennialmedia.com,com.millennialmedia.,adtech\.de|contextual\.media\.net|media\.net|millennialmedia\.com
+Mintegral,Mintegral,https://www.mintegral.com/en/,Advertisement;Analytics,analytics.rayjump.com;cdn-adn.rayjump.com;de.rayjump.com;de01.rayjump.com;detect.rayjump.com;fk-mtrack.rayjump.com;hybird.rayjump.com;jssdk.rayjump.com;net.rayjump.com;online.rayjump.com;rayjump.com;setting.rayjump.com;sg-mtrack.rayjump.com;sg.rayjump.com;sg01.rayjump.com;tknet.rayjump.com;us01.rayjump.com,com.mintegral.|com.mbridge.msdk.,analytics\.rayjump\.com|cdn-adn\.rayjump\.com|de01\.rayjump\.com|de\.rayjump\.com|detect\.rayjump\.com|fk-mtrack\.rayjump\.com|hybird\.rayjump\.com|jssdk\.rayjump\.com|net\.rayjump\.com|online\.rayjump\.com|rayjump\.com|setting\.rayjump\.com|sg-mtrack\.rayjump\.com|sg01\.rayjump\.com|sg\.rayjump\.com|tknet\.rayjump\.com|us01\.rayjump\.com
+MixPanel,Mixpanel,https://mixpanel.com/,Analytics,api.mixpanel.com;decide.mixpanel.com;mixpanel.com;switchboard.mixpanel.com,com.mixpanel.,api\.mixpanel\.com|decide\.mixpanel\.com|mixpanel\.com|switchboard\.mixpanel\.com
+Moat,Moat,https://moat.com/analytics,Advertisement;Analytics,apx.moatads.com;geo.moatads.com;js.moatads.com;mb.moatads.com;moat.com;pixel.moatads.com;px.moatads.com;sejs.moatads.com;yt.moatads.com;yts.moatads.com;z.moatads.com,com.moat.analytics.mobile.,apx\.moatads\.com|geo\.moatads\.com|js\.moatads\.com|mb\.moatads\.com|moat\.com|pixel\.moatads\.com|px\.moatads\.com|sejs\.moatads\.com|yt\.moatads\.com|yts\.moatads\.com|z\.moatads\.com
+Mobclick,Mobclick,https://mobclick.tech/,Advertisement,,com.mobclick.android,
+MobFox,MobFox,https://www.mobfox.com/,Advertisement;Analytics;Profiling,,com.mobfox.|com.adsdk.sdk.,
+mobilda (Mars Media Group),mobilda (Mars Media Group),https://mobilda.com/,Advertisement;Analytics;Location;Profiling,,,
+Mobile Engagement,Microsoft,https://docs.microsoft.com/en-us/azure/mobile-engagement/mobile-engagement-android-sdk-overview,Analytics,login.microsoftonline.com;management.azure.com,com.ubikod.capptain.|com.microsoft.azure.engagement.,login\.microsoftonline\.com|management\.azure\.com
+Mobincube,Mobincube,https://mobincube.com/,Advertisement,,com.mobimento.caponate.ad.,
+Mobiquity Networks,Mobiquity Networks,https://mobiquitynetworks.com,Advertisement;Analytics;Profiling,,com.mobiquitynetworks.,
+Mobknow SDK,Mobknow SDK,https://mobknow.com,Analytics,,,
+Moblin,Moblin,http://www.moblin.com,Analytics;Profiling,,com.moblin.pxl.,
+Mobon SDK,Mobon SDK,https://www.mobonapps.com/,Advertisement,,com.mobon.sdk.,
+MobPower,MobPower,https://home.mobpowertech.com/,Advertisement,api.mobpowertech.com;log.mobpowertech.com;mobpowertech.com;scheme.mobpowertech.com,com.mobpower.,api\.mobpowertech\.com|log\.mobpowertech\.com|mobpowertech\.com|scheme\.mobpowertech\.com
+Mobvista,Mobvista,https://www.mobvista.com/,Analytics;Profiling,mobvista.com,com.mobvista.,mobvista\.com
+MOCA,MOCA,https://www.mocaplatform.com/,Analytics;Location;Profiling,api-device.mocaplatform.com,com.innoquant.moca,api-device\.mocaplatform\.com
+MoEngage,MoEngage,https://www.moengage.com/,Analytics,apiv2.moengage.com,com.moengage.,apiv2\.moengage\.com
+Mofiler,Mofiler,http://mofiler.io,Advertisement;Analytics;Location;Profiling,,com.mofiler.android,
+Mojise,Mojise,http://www.mojise.com/main/main.php,,,kr.com.mojise.sdk,
+Moodmedia,Moodmedia,https://us.moodmedia.com/,Advertisement;Location,moodpresence.com,com.moodmedia,moodpresence\.com
+Mopinion,Mopinion,https://mopinion.com,Analytics;Profiling,,com.mopinion.mopinionsdk,
+Morgoo Packer,Morgoo Packer,https://github.com/DroidPluginTeam/DroidPlugin,,,com.morgoo.droidplugin.,
+Mozilla Crashreport,Mozilla Crashreport,https://github.com/mozilla-mobile/android-components,Crash reporting,,mozilla.components.lib.crash.service,
+Mozilla Telemetry,Mozilla Telemetry,https://wiki.mozilla.org/Telemetry,,,org.mozilla.telemetry|org.mozilla.gecko.telemetry|mozilla.telemetry.glean.|org.mozilla.fenix.GleanMetrics|org.mozilla.fenix.components.metrics,
+mParticle,mParticle,http://mparticle.com,Analytics,mparticle.com,com.mparticle,mparticle\.com
+mTraction (mFaaS),mTraction (mFaaS),https://mtraction.com,Analytics;Profiling,,com.mtraction.mtractioninapptracker.,
+myTarget,myTarget,https://target.my.com/,Advertisement,target.my.com,com.my.target.,.target\.my\.com
+myTracker,myTracker,https://tracker.my.com/,,tracker-api.my.com,com.my.tracker.,tracker-api\.my\.com
+NativeX,NativeX,http://www.nativex.com/,,nativex.com,com.nativex,nativex\.com
+nend,nend,https://nend.net/en/,Advertisement,,net.nend.android|net.nend.unity.,
+netmera,netmera,https://www.netmera.com/,Analytics;Location,,com.netmera.,
+NetSignal SDK,NetSignal SDK,https://wavebrook.com,Analytics,,,
+NetVelocity Passive SDK,NetVelocity Passive SDK,https://www.netvelocity.net/,Analytics;Location;Profiling,,com.inn.passivesdk.|com.inn.feedback.,
+New Relic,New Relic,http://www.newrelic.com,Analytics,js-agent.newrelic.com;mobile-collector.newrelic.com;newrelic.com;nr-data.net,com.newrelic.agent.|com.newrelic.mobile.,js-agent\.newrelic\.com|mobile-collector\.newrelic\.com|newrelic\.com|nr-data\.net
+NewsPic,NewsPic,http://www.newspic.kr/,Advertisement,,kr.newspic.offerwall.,
+Nexage,Verizon / Yahoo,http://nexage.com/,,nexage.com,com.nexage.android.|org.nexage.,nexage\.com
+Nielsen,Nielsen,https://www.nielsen.com,Analytics,,com.nielsen.app,
+Ninja Metics,Ninja Metics,http://www.ninjametrics.com/,Analytics;Identification;Profiling,,com.ninjametrics.,
+Noah Pass,Noah Pass,https://noahpass.jp/,Advertisement,,jp.noahapps.sdk.,
+NoxMobi(AiAdMobi),Google,https://www.noxmobi.com/,Advertisement,,com.aiadmobi.sdk.,
+OfferToro,OfferToro,http://www.offertoro.com/,Advertisement,,com.offertoro.sdk.,
+Ogury,Ogury,https://ogury.com/,Advertisement;Analytics,,com.ogury,
+Ogury Presage,Ogury Presage,http://www.presage.io/,,presage.io,io.presage.,presage\.io
+Omniture,Adobe,https://www.adobe.com/analytics/adobe-analytics-features.html,Analytics;Profiling,omniture.com;omtrdc.net,com.omniture.|com.adobe.adms.measurement.,omniture\.com|omtrdc\.net
+OneAudience,OneAudience,http://www.oneaudience.com/,Analytics;Profiling,,com.oneaudience.sdk.,
+OneSignal,OneSignal,https://onesignal.com/,,onesignal.com,com.onesignal.,onesignal\.com
+ONEstore,ONEstore,https://m.onestore.co.kr/mobilepoc/main/main.omp,,onesto.re,com.mNewsK.sdk.,onesto\.re
+Onetrust,Onetrust,https://www.onetrust.com/,Analytics,,com.onetrust.,
+Ooyala,Ooyala,https://www.ooyala.com/,Advertisement,ooyala.com,com.ooyala,ooyala\.com
+Openalliance (Huawei ads kit),Huawei,https://developer.huawei.com/consumer/en/codelab/HUAWEIAdsSDK-BannerAds/index.html,,,com.huawei.openalliance.ad.|com.huawei.hms.aaid.|com.huawei.hianalytics.,
+OpenBack,OpenBack,https://www.openback.com,,,com.openback,
+OpenLocate,OpenLocate,https://www.safegraph.com/,Location,api.safegraph.com,com.safegraph.|com.openlocate,api\.safegraph\.com
+OpenMeditation,OpenMeditation,https://github.com/OpenMediationProject/OpenMediation,Advertisement,,com.openmediation.|com.crosspromotion.sdk,
+Opensignal,Opensignal,https://www.opensignal.com,Analytics;Location,,com.opensignal.datacollection.,
+"OpenTelemetry (OpenCensus, OpenTracing)","OpenTelemetry (OpenCensus, OpenTracing)",https://opentelemetry.io/,Analytics,,io.opencensus|io.opentelemetry,
+Opentracker,Opentracker,https://www.opentracker.net/,Analytics;Location,app.opentracker.net,net.opentracker.android,app\.opentracker\.net
+OpenUDID,OpenUDID,https://github.com/vieux/OpenUDID,Profiling,,org.openudid.|org.OpenUDID.,
+OpenX,OpenX,https://www.openx.com/,Advertisement;Analytics;Location,openx.com;openx.net;openx.org;us-ads.openx.net,com.openx.view.plugplay|com.openx.android_sdk_openx,openx\.com|openx\.net|openx\.org|us-ads\.openx\.net
+Optimizely,Optimizely,https://www.optimizely.com/,Analytics,optimizely.com;optimizelyapis.com,com.optimizely.,optimizely\.com|optimizelyapis\.com
+OtherLevels,OtherLevels,https://www.otherlevels.com/,,api.otherlevels.com;geodata.otherlevels.com;mdn.otherlevels.com;rich.otherlevels.com;tags.otherlevels.com;ws.otherlevels.com,com.otherlevels.,api\.otherlevels\.com|geodata\.otherlevels\.com|mdn\.otherlevels\.com|rich\.otherlevels\.com|tags\.otherlevels\.com|ws\.otherlevels\.com
+Outbid,Outbid,http://www.outbid.io/,Advertisement,,outbid.com.outbidsdk.,
+OutBrain,Outbrain,http://www.outbrain.com/,,outbrain.com,com.outbrain.,outbrain\.com
+OzTAM,OzTAM,https://oztam.com.au/,Analytics,deliver.oztam.com.au,au.com.oztam.,deliver.oztam.com.au
+Pangle,ByteDance / TikTok,https://www.pangleglobal.com,Advertisement,,com.bytedance|com.pgl|com.pangle.global,
+Papaya,Papaya,http://en.papayamobile.com,,en.papayamobile.com,com.papaya.offer.|com.appflood,en\.papayamobile\.com
+Parse,Parse,https://docs.parseplatform.org/android/guide/#analytics,,,com.parse.Parse|com.parse.PushServiceApi,
+Parse.ly,Parse.ly,https://www.parse.ly/,Analytics,,com.parsely.parselyandroid,
+PartyTrack,PartyTrack,https://partytrack.it/,Analytics,,it.partytrack.sdk.,
+PEANUT LABS,PEANUT LABS,http://web.peanutlabs.com/,,,com.peanutlabs.plsdk.,
+Pendo,Pendo,https://www.pendo.io,Analytics,,sdk.insert.io.|sdk.pendo.io.,
+permutive,permutive,https://permutive.com/,Analytics,,,
+Persona.ly,Persona.ly,http://persona.ly/,,dev-api.persona.ly;dev.dsp.persona.ly;dev.persona.ly;dsp.persona.ly;persona.ly;rtb.persona.ly;sdk.persona.ly,ly.persona.sdk,dev-api\.persona\.ly|dev\.dsp\.persona\.ly|dev\.persona\.ly|dsp\.persona\.ly|persona\.ly|rtb\.persona\.ly|sdk\.persona\.ly
+Personograph,Personograph,https://personograph.com/,Analytics,,,
+Phunware Advertising,Phunware Advertising,http://www.phunware.com/advertising,,,com.phunware.advertising.,
+Piano Analytics,Piano Analytics,https://www.piano.io/product/analytics,Analytics,,io.piano.android:analytics,
+Pilgrim by Foursquare,Pilgrim by Foursquare,https://enterprise.foursquare.com/products/pilgrim,Location,sdk.foursquare.com,com.foursquare.pilgrim|com.foursquare.pilgrimsdk.android,sdk\.foursquare\.com
+pinable,pinable,http://pinable-dmp.com/,Advertisement;Analytics;Location,,jp.pinable.ssbp.,
+Pincrux,Pincrux,https://www.pincrux.com/,Advertisement,,com.pincrux.,
+PingStart,PingStart,http://pingstart.com,Advertisement,api.pingstart.com,com.pingstart.adsdk.,api\.pingstart\.com
+Pinterest,Pinterest,https://pinterest.com,,ct.pinterest.com;log.pinterest.com;trk.pinterest.com,com.pinterest.android.pdk.,ct\.pinterest\.com|log\.pinterest\.com|trk\.pinterest\.com
+Placed,Placed,http://placed.com/,,,com.placed.client,
+Placer,Placer,https://placer.io/,Analytics;Location;Profiling,,com.placer.client.Placer,
+PlayFab java,PlayFab java,https://api.playfab.com/docs/getting-started/java-getting-started,,,com.playfab.PlayFab,
+PlaytestCloud Event Tracking,PlaytestCloud Event Tracking,https://www.playtestcloud.com,Analytics,,com.playtestcloud.Analytics,
+Plexure,Plexure,https://www.plexure.com/,Analytics,,co.vmob.sdk,
+Plleti,Plleti,https://www.plleti.com/,Advertisement,,com.plleti.offerwall.,
+Point Inside,Point Inside,https://www.pointinside.com/,Analytics;Location,,com.pointinside,
+POKKT,POKKT,https://www.pokkt.com,Advertisement,,com.pokkt.sdk.,
+Pollfish,Pollfish,https://www.pollfish.com,Profiling,,com.pollfish,
+Pontiflex,Pontiflex,http://www.pontiflex.com/,Advertisement,,com/pontiflex/mobile,
+Posthog,Posthog,https://posthog.com/,Analytics,,com.posthog.android,
+Prebid Mobile,Prebid Mobile,https://prebid.org,Advertisement,prebid.org,org.prebid.mobile,.prebid.org
+PredicIO,PredicIO,https://www.predic.io/,Advertisement;Analytics;Identification;Location,sdk.predic.io,com.telescope.android|io.predic.tracker,sdk\.predic\.io
+Profile Passport,Profile Passport,https://www.blogwatcher.co.jp/,Advertisement;Analytics;Location,,jp.profilepassport.android.|.ppSDK.,
+Proximi.io,Proximi.io,https://proximi.io/,Analytics;Location,api.proximi.fi,io.proximi.proximiiolibrary,api\.proximi\.fi
+PubMatic,PubMatic,https://pubmatic.com/,Advertisement,ads.pubmatic.com;aktrack.pubmatic.com;gads.pubmatic.com;image2.pubmatic.com;simage2.pubmatic.com,com.pubmatic.sdk,ads\.pubmatic\.com|aktrack\.pubmatic\.com|gads\.pubmatic\.com|image2\.pubmatic\.com|simage2\.pubmatic\.com
+PubNative,PubNative,https://pubnative.net/,Advertisement,pubnative.net,net.pubnative,pubnative\.net
+PubNub,PubNub,https://pubnub.com,Location,pubnub.com,com.pubnub.api.,.*\.pubnub\.com
+Pulsate,Pulsate,https://pulsate.readme.io/v2.0/docs/installing-sdk-android-studio,,,com.pulsatehq.,
+Pusher,Pusher,https://pusher.com/,,,com.pusher.client.,
+PushSpring,PushSpring,http://www.pushspring.com/,,api.pushspring.com,com.pushspring.sdk.PushSpring,api\.pushspring\.com
+Pushwoosh,Pushwoosh,https://www.pushwoosh.com/,,pushwoosh.com,com.pushwoosh,pushwoosh\.com
+Pushy,Pushy,https://pushy.me/,Advertisement,,me.pushy.sdk.,
+Pyze,Pyze,https://pyze.com/,Analytics,pyze.com,com.pyze.,pyze\.com
+Qihoo Packer,Qihoo Packer,http://www.360.cn/,Identification,,com.qihoo.util.|com.qihoo360.mobilesafe.loader.|com.qihoo360.replugin.,
+Quadrant Data Acquisition SDK,Quadrant Data Acquisition SDK,https://docs.quadrant.io/en-gb/sdk-integration-android,Analytics;Location,,data.acquisition.sdk.,
+Qualtrics,Qualtrics,http://www.qualtrics.com/,,qualtrics.com,com.qualtrics.digital.,qualtrics\.com
+Quantcast,Quantcast,http://www.quantcast.com,Analytics;Profiling,quantcast.com;quantcast.net,com.quantcast.measurement.service.,quantcast\.com|quantcast\.net
+Quantumgraph(QGraph)/Appier,Quantumgraph(QGraph)/Appier,https://www.appier.com/,Advertisement;Analytics,,com.quantumgraph.|com.appier.,
+Radar,Radar,https://radar.io/,,,io.radar.sdk.Radar,
+Radius Networks,Radius Networks,https://www.radiusnetworks.com/,Analytics,proximitykit.radiusnetworks.com,com.radiusnetworks,proximitykit\.radiusnetworks\.com
+Rakuten Analytics SDK,Rakuten Analytics SDK,https://github.com/rakutentech/android-analytics,Analytics,,com.rakuten.tech.mobile.analytics.|co.jp.rakuten.sdtd.analytics,
+Rakuten Ready ARRIVE (Curbside),Rakuten Ready ARRIVE (Curbside),https://rakutenready.com/,Profiling,,,
+Rakuten Unified Ads,Rakuten Unified Ads,https://github.com/rakuten-ads/Rakuten-Ads-Android,Advertisement,,com.rakuten.android.ads|com.rakuten.gap.ads,
+Raygun,Raygun,https://raygun.com,Analytics;Crash reporting,,com.mindscapehq.android.raygun4android,
+react-native-fabric,react-native-fabric,https://github.com/corymsmith/react-native-fabric,Analytics;Crash reporting,,com.smixx.fabric.,
+Receptiv (formerly Mediabrix),Receptiv (formerly Mediabrix),https://www.receptiv.com/,Advertisement,,com.mediabrix.android,
+Repro,Repro,https://repro.io/,Analytics,,io.repro.android.,
+Retency,Retency,http://retency.com,Analytics,,com.retency.sdk.android,
+Reveal Mobile,Reveal Mobile,https://revealmobile.com/,Analytics;Location,,com.stepleaderdigital.reveal,
+RevenueCat,RevenueCat,http://revenuecat.com,Analytics;Identification;Profiling,revenuecat.com,com.revenuecat.,.*\.revenuecat\.com
+Revmob,Revmob,https://www.crunchbase.com/organization/revmob,Advertisement,,com.revmob.ads.,
+RjFun,RjFun,https://rjfun.github.io/,Advertisement,,com.rjfun.cordova.ad|com.rjfun.cordova.admob,
+Rollbar,Rollbar,https://rollbar.com,Crash reporting,,com.rollbar.android.,
+Roximity,Roximity,http://roximity.com/,Location,app.roximity.com,com.roximity.sdk.,app\.roximity\.com
+Rubicon Project,Amazon,https://rubiconproject.com,Analytics,ads.rubiconproject.com;fastlane.rubiconproject.com;optimized-by.rubiconproject.com;pixel.rubiconproject.com;stats.aws.rubiconproject.com;tap2-cdn.rubiconproject.com;video-ads.rubiconproject.com,com.rfm.sdk,ads\.rubiconproject\.com|fastlane\.rubiconproject\.com|optimized-by\.rubiconproject\.com|pixel\.rubiconproject\.com|stats\.aws\.rubiconproject\.com|tap2-cdn\.rubiconproject\.com|video-ads\.rubiconproject\.com
+Rumble,Rumble,https://rumbleiot.com/predictive-analytics/,Analytics,,com.rumble.sdk,
+S4M,S4M,http://www.s4m.io/,Analytics,s4m.io;sam4m.com,com.sam4mobile.|.S4MAnalytic,s4m\.io|sam4m\.com
+Sailthru,Sailthru,https://www.sailthru.com,,sailthru.com,com.sailthru,.*\.sailthru\.com
+Salesforce Marketing Cloud,Salesforce / Krux,https://www.salesforce.com/products/marketing-cloud/,,,com.salesforce.marketingcloud,
+Samsung Telemetry,Samsung,https://www.samsung.com,Analytics;Crash reporting,,com.samsung.context.sdk.samsunganalytics.|com.sec.android.diagmonagent.,
+SAP CDC (Gigya),SAP CDC (Gigya),https://www.sap.com/products/crm/customer-data-management.html,Analytics,cdn.gigya.com;cdn1.gigya.com;cdn2.gigya.com;cdn3.gigya.com;cdns.us1.gigya.com;david.gigya-cs.com,com.gigya.,cdn1\.gigya\.com|cdn2\.gigya\.com|cdn3\.gigya\.com|cdn\.gigya\.com|cdns\.us1\.gigya\.com|david\.gigya-cs\.com
+Sardine,Sardine,https://www.sardine.ai/,,,,
+SAS,SAS,https://communities.sas.com/t5/SAS-Communities-Library/Building-a-SAS-CI-enabled-mobile-app-for-Android/ta-p/354922,,,com.sas.mkt.mobile.sdk.,
+SaySo Rewards,SaySo Rewards,https://www.saysorewards.com/,Advertisement,,com.sayso.ui.|com.sayso.utils.,
+Scandit,Scandit,https://scandit.com,Analytics,scandit.com,com.scandit.,scandit\.com
+Schibsted,Schibsted,http://www.schibsted.com/en/ir/,,schibsted.com;schibsted.io,.schibsted.,schibsted\.com|schibsted\.io
+Score Card Research,Score Card Research,http://scorecardresearch.com,,scorecardresearch.com,,scorecardresearch\.com
+ScoreLoop,ScoreLoop,https://www.scoreloop.com,,,com.scoreloop.client.android,
+SDKBOX,SDKBOX,https://www.sdkbox.com/,Advertisement,,com.sdkbox.,
+Segment,Segment,https://segment.com/,Analytics;Profiling,api.segment.io;segment.com,com.segment.analytics.,api\.segment\.io|segment\.com
+Sense360,Amazon,https://sense360.com/,Analytics;Location,android-quinoa-config-prod.sense360eng.com;incoming-data-sense360.s3.amazonaws.com;quinoa-personal-identify-prod.sense360eng.com,com.sense360.android.,android-quinoa-config-prod\.sense360eng\.com|incoming-data-sense360\.s3\.amazonaws\.com|quinoa-personal-identify-prod\.sense360eng\.com
+Sensoro,Sensoro,https://www.sensoro.com/,,,com.sensoro.beacon.kit.|com.sensoro.cloud,
+Sensors Analytics,Sensors Analytics,https://www.sensorsdata.cn,Analytics,,com.sensorsdata.analytics.android.sdk,
+Sentiance,Sentiance,https://www.sentiance.com/,,api.sentiance.com,com.sentiance.sdk.,api\.sentiance\.com
+Sentry,Sentry,https://sentry.io/,Crash reporting,,io.sentry.|com.joshdholtz.sentry,
+Seventynine,Seventynine,https://www.seventynine.mobi/,Advertisement,,seventynine.sdk.,
+ShallWeAD,ShallWeAD,http://www.shallwead.com,,,com.jm.co.shallwead.sdk.|com.co.shallwead.sdk.,
+Shopkick,Shopkick,https://shopkick.com,Analytics,sdk.shopkick.com;shopkick.com;shopkick.de,com.shopkick.sdk.api.|com.shopkick.fetchers.,sdk\.shopkick\.com|shopkick\.com|shopkick\.de
+Shuwei,Shuwei,https://www.szshuwei.com/,Analytics;Identification;Location,,com.shuwei.location.,
+Signal360,Signal360,http://www.signal360.com,Analytics,signal360.com;sonicnotify.com,com.signal360.sdk.core.|com.sonicnotify.sdk.core.|com.rnsignal360,signal360\.com|sonicnotify\.com
+SignalFrame,SignalFrame,https://signalframe.com/,Location,,com.wirelessregistry.observersdk.,
+SilverPush,SilverPush,http://silverpush.co,Analytics,silverpush.co;silverpush.com,com.silverpush.,54\.243\.73\.253:8080/SilverPush/|silverpush\.co|silverpush\.com
+SimilarWeb,SimilarWeb,https://www.similarweb.com/corp/pro/,Analytics;Profiling,,,
+Singlespot,Singlespot,https://www.singlespot.com/,Analytics,singlespot.com,com.sptproximitykit.,singlespot\.com
+Singular,Singular,https://singular.net/,Analytics,,com.singular.sdk,
+Sino Weibo SDK,Tencent,https://open.weibo.com/wiki/SDK/en#Android,Identification,api.weibo.cn;api.weibo.com;app.sina.cn;m.weibo.cn;open.weibo.cn;service.weibo.com;weibo.cn;widget.weibo.com,com.sina.weibo.sdk,widget\.weibo\.com|api\.weibo\.com|service\.weibo\.com|api\.weibo\.com|api\.weibo\.cn|weibo\.cn|open\.weibo\.cn|widget\.weibo\.com|service\.weibo\.com|app\.sina\.cn|weibo\.cn|m\.weibo\.cn|api\.weibo\.com|api\.weibo\.com
+Situm SDK,Situm SDK,https://developers.situm.com/,Advertisement;Analytics;Location;Profiling,,es.situm.sdk.,
+Sizmek,Sizmek,https://www.sizmek.com,Analytics,serving-sys.com,.sizmek.,serving-sys\.com
+SK planet Tad,SK planet Tad,https://www.skplanet.com/eng,Advertisement,,com.skplanet.tad,
+Skillz Android Unity,Unity,https://www.skillz.com/,,,com.skillz.Skillz,
+Skyhook,Skyhook,https://www.skyhook.com,Location,,com.skyhook.context.Accelerator,
+Smaato,Smaato,https://smaato.com,,smaato.net;soma.smaato.net,com.smaato.,smaato\.net|soma\.smaato\.net
+Smart,The Trade Desk,http://smartadserver.com/,,adsrvr.org;akamai.smartadserver.com;cdn1.smartadserver.com;diff.smartadserver.com;diff2.smartadserver.com;diff3.smartadserver.com;eqx.smartadserver.com;gallery.smartadserver.com;im2.smartadserver.com;insight.adsrvr.org;itx5-publicidad.smartadserver.com;itx5.smartadserver.com;js.adsrvr.org;match.adsrvr.org;preview.smartadserver.com;rtb-csync.smartadserver.com;saspreview.com;smartadserver.com;smartadserver.ru;tmk.smartadserver.com;usw-lax.adsrvr.org,com.smartadserver.,adsrvr\.org|akamai\.smartadserver\.com|cdn1\.smartadserver\.com|diff2\.smartadserver\.com|diff3\.smartadserver\.com|diff\.smartadserver\.com|eqx\.smartadserver\.com|gallery\.smartadserver\.com|im2\.smartadserver\.com|insight\.adsrvr\.org|itx5-publicidad\.smartadserver\.com|itx5\.smartadserver\.com|js\.adsrvr\.org|match\.adsrvr\.org|preview\.smartadserver\.com|rtb-csync\.smartadserver\.com|saspreview\.com|smartadserver\.com|smartadserver\.ru|tmk\.smartadserver\.com|usw\-lax\.adsrvr\.org
+SmartBeat,SmartBeat,https://smrtbeat.com/?lang=en,Analytics;Crash reporting,,com.smrtbeat.,
+SmartLook,SmartLook,https://www.smartlook.com/,Location;Profiling,smartlook.com,com.smartlook.sdk.smartlook.,smartlook\.com
+SmartyAds,SmartyAds,https://smartyads.com/,Advertisement,,com.smartyads,
+Snap Ad Kit,Snap,https://kit.snapchat.com/docs/ad-kit,Advertisement,,com.snap.adkit|com.snap.appadskit,
+Snapchat Login Kit,Snap,https://kit.snapchat.com/docs/login-kit,Identification,,com.snapchat.kit.sdk.SnapLogin,
+Snowplow,Snowplow,https://snowplowanalytics.com/,Analytics,,com.snowplowanalytics.,
+SNS SDK(bytedance),ByteDance / TikTok,https://snssdk.com/,Advertisement;Analytics,i.snssdk.com;is.snssdk.com,com.ss.android.,i\.snssdk\.com|is\.snssdk\.com
+Solar2D (Corona),Solar2D (Corona),https://solar2d.com/,Advertisement;Analytics,,com.ansca.corona,
+Soomla,Soomla,https://soomla.com/,,soom.la,com.soomla.,soom\.la
+SoundHaund Adverts,SoundHaund Adverts,http://www.soundhound.com/,Advertisement,,com.soundhound.android.adverts,
+Split,Split,https://www.split.io/,Analytics,event.split.io;sdk.split.io,io.split.android.,event.split.io|sdk.split.io
+Splunk MINT,Splunk MINT,https://mint.splunk.com/,Analytics,,com.splunk.mint,
+Spoteer Arc,Spoteer Arc,http://spoteer.com/,Advertisement;Analytics;Location;Profiling,,com.spoteer.arc.,
+Spotify Advertising,Spotify,https://ads.spotify.com/en-US/,Advertisement,,com.spotify.mobile.android.ads.|com.spotify.music.features.ads.|com.spotify.music.ads.|com.spotify.ads.|com.spotify.music.libs.adbasedondemand.|com.spotify.nativeads.,
+Square Metrics,Square Metrics,https://www.squaremetrics.com,,api.beaconinside.com,com.beaconinside.proximitysdk.ProximityService,api\.beaconinside\.com
+Startapp,Startapp,https://www.startapp.com,Advertisement;Analytics,c2i.startappnetwork.com;c2s.startappnetwork.com;click.startappservice.com;dts.startappservice.com;events.startappservice.com;images.startappservice.com;imp.startappservice.com;info.static.startappservice.com;init.startappservice.com;req.startappservice.com;soda.startappservice.com;startappservice.com;va.origin.startappservice.com,com.startapp.,c2i\.startappnetwork\.com|c2s\.startappnetwork\.com|click\.startappservice\.com|dts\.startappservice\.com|events\.startappservice\.com|images\.startappservice\.com|imp\.startappservice\.com|info\.static\.startappservice\.com|init\.startappservice\.com|req\.startappservice\.com|soda\.startappservice\.com|startappservice\.com|va\.origin\.startappservice\.com
+SuperAwesome,SuperAwesome,https://www.superawesome.com/,Advertisement,,tv.superawesome.sdk|tv.superawesome.lib.,
+Supership,Supership,https://supership.jp/,Advertisement,,jp.supership.vamp.,
+Supersonic Ads,ironSource / Supersonic,https://www.supersonic.com/,,click-haproxy.supersonicads.com;cx.ssacdn.com;init.supersonicads.com;logs.supersonic.com;outcome.supersonicads.com;ow-gateway.supersonicads.com;pixel-tracking.sonic-us.supersonicads.com;rv-gateway.supersonicads.com;static.ssacdn.com;supersonic.com;supersonicads-a.akamaihd.net;tag-mediation.supersonic.com;ua.supersonicads.com;v.ssacdn.com;www.supersonicads.com,com.supersonic.adapters.supersonicads|com.supersonicads.sdk,click-haproxy\.supersonicads\.com|cx\.ssacdn\.com|init\.supersonicads\.com|logs\.supersonic\.com|outcome\.supersonicads\.com|ow-gateway\.supersonicads\.com|pixel-tracking\.sonic-us\.supersonicads\.com|rv-gateway\.supersonicads\.com|static\.ssacdn\.com|supersonic\.com|supersonicads-a\.akamaihd\.net|tag\-mediation.supersonic.com|ua\.supersonicads\.com|v\.ssacdn\.com|www\.supersonicads\.com
+Swirl,Swirl,http://swirl.com/,,cdn-api.swirl.com,com.swirl,cdn-api\.swirl\.com
+Swrve,Swrve,https://www.swrve.com/,Analytics;Location;Profiling,api.swrve.com;content.swrve.com,com.swrve.sdk,api\.swrve\.com|content\.swrve\.com
+Sync2Ad,Sync2Ad,https://www.sync2ad.com/,Analytics,sync2ad.com,com.visiware.sync2ad.dmp.,sync2ad\.com
+Synerise,Synerise,https://synerise.com,Advertisement;Identification;Profiling,synerise.com,com.synerise.sdk,synerise\.com
+Taboola,Taboola,https://www.taboola.com/,,taboola.com,com.taboola.,taboola\.com
+tabtale,tabtale,https://www.tabtale.com/,Advertisement,,com.tabtale,
+TagCommander (Commanders Act.),TagCommander (Commanders Act.),https://www.commandersact.com/,Analytics,commander1.com;tagcommander.com,com.tagcommander.,\.commander1\.com|\.tagcommander.com
+TalkingData,TalkingData,https://www.talkingdata.com/,Advertisement;Analytics,account.talkingdata.com;av1.xdrig.com;cloud.xdrig.com;m.talkingdata.com;push.xdrig.com,com.talkingdata.sdk.|com.tendcloud.tenddata.|com.talkingdata.appanalytics.|com.talkingdata.adtracking.|com.tendcloud.appcpa.|com.apptalkingdata.push.|com.gametalkingdata.push.,account\.talkingdata\.com|av1\.xdrig\.com|cloud\.xdrig\.com|m\.talkingdata\.com|push\.xdrig\.com
+TAmedia,TAmedia,https://www.tamedia.com.tw/,Advertisement,,com.taiwanmobile.pt.adp.,
+Tamoco,Tamoco,https://www.tamoco.com/,Analytics;Location,evt.tamoco.com,com.tamoco.sdk,evt\.tamoco\.com
+Tapad,Tapad,https://www.tapad.com/,Analytics,analytics.tapad.com;assets.tapad.com;pixel.tapad.com;tapestry.tapad.com,com.tapad.adserving|com.tapad.tracking,analytics\.tapad\.com|assets\.tapad\.com|pixel\.tapad\.com|tapestry\.tapad\.com
+Tapdaq,Tapdaq,https://www.tapdaq.com/,Advertisement,ads.tapdaq.com,com.tapdaq.sdk.|com.tapdaq.adapters.,ads\.tapdaq\.com
+TapIt,TapIt,http://www.phunware.com/advertising,,,com.tapit.,
+Tapjoy,Tapjoy,https://www.tapjoy.com/,,tapjoy.com;tapjoyads.com;www.5rocks.io,com.tapjoy.,tapjoy\.com|tapjoyads\.com|www\.5rocks\.io
+Taplytics,Taplytics,https://taplytics.com,Advertisement;Analytics,api.taplytics.com;ping.tapylitics.com,com.taplytics.sdk,api\.taplytics\.com|ping\.tapylitics\.com
+Tappx,Tappx,https://www.tappx.com/,Advertisement,,com.tappx.sdk.android,
+TapReason,TapReason,http://TapReason.com,Analytics;Profiling,,,
+TapResearch,TapResearch,https://www.tapresearch.com/,Analytics;Profiling,,com.tapr.sdk.|com.tapr.internal.|com.tapr.helpers.,
+Tapstream,Tapstream,https://www.tapstream.com/,Analytics,,com.tapstream.sdk,
+TAPTrack,TAPTrack,https://taparound.net/services/taptrack/forapps/,Analytics;Location,,net.taparound.,
+Teads,Teads,https://www.teads.tv,Advertisement,teads.tv,tv.teads.|teads.tv.,teads\.tv
+Tealeaf,Tealeaf,https://acoustic.co/products/experience-analytics/,Analytics,,com.tl.uic.Tealeaf,
+Tealium,Tealium,https://tealium.com/,Analytics,tealiumiq.com;tiqcdn.com,.tealium.,tealiumiq\.com|tiqcdn\.com
+Teemo,Teemo,https://www.teemo.co,Analytics,databerries.com,com.databerries.|com.geolocstation.,databerries\.com
+Telaria (Tremor Video SDK),Telaria (Tremor Video SDK),https://support.aerserv.com/hc/en-us/articles/208830026-How-to-Set-Up-Telaria-Formerly-Tremor-Video-SDK-as-an-Ad-Source,Advertisement,,com.tremorvideo.sdk.,
+TeleQuid,TeleQuid,http://www.telequid.com/,,mars.telequid.com,com.telequid.,mars\.telequid\.com
+Teliver,Teliver,https://www.teliver.io,,,com.teliver.sdk.,
+Tencent Map LBS,Tencent,https://lbs.qq.com/,,,com.tencent.lbs,
+Tencent MobWin,Tencent,https://www.tencent.com/en-us/,,,com.tencent.mobwin,
+Tencent MTA,Tencent,https://mta.qq.com/,Analytics,,com.tencent.mta,
+Tencent QQ SDK,Tencent,https://wiki.open.qq.com/index.php?title=Android_SDK%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA&oldid=47399,,,com.qq.e.tg.|com.qq.e.ads.|com.qq.e.comm.,
+Tencent Stats,Tencent,http://stat.qq.com/,Analytics,,com.tencent.stat|com.tencent.wxop.stat,
+Tencent TDA,Tencent,http://tdm.oa.com/#/console/consoleHome,,tdm.qq.com,,\.tdm\.qq\.com
+Tencent Wechat SDK,Tencent,https://developers.weixin.qq.com/doc/oplatform/Downloads/Android_Resource.html,,,com.tencent.mm.opensdk|com.tencent.connect.|.wxapi.,
+Tencent Weiyun,Tencent,https://www.weiyun.com,,,com.tencent.weiyun,
+Tenjin,Tenjin,https://www.tenjin.com/,Analytics,,com.tenjin.android.,
+TheoremReach,TheoremReach,https://www.theoremreach.com/,Advertisement,,theoremreach.com.theoremreach.,
+ThinkingData Analytics,ThinkingData Analytics,http://www.thinkingdata.cn/,Analytics;Identification,,cn.thinkingdata.,
+TikTok SDK,ByteDance / TikTok,https://developers.tiktok.com/doc,Identification,,com.muf.sdk.tiktok.,
+Tinder Analytics,Tinder Analytics,http://tinder.com,Analytics,etl.tindersparks.com,com.tinder.analytics|com.tinder.ads,etl\.tindersparks\.com
+TJHello ADEasy,TJHello ADEasy,https://github.com/TJHello/ADEasy,Advertisement,,com.tjhello.ab.,
+TNK Factory,TNK Factory,http://www.tnkfactory.com,Advertisement,,com.tnkfactory.ad,
+TogetherAd,TogetherAd,https://github.com/ifmvo/TogetherAd,Advertisement,,com.matthewchen.togetherad,
+TradPlus,TradPlus,https://www.tradplus.com/,Advertisement,,com.tradplus.ads.,
+Treasure Data,Treasure Data,https://www.treasuredata.com/product/,Analytics;Profiling,,com.treasuredata,
+Trillbit,Trillbit,https://trillbit.com/,,api.trillbit.com,com.trillbit.,api\.trillbit\.com
+TripleLift,TripleLift,https://triplelift.com,Advertisement,3lift.com,com.triplelift.sdk.|com.triplelift.tl_sdk.,3lift\.com
+Tune,Tune,https://www.tune.com,Analytics,mobileapptracking.com,com.tune|com.mobileapptracker,mobileapptracking\.com
+Tutela,Tutela,https://www.tutela.com/,,,com.tutelatechnologies.sdk,
+Tutucloud,Tutucloud,https://tutucloud.com,,tusdk.com,org.lasque.tusdk.core|org.lasque.tusdkpulse.core,tusdk\.com
+Twine Data,Twine Data,https://www.truedata.co/,,,com.twine.sdk,
+Twitter ads,Twitter / X,https://twitter.com/,Advertisement;Analytics,,.ads.AdsInfoWebViewActivity|.ads.AdsCompanionWebViewActivity|.analytics.TweetAnalyticsWebViewActivity|com.twitter.android.dogfood.|com.twitter.analytics.,
+Twitter MoPub,AppLovin,https://www.mopub.com/,Advertisement;Analytics,mopub.com,com.mopub.,mopub\.com
+Uber Analytics,Uber Analytics,https://uber.com,Analytics,events.uber.com,com.ubercab.analytics.|com.ubercab.library.metrics.analytics.|com.ubercab.client.core.analytics.,events\.uber\.com
+UCWeb UC Ads,UCWeb UC Ads,https://ucads.ucweb.com/static/sso/pages/intersso.html,,,com.ucweb.union.ads.|com.UCMobile.Apollo.,
+Ultimedia,Ultimedia,http://ultimedia.com,,ultimedia.com,,ultimedia\.com
+Umeng Analytics,Alibaba / Umeng,https://www.umeng.com/analytics,,alog.umeng.com;alogs.umeng.com;ar.umeng.com;oc.umeng.com;umeng.com;uop.umeng.com,com.umeng.analytics,alog\.umeng\.com|alogs\.umeng\.com|ar\.umeng\.com|oc\.umeng\.com|umeng\.com|uop\.umeng\.com
+Umeng Common SDK logging,Alibaba / Umeng,https://www.umeng.com/,Analytics;Identification;Profiling,alogsus.umeng.com;cmnsguider.yunos.com;ouplog.umeng.com;plbslog.umeng.com;ulogs.umeng.com;ulogs.umengcloud.com,com.umeng.commonsdk.stateless|com.umeng.commonsdk.statistics|com.umeng.socialize.,plbslog\.umeng\.com|ouplog\.umeng\.com|cmnsguider\.yunos\.com|ulogs\.umeng\.com|alogsus\.umeng\.com|ulogs\.umengcloud\.com
+Umeng Feedback,Alibaba / Umeng,http://dev.umeng.com/feedback,,alog.umeng.com;alogs.umeng.com;ar.umeng.com;oc.umeng.com;umeng.com;uop.umeng.com,com.umeng.fb,alog\.umeng\.com|alogs\.umeng\.com|ar\.umeng\.com|oc\.umeng\.com|umeng\.com|uop\.umeng\.com
+Umeng Mobile tracking SDK,Alibaba / Umeng,https://developer.umeng.com/docs/119267/detail/118584,,,com.umeng.umsdk,
+Umeng Push SDK,Alibaba / Umeng,https://developer.umeng.com/docs/67966/detail/153908,,agoodm.m.taobao.com;agoodm.wapa.taobao.com;amdc.taobao.net;amdc.wapa.taobao.com;amdcopen.m.taobao.com;umengacs.m.taobao.com;umengjmacs.m.taobao.com,com.umeng.message|com.taobao.accs|com.taobao.agoo|org.android.agoo,100\.69\.165\.28|100\.69\.168\.33|110\.75\.98\.154|106\.11\.61\.135|106\.11\.61\.137|agoodm\.m\.taobao\.com|agoodm\.wapa\.taobao\.com|amdcopen\.m\.taobao\.com|amdc\.wapa\.taobao\.com|amdc\.taobao\.net|umengacs\.m\.taobao\.com|umengjmacs\.m\.taobao\.com
+Unacast Pure,Unacast Pure,https://www.unacast.com/,Location,,com.pure.internal.|com.pure.sdk.,
+Unity3d Ads,Unity,https://unity3d.com/,Advertisement,adserver.unityads.unity3d.com;analytics.social.unity.com;api.uca.cloud.unity3d.com;auction.unityads.unity3d.com;cdn-highwinds.unityads.unity3d.com;cdn.unityads.unity3d.com;config.uca.cloud.unity3d.com;config.unityads.unity3d.com;stats.unity3d.com;webview.unityads.unity3d.com,com.unity3d.services|com.unity3d.ads,adserver\.unityads\.unity3d\.com|analytics\.social\.unity\.com|api\.uca\.cloud\.unity3d\.com|auction\.unityads\.unity3d\.com|cdn-highwinds\.unityads\.unity3d\.com|cdn\.unityads\.unity3d\.com|config\.uca\.cloud\.unity3d\.com|config\.unityads\.unity3d\.com|stats\.unity3d\.com|webview\.unityads\.unity3d\.com
+Unknown Trackers,Unknown Trackers,https://unknown.unknown,,,.qwapi.adclient.android.view.|.MediaPlayerWrapper.|.nbpcorp.|com.ad.sdk.|com.sen.sdk.sen.|com.sen.websdk.|.service.TrackerService|.service.Analytics|com.nextapps.naswall.|.BannerActivity|.InterstitialActivity|com.bestgo.adsplugin.|com.zero.ta.common.|com.zjsoft.baseadlib.|de.rocketinternet.android.|com.yoc.sdk|com.yt.promolib.|com.growstarry.,
+Upsight,Upsight,https://www.upsight.com/,Advertisement;Analytics;Profiling,,com.upsight.android,
+Urbanairship,Airship,https://www.urbanairship.com/,,device-api.asnapieu.com;device-api.urbanairship.com;urbanairship.com,com.urbanairship,device-api\.urbanairship\.com|urbanairship\.com|device-api\.asnapieu\.com
+Usabilla by Salesforce,Salesforce / Krux,https://usabilla.com/,Analytics,,com.usabilla.sdk.,
+UserExperior,UserExperior,https://www.userexperior.com/,Analytics;Crash reporting;Location;Profiling,,com.userexperior,
+UXCam,UXCam,https://uxcam.com/,Analytics;Profiling,verify.uxcam.com,com.uxcam.,verify.uxcam.com
+Vdopia,Vdopia,https://chocolateplatform.com/,Advertisement,,com.vdopia.client.android.|com.vdopia.ads.,
+Vectaury,Vectaury,http://vectaury.io/,Analytics;Location;Profiling,vectaury.io,io.vectaury.,vectaury\.io
+Veloxity,Veloxity,http://www.veloxity.net/,Advertisement,,net.veloxity.,
+Venntel,Venntel,https://www.venntel.com/,Analytics,,,
+Verizon Ads,Verizon / Yahoo,https://www.verizonmedia.com/,Advertisement;Analytics;Identification;Location;Profiling,,com.verizon.ads|com.verizondigitalmedia.mobile.|com.oath.mobile.,
+Verve,Verve,https://www.verve.com,Advertisement,,com.vervewireless.advert.,
+Viewpoint Analytics,Viewpoint Analytics,https://www.viewpoint.com/blog/ready-set-report-getting-started-in-viewpoint-analytics-is-easier-than-you-think,,,,
+Virgo Mobile,Virgo Mobile,http://virgomobile.com/,Advertisement,,com.virgo.ads.,
+Vivo Push SDK,Vivo Push SDK,https://developer.vivo.com/home,,,com.vivo.push.sdk.,
+VKontakte SDK,VKontakte SDK,https://vksdk.github.io/vk-sdk-android/,Identification,,com.vk.sdk.|com.vk.api.sdk.,
+Vodafone NetPerform,Vodafone NetPerform,https://www.vodafone.com/,Analytics;Location;Profiling,,com.vodafone.netperform.runtime.,
+Vpon,Vpon,https://www.vpon.com/,Advertisement;Analytics;Profiling,,com.vpon.ads|com.vpadn.analytics|com.vpadn.ads.|com.vpadn.widget.,
+VServ,VServ,http://www.vserv.com,,,mobi.vserv.android.adengine.,
+Vungle,Vungle / Liftoff,https://vungle.com,Advertisement,ads.api.vungle.com;akamai.vungle-cdn.vungle.com;api.vungle.akadns.net;api.vungle.com;bd.vungle.com;billboard.vungle.com;cdn-lb.vungle.com;ci.vungle.com;data.vungle.com;ingest.vungle.com;jaeger.vungle.com;ltv-data-api.kube-prod.vungle.com;monitoring.vungle.com;ssl.vungle.com;v.vungle.com,com.vungle.publisher.|com.vungle.warren.,ads\.api\.vungle\.com|akamai\.vungle\-cdn\.vungle\.com|api\.vungle\.akadns\.net|api\.vungle\.com|bd\.vungle\.com|billboard\.vungle\.com|cdn\-lb\.vungle\.com|ci\.vungle\.com|data\.vungle\.com|ingest\.vungle\.com|jaeger\.vungle\.com|ltv\-data\-api\.kube\-prod\.vungle\.com|monitoring\.vungle\.com|ssl\.vungle\.com|v\.vungle\.com
+WalkMe/Abbi.io,WalkMe/Abbi.io,https://walkme.com,Advertisement;Analytics;Location;Profiling,,com.walkme.wmads|com.walkme.wmanalytics|com.walkme.wmcrosspromotion|abbi.io.abbisdk.,
+Wannads,Wannads,https://wannads.com/,Advertisement,,com.wannads.sdk.,
+WapStart.Plus1,WapStart.Plus1,https://wapstart.ru/en/,,,ru.wapstart.plus1.sdk.,
+Weborama,Weborama,https://www.weborama.com,Analytics,weborama.fr;weborama.net,com.weborama.,weborama\.fr|weborama\.net
+Webtrekk,Webtrekk,https://www.webtrekk.com/,Analytics,,com.webtrekk.webtrekksdk,
+Webtrends,Webtrends,https://www.webtrends.com/,Analytics,dc.webtrends.com;webtrends.com,com.webtrends.mobile.analytics.|com.webtrends.mobile.android,dc\.webtrends\.com|webtrends\.com
+WeChat Location,Tencent,https://wechat.com,,map.qq.com,com.tencent.map.geolocation|com.tencent.mm.plugin.location.|com.tencent.mm.plugin.location_soso.|com.tencent.mm.plugin.location_google,map\.qq\.com
+Weibo DeviceID,Tencent,https://4hou.win/wordpress/?author=1190,Identification,,com.sina.deviceidjnisdk,
+Weplan,Weplan,https://www.weplananalytics.com/en,Analytics,api.weplan-app.com,com.cumberland.weplansdk,api.weplan-app.com
+Widespace,Widespace,http://widespace.com,,widespace.com,com.widespace.,widespace\.com
+WonderPush,WonderPush,https://www.wonderpush.com/,Profiling,api.wonderpush.com,com.wonderpush,api.wonderpush.com
+Woopra,Woopra,https://github.com/Woopra/woopra-android-sdk,,,com.woopra.tracking.,
+Woorlds,Woorlds,http://woorlds.com,Analytics;Location,,com.woorlds.woorldssdk.,
+Wootric,Wootric,http://wootric.com,Analytics,wootric.com;wootric.com.herokudns.com,com.wootric.androidsdk.,.wootric\.com\.herokudns\.com|wootric\.com
+Wortise,Wortise,https://wortise.com,Advertisement,,com.wortise.,
+X-Mode,Amazon,https://xmode.io/,Analytics;Location,api.myendpoint.io;api.smartechmetrics.com;bin5y4muil.execute-api.us-east-1.amazonaws.com,io.xmode.BcnConfig|io.xmode.locationsdk|io.mysdk.,api\.myendpoint\.io|bin5y4muil\.execute-api\.us-east-1\.amazonaws\.com|api\.smartechmetrics\.com
+Xiaomi Push Service,Xiaomi Push Service,https://dev.mi.com/console/doc/detail?pId=1244,Identification,app.chat.xiaomi.net,com.xiaomi.push|com.xiaomi.mipush.,app\.chat\.xiaomi\.net|42\.62\.94\.2|114\.54\.23\.2|111\.13\.142\.2|111\.206\.200\.2
+Xiti,Xiti,http://Xiti.com,,,,
+Yahoo Ads,Verizon / Yahoo,https://gemini.yahoo.com/advertiser/home,,,com.yahoo.ads.,
+Yahoo!Japan DataShare,Verizon / Yahoo,https://www.yahoo.co.jp/,Analytics,,jp.co.yahoo.android.yssens.YSSensDataShareService|jp.co.yahoo.yconnect.sdk.SharedDataService|jp.co.yahoo.android.hssens.HSSensDataShareService|jp.co.yahoo.yconnect.sso.ShowPromotionViewActivity|jp.co.yahoo.android.haas.AgoopReceiver|jp.co.yahoo.android.yssens.YSSensActivityLifecycleContentProvider|jp.co.yahoo.android.yssens.YSSensBeaconer|jp.co.yahoo.android.yssens.YSSensAnalytics,
+Yandex Ad,Yandex,https://www.yandex.com/,Advertisement,analytics.mobile.yandex.net;appmetrica.yandex.com;banners-slb.mobile.yandex.net;banners.mobile.yandex.net;mc.yandex.ru;report.appmetrica.yandex.net;startup.mobile.yandex.net,com.yandex.mobile.ads,analytics\.mobile\.yandex\.net|appmetrica\.yandex\.com|banners-slb\.mobile\.yandex\.net|banners\.mobile\.yandex\.net|mc\.yandex\.ru|report\.appmetrica\.yandex\.net|startup\.mobile\.yandex\.net
+Yext,Yext,https://www.yext.com/,,,com.yext.locationsdk.,
+Yieldlab,Yieldlab,https://yieldlab.com/,,yieldlab.net.edgekey.net,com.yieldlab.,yieldlab.net.edgekey.net
+Yinzcam Sobek,Yinzcam Sobek,http://www.yinzcam.com/,Advertisement;Analytics;Location,analytics.yinzcam.com,com.yinzcam.sobek,analytics\.yinzcam\.com
+Yoadx,Yoadx,https://yoadx.com/,Advertisement,,com.yoadx.yoadx.,
+YOC VIS.X,YOC VIS.X,https://yoc.com,Advertisement,yoc-performance.com;yoc.com,com.yoc.visx,yoc-performance\.com|yoc\.com
+YouAppi,YouAppi,https://www.youappi.com,,,com.youappi.sdk.,
+Yougoodtech,Yougoodtech,http://www.yougoodtech.com/,,,com.yougood.basebusiness.|com.yougoodtech.,
+Youmi,Youmi,https://www.youmi.net/,,aos.wall.youmi.net;au.youmi.net;youmi.net,net.youmi,aos\.wall\.youmi\.net|au\.youmi\.net|youmi\.net
+Yueying Crash SDK,Yueying Crash SDK,https://yueying-docs.effirst.com/,Analytics;Crash reporting,,com.uc.crashsdk|com.uc2.crashsdk,
+YuMe,YuMe,https://www.appbrain.com/stats/libraries/details/yume/yume,Advertisement,,com.yume.android,
+Zapr,Zapr,https://www.zapr.in/,Advertisement;Analytics;Location,zapr.in,com.redbricklane.zapr,.zapr\.in
+Zendesk,Zendesk,https://developer.zendesk.com/,,,zendesk.,
+Zendrive,Zendrive,https://www.zendrive.com/,Analytics;Location;Profiling,,com.zendrive.sdk.,
+Zenjoy,Zenjoy,http://www.zenjoy.net/,Advertisement,,com.zenjoy.ads,
+Zoho Analytics,Zoho Analytics,http://analytics.zoho.com/,Analytics,,com.zoho.zanalytics.,
+Zucks,Zucks,http://zucks.co.jp,,zucks.net,net.zucks.,zucks\.net
