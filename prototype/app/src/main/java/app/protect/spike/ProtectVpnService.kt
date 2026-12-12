@@ -8,9 +8,11 @@ import android.app.Service
 import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.graphics.BitmapFactory
+import android.net.ConnectivityManager
 import android.net.VpnService
 import android.os.Build
 import android.os.ParcelFileDescriptor
+import android.provider.Settings
 import android.util.Log
 
 /**
@@ -32,13 +34,33 @@ class ProtectVpnService : VpnService() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        if (intent?.action == ACTION_STOP) {
-            shutdown()
-            stopSelf()
-            return START_NOT_STICKY
+        when (intent?.action) {
+            ACTION_STOP -> {
+                shutdown(); stopSelf(); return START_NOT_STICKY
+            }
+            ACTION_PAUSE -> {
+                Stats.pauseMinutes(60); updateNotification(); return START_STICKY
+            }
+            ACTION_RESUME -> {
+                Stats.resume(); updateNotification(); return START_STICKY
+            }
         }
 
         if (tun != null) return START_STICKY
+
+        if (isStrictPrivateDns()) {
+            Stats.lastError = STRICT_PRIVATE_DNS_ERROR
+            Stats.running = false
+            // MainActivity starts this service with startForegroundService() (O+),
+            // so we must call startForeground() even when refusing to start.
+            startInForeground(
+                title = "Protect can't start",
+                text = "Strict Private DNS is on. Set Private DNS to Automatic or Off.",
+            )
+            stopForeground(STOP_FOREGROUND_REMOVE)
+            stopSelf()
+            return START_NOT_STICKY
+        }
 
         startInForeground()
 
@@ -65,12 +87,13 @@ class ProtectVpnService : VpnService() {
             Stats.rules = matcher.size
 
             tun = descriptor
-            proxy = DnsProxy(this, descriptor, matcher).also { dnsProxy ->
+            proxy = DnsProxy(this, descriptor, matcher, bypass = { Stats.isPaused() }).also { dnsProxy ->
                 thread = Thread({ dnsProxy.run() }, "protect-dns").also { it.start() }
             }
 
             Stats.running = true
             Stats.lastError = null
+            updateNotification()
             START_STICKY
         } catch (e: Exception) {
             Stats.lastError = e.message
@@ -83,6 +106,10 @@ class ProtectVpnService : VpnService() {
 
     override fun onRevoke() {
         Log.i(TAG, "VPN permission revoked")
+        Stats.lastError = "VPN permission was revoked by the system or another VPN."
+        // Do not clear the user's "enabled" preference here; revocation can come
+        // from another VPN or the system. BootReceiver will only restart if VPN
+        // consent is still granted.
         shutdown()
         stopSelf()
     }
@@ -117,38 +144,82 @@ class ProtectVpnService : VpnService() {
         manager.createNotificationChannel(channel)
     }
 
-    private fun startInForeground() {
-        val contentIntent = PendingIntent.getActivity(
-            this,
-            0,
-            Intent(this, MainActivity::class.java),
-            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
-        )
-
-        val largeIcon = BitmapFactory.decodeResource(resources, R.drawable.logo)
-
-        val notification = Notification.Builder(this, CHANNEL_ID)
-            .setContentTitle("Protect is on")
-            .setContentText("Blocking known tracker domains on this device")
-            .setSmallIcon(android.R.drawable.ic_lock_lock)
-            .setLargeIcon(largeIcon)
-            .setOngoing(true)
-            .setContentIntent(contentIntent)
-            .build()
-
+    private fun startInForeground(
+        title: String = "Protect is on",
+        text: String = "Blocking known tracker domains on this device",
+    ) {
+        val notification = buildNotification(title, text)
         if (Build.VERSION.SDK_INT >= 34) {
-            startForeground(
-                NOTIFICATION_ID,
-                notification,
-                ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE,
-            )
+            startForeground(NOTIFICATION_ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE)
         } else {
             startForeground(NOTIFICATION_ID, notification)
         }
     }
 
+    private fun updateNotification() {
+        val nm = getSystemService(NotificationManager::class.java)
+        val paused = Stats.isPaused()
+        val title = if (paused) "Protect is paused" else "Protect is on"
+        val text = if (paused) {
+            "Tracking protection paused. Tap to resume."
+        } else {
+            "Blocked ${Stats.blocked.get()} · Allowed ${Stats.allowed.get()}"
+        }
+        nm.notify(NOTIFICATION_ID, buildNotification(title, text))
+    }
+
+    private fun buildNotification(title: String, text: String): Notification {
+        val contentIntent = PendingIntent.getActivity(
+            this, 0, Intent(this, MainActivity::class.java),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+        )
+        val pauseIntent = PendingIntent.getService(
+            this, 1,
+            Intent(this, ProtectVpnService::class.java).setAction(if (Stats.isPaused()) ACTION_RESUME else ACTION_PAUSE),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+        )
+        val largeIcon = BitmapFactory.decodeResource(resources, R.drawable.logo)
+        val actionLabel = if (Stats.isPaused()) "Resume" else "Pause"
+        return Notification.Builder(this, CHANNEL_ID)
+            .setContentTitle(title)
+            .setContentText(text)
+            .setSmallIcon(android.R.drawable.ic_lock_lock)
+            .setLargeIcon(largeIcon)
+            .setOngoing(true)
+            .setContentIntent(contentIntent)
+            .addAction(Notification.Action.Builder(null, actionLabel, pauseIntent).build())
+            .build()
+    }
+
+    private fun foregroundType(): Int =
+        if (Build.VERSION.SDK_INT >= 34) ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE else 0
+
+    private fun isStrictPrivateDns(): Boolean {
+        // Android 9+ "Private DNS" has three modes:
+        //   off          - use network DNS (cleartext)
+        //   opportunistic- use DoT if the network's DNS supports it, else cleartext
+        //   hostname     - strict DoT to a specific provider (e.g. one.one.one.one)
+        //
+        // This spike is DNS-only: it routes a single /32 to a local DNS stub. In
+        // strict/hostname mode Android's resolver tries to validate a private DNS
+        // provider and marks DNS broken instead of using our local resolver. We fail
+        // closed with an explicit message rather than silently breaking connectivity.
+        val mode = (Settings.Global.getString(contentResolver, "private_dns_mode") ?: "off")
+            .lowercase()
+        return mode == "hostname" || mode == "strict"
+    }
+
     companion object {
         const val ACTION_STOP = "app.protect.spike.STOP"
+        const val ACTION_PAUSE = "app.protect.spike.PAUSE"
+        const val ACTION_RESUME = "app.protect.spike.RESUME"
+
+        private const val STRICT_PRIVATE_DNS_ERROR =
+            "Private DNS is set to a specific provider (strict mode). " +
+                "Protect's DNS-only blocker can't run with strict Private DNS because Android " +
+                "will bypass or break the local DNS tunnel. " +
+                "Set Private DNS to Automatic (opportunistic) or Off, then enable Protect. " +
+                "Settings > Network & internet/Connections > Private DNS."
 
         private const val TAG = "ProtectVpnService"
         private const val CHANNEL_ID = "protect_status"

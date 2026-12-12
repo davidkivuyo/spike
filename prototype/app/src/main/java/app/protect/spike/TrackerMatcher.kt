@@ -48,11 +48,14 @@ class TrackerMatcher private constructor(
     val allowSize: Int get() = allow.size
 
     companion object {
+        @Volatile var lastAllowCount: Int = 0
+            private set
         private const val TAG = "TrackerMatcher"
 
         fun from(context: Context): TrackerMatcher {
             val domains = readDomainList(context, "blocklist.txt", 2048)
             val allow = readDomainList(context, "allowlist.txt", 32)
+            lastAllowCount = allow.size
             Log.i(TAG, "Loaded ${domains.size} blocked domains, ${allow.size} allowlist exceptions")
             return TrackerMatcher(domains, allow)
         }

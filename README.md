@@ -51,6 +51,9 @@ apps → DNS query → TUN (10.111.222.2/32) → Protect
 - The VPN routes **only** its own DNS `/32`, so non-DNS traffic never enters the
   tunnel. No TCP/IP stack, no throughput cost.
 - The bundled blocklist is loaded from `app/src/main/assets/blocklist.txt`.
+- A small allowlist (`app/src/main/assets/allowlist.txt`) overrides the blocklist
+  for essential platform endpoints (e.g. FCM `mtalk.google.com`) so push
+  notifications are not broken by broad parent-domain rules.
 - The UI shows status, blocked/allowed counts, and recent DNS activity.
 - The launcher icon, round icon and in-app header logo are generated from
   `prototype/design/applogo.png` by `tools/make_icons.py` (adaptive icon on
@@ -193,9 +196,10 @@ nominatively for identification only.
 - [x] Merged tracker catalog + blocklist pipeline
 - [x] Buildable DNS-only VPN spike
 - [x] Emulator smoke test (Android 36)
+- [x] Physical-device smoke test (Samsung SM-A135F, Android 12) — DNS block confirmed; FCM over-block found+fixed; see `docs/SPIKE-FINDINGS.md`
 - [ ] Physical-device QA (Pixel/Samsung/Xiaomi)
 - [ ] Per-app attribution + Room event log
-- [ ] Signed blocklist updates
+- [ ] Signed blocklist/allowlist updates
 - [ ] Full-tunnel SNI/IP blocking
 - [ ] F-Droid release
 

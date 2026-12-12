@@ -44,6 +44,10 @@ class MainActivity : Activity() {
         super.onCreate(savedInstanceState)
         setContentView(buildUi())
         askForNotifications()
+        maybeShowDisclosure()
+        if (intent?.getBooleanExtra(EXTRA_AUTO_START, false) == true) {
+            handler.postDelayed({ if (!Stats.running) enableProtection() }, 600)
+        }
     }
 
     override fun onResume() {
@@ -125,6 +129,13 @@ class MainActivity : Activity() {
         })
         root.addView(buttons)
 
+        val pauseRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        val pauseBtn = Button(this).apply { text = "Pause 1h"; setOnClickListener { pauseProtection(60) } }
+        val resumeBtn = Button(this).apply { text = "Resume"; setOnClickListener { resumeProtection() } }
+        pauseRow.addView(pauseBtn, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(8); topMargin = dp(8) })
+        pauseRow.addView(resumeBtn, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginStart = dp(8); topMargin = dp(8) })
+        root.addView(pauseRow)
+
         error = TextView(this).apply {
             textSize = 13f
             setTextColor(Color.rgb(180, 0, 0))
@@ -177,6 +188,11 @@ class MainActivity : Activity() {
     }
 
     private fun enableProtection() {
+        val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
+        if (!prefs.getBoolean(KEY_DISCLOSURE_ACCEPTED, false)) {
+            maybeShowDisclosure(force = true)
+            return
+        }
         val prepareIntent = VpnService.prepare(this)
         if (prepareIntent != null) {
             startActivityForResult(prepareIntent, REQUEST_VPN)
@@ -185,17 +201,63 @@ class MainActivity : Activity() {
         }
     }
 
+    private fun maybeShowDisclosure(force: Boolean = false) {
+        val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
+        if (!force && prefs.getBoolean(KEY_DISCLOSURE_ACCEPTED, false)) return
+        val message = "Protect uses Android's local VPN to see DNS names that apps try to contact.\n\n" +
+            "• It runs on this device only. No remote server, no account, no telemetry.\n" +
+            "• It blocks known tracker domains and lets other traffic continue.\n" +
+            "• It cannot read encrypted HTTPS content.\n" +
+            "• Private DNS provider hostname (strict) is incompatible with this DNS-only mode. Use Automatic or Off.\n" +
+            "• DNS-only mode cannot block trackers that use hardcoded IPs/DoH inside apps.\n\n" +
+            "Enable only if you understand and consent."
+        val root = ScrollView(this).apply {
+            addView(TextView(this@MainActivity).apply {
+                text = message
+                setPadding(dp(24), dp(20), dp(24), dp(8))
+                textSize = 14f
+            })
+        }
+        android.app.AlertDialog.Builder(this)
+            .setTitle("Before enabling protection")
+            .setView(root)
+            .setCancelable(!force)
+            .setNegativeButton("Not now") { d, _ -> d.dismiss() }
+            .setPositiveButton("I understand") { d, _ ->
+                prefs.edit().putBoolean(KEY_DISCLOSURE_ACCEPTED, true).apply()
+                d.dismiss()
+            }
+            .show()
+    }
+
     private fun startVpn() {
+        getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(KEY_ENABLED, true).apply()
         val intent = Intent(this, ProtectVpnService::class.java)
         startForegroundService(intent)
         status.postDelayed({ render() }, 500)
     }
 
     private fun disableProtection() {
+        getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(KEY_ENABLED, false).apply()
         val intent = Intent(this, ProtectVpnService::class.java)
             .setAction(ProtectVpnService.ACTION_STOP)
         startService(intent)
+        Stats.resume()
         status.postDelayed({ render() }, 500)
+    }
+
+    private fun pauseProtection(minutes: Int) {
+        if (!Stats.running) return
+        Stats.pauseMinutes(minutes)
+        startService(Intent(this, ProtectVpnService::class.java).setAction(ProtectVpnService.ACTION_PAUSE))
+        render()
+    }
+
+    private fun resumeProtection() {
+        if (!Stats.running) return
+        Stats.resume()
+        startService(Intent(this, ProtectVpnService::class.java).setAction(ProtectVpnService.ACTION_RESUME))
+        render()
     }
 
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
@@ -210,9 +272,20 @@ class MainActivity : Activity() {
 
     private fun render() {
         val running = Stats.running
-        status.text = if (running) "ON — blocking locally" else "OFF"
-        status.setTextColor(if (running) Color.rgb(0, 130, 70) else Color.rgb(170, 40, 40))
-        rules.text = "Blocklist: ${Stats.rules} domains"
+        val paused = Stats.isPaused()
+        status.text = when {
+            !running -> "OFF"
+            paused -> "PAUSED — traffic allowed"
+            else -> "ON — blocking locally"
+        }
+        status.setTextColor(
+            when {
+                !running -> Color.rgb(170, 40, 40)
+                paused -> Color.rgb(180, 120, 0)
+                else -> Color.rgb(0, 130, 70)
+            }
+        )
+        rules.text = "Blocklist: ${Stats.rules} domains · allow ${TrackerMatcher.lastAllowCount} FCM/platform exceptions"
         counts.text = "Blocked ${Stats.blocked.get()}   ·   Allowed ${Stats.allowed.get()}"
 
         val message = Stats.lastError
@@ -223,11 +296,15 @@ class MainActivity : Activity() {
             error.text = message
         }
 
+        val top = Stats.topBlockedApps(5)
+        val topText = if (top.isEmpty()) "" else {
+            "\n\nTop blocked apps:\n" + top.joinToString("\n") { (pkg, n) -> "  $n  ${pkg.substringAfterLast('.')}" }
+        }
         val lines = Stats.snapshot()
         events.text = if (lines.isEmpty()) {
-            "No DNS activity yet. Enable protection, then open another app."
+            "No DNS activity yet. Enable protection, then open another app.$topText"
         } else {
-            lines.joinToString("\n")
+            lines.joinToString("\n") + topText
         }
 
         enableButton.isEnabled = !running
@@ -248,5 +325,9 @@ class MainActivity : Activity() {
 
     companion object {
         private const val REQUEST_VPN = 1
+        private const val PREFS = "protect_prefs"
+        private const val KEY_DISCLOSURE_ACCEPTED = "disclosure_accepted_v1"
+        private const val KEY_ENABLED = "protection_enabled"
+        const val EXTRA_AUTO_START = "auto_start"
     }
 }

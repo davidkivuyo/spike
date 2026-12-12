@@ -1,6 +1,7 @@
 package app.protect.spike
 
 import android.net.VpnService
+import android.os.Build
 import android.os.ParcelFileDescriptor
 import android.util.Log
 import java.io.FileInputStream
@@ -29,6 +30,7 @@ class DnsProxy(
     tun: ParcelFileDescriptor,
     private val matcher: TrackerMatcher,
     private val upstream: InetAddress = InetAddress.getByName("1.1.1.1"),
+    private val bypass: () -> Boolean = { false },
 ) {
     private val input = FileInputStream(tun.fileDescriptor)
     private val output = FileOutputStream(tun.fileDescriptor)
@@ -87,7 +89,7 @@ class DnsProxy(
 
         val query = frame.copyOfRange(ihl + 8, dnsEnd)
         val question = parseQuestion(query) ?: return
-        val blocked = matcher.isBlocked(question.name)
+        val blocked = !bypass() && matcher.isBlocked(question.name)
 
         val response = if (blocked) {
             buildNxdomain(query, question)
@@ -99,7 +101,8 @@ class DnsProxy(
             // Reply from the VPN's DNS address (original destination) to the app
             // (original source), not the other way around.
             sendResponse(dstIp, 53, srcIp, srcPort, response)
-            Stats.record(question.name, blocked)
+            val pkg = resolvePackage(srcIp, srcPort, dstIp, dstPort)
+            Stats.record(question.name, blocked, pkg)
         }
     }
 
@@ -239,6 +242,22 @@ class DnsProxy(
             sum = (sum and 0xFFFF) + (sum ushr 16)
         }
         return sum.inv() and 0xFFFF
+    }
+
+    private fun resolvePackage(srcIp: ByteArray, srcPort: Int, dstIp: ByteArray, dstPort: Int): String? {
+        if (Build.VERSION.SDK_INT < 29) return null
+        return try {
+            val uid = vpn.getSystemService(android.net.ConnectivityManager::class.java)
+                .getConnectionOwnerUid(
+                    android.system.OsConstants.IPPROTO_UDP,
+                    java.net.InetSocketAddress(java.net.InetAddress.getByAddress(srcIp), srcPort),
+                    java.net.InetSocketAddress(java.net.InetAddress.getByAddress(dstIp), dstPort),
+                )
+            if (uid == android.os.Process.INVALID_UID || uid < 0) return null
+            vpn.packageManager.getPackagesForUid(uid)?.firstOrNull()
+        } catch (_: Exception) {
+            null
+        }
     }
 
     private fun u8(data: ByteArray, offset: Int): Int = data[offset].toInt() and 0xFF
