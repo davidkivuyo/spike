@@ -89,7 +89,11 @@ class DnsProxy(
 
         val query = frame.copyOfRange(ihl + 8, dnsEnd)
         val question = parseQuestion(query) ?: return
-        val blocked = !bypass() && matcher.isBlocked(question.name)
+        val pkg = resolvePackage(srcIp, srcPort, dstIp, dstPort)
+        val appBypassed = pkg != null && RulesStore.isAppBypassed(vpn, pkg)
+        val userAllow = RulesStore.allowDomains(vpn)
+        val userBlock = RulesStore.blockDomains(vpn)
+        val blocked = !bypass() && !appBypassed && matcher.isBlocked(question.name, userAllow, userBlock)
 
         val response = if (blocked) {
             buildNxdomain(query, question)
@@ -101,7 +105,6 @@ class DnsProxy(
             // Reply from the VPN's DNS address (original destination) to the app
             // (original source), not the other way around.
             sendResponse(dstIp, 53, srcIp, srcPort, response)
-            val pkg = resolvePackage(srcIp, srcPort, dstIp, dstPort)
             Stats.record(question.name, blocked, pkg)
         }
     }

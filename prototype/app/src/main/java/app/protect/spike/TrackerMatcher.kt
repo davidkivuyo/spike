@@ -6,28 +6,40 @@ import android.util.Log
 /**
  * Suffix matcher for tracker hostnames.
  *
- * `ads.example.tracker.com` is checked as:
- *   ads.example.tracker.com -> example.tracker.com -> tracker.com
- *
- * The allowlist is checked first and wins over a blocked parent. This is
- * required for platform infrastructure such as `mtalk.google.com` (FCM push),
- * which lives under the broadly-listed `google.com` tracking domain.
- *
- * The real app adds the Public Suffix List, first-party owner comparison,
- * per-app exceptions and user overrides. The spike keeps only the core suffix
- * walk.
+ * Precedence (highest first):
+ *  - user allow (domain)  -> allow
+ *  - user block (domain)  -> block
+ *  - built-in allowlist   -> allow (platform exceptions, e.g. FCM)
+ *  - built-in blocklist   -> block (suffix walk)
+ *  - default              -> allow
  */
 class TrackerMatcher private constructor(
     private val blocked: Set<String>,
     private val allow: Set<String> = emptySet(),
 ) {
 
-    fun isBlocked(host: String): Boolean {
+    fun isBlocked(host: String, userAllow: Set<String> = emptySet(), userBlock: Set<String> = emptySet()): Boolean {
         val normalized = host.lowercase().trim().trimEnd('.')
         if (normalized.isEmpty()) return false
 
-        // Allowlist first: a specific allow entry must override a blocked parent.
         var candidate = normalized
+        while (true) {
+            if (candidate in userAllow) return false
+            val dot = candidate.indexOf('.')
+            if (dot < 0) break
+            candidate = candidate.substring(dot + 1)
+        }
+
+        candidate = normalized
+        while (true) {
+            if (candidate in userBlock) return true
+            val dot = candidate.indexOf('.')
+            if (dot < 0) break
+            candidate = candidate.substring(dot + 1)
+        }
+
+        // Built-in allowlist first: a specific allow entry must override a blocked parent.
+        candidate = normalized
         while (true) {
             if (candidate in allow) return false
             val dot = candidate.indexOf('.')

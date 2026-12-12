@@ -136,6 +136,13 @@ class MainActivity : Activity() {
         pauseRow.addView(resumeBtn, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginStart = dp(8); topMargin = dp(8) })
         root.addView(pauseRow)
 
+        val toolsRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        fun toolBtn(label: String, cb: () -> Unit) = Button(this).apply { text = label; textSize = 12f; setOnClickListener { cb() } }
+        toolsRow.addView(toolBtn("Apps") { showAppsDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
+        toolsRow.addView(toolBtn("Rules") { showRulesDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
+        toolsRow.addView(toolBtn("Fix breakage") { showFixBreakageDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { topMargin = dp(8) })
+        root.addView(toolsRow)
+
         error = TextView(this).apply {
             textSize = 13f
             setTextColor(Color.rgb(180, 0, 0))
@@ -173,9 +180,10 @@ class MainActivity : Activity() {
         })
 
         root.addView(TextView(this).apply {
-            text = "Spike limitations: DNS lookups only. Apps that use DNS-over-HTTPS, " +
-                "hardcoded IPs or a private DNS server can bypass this. A private DNS " +
-                "setting may also prevent blocking. See docs/PLAN.md for the full design."
+            text = "Limitations: DNS lookups only. Apps can bypass via DNS-over-HTTPS, " +
+                "hardcoded IPs, or Private DNS hostname (strict) mode. Strict Private DNS " +
+                "is incompatible with this DNS-only mode (use Automatic/Off). " +
+                "Per-app bypass/allow rules apply to new DNS lookups."
             textSize = 12f
             setTextColor(Color.GRAY)
             setPadding(0, dp(24), 0, 0)
@@ -318,6 +326,93 @@ class MainActivity : Activity() {
         ) {
             requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 7)
         }
+    }
+
+    private fun showAppsDialog() {
+        val pm = packageManager
+        val apps = pm.getInstalledApplications(0)
+            .filter { pm.getLaunchIntentForPackage(it.packageName) != null || (it.flags and android.content.pm.ApplicationInfo.FLAG_SYSTEM) == 0 }
+            .sortedBy { (pm.getApplicationLabel(it) ?: it.packageName).toString().lowercase() }
+            .take(120)
+        val labels = apps.map {
+            val name = pm.getApplicationLabel(it).toString()
+            val bypass = RulesStore.isAppBypassed(this, it.packageName)
+            (if (bypass) "[BYPASS] " else "") + name + "\n" + it.packageName
+        }.toTypedArray()
+        val checked = apps.map { RulesStore.isAppBypassed(this, it.packageName) }.toBooleanArray()
+        android.app.AlertDialog.Builder(this)
+            .setTitle("Apps (checked = bypass Protect)")
+            .setMultiChoiceItems(labels, checked) { _, which, isChecked ->
+                val pkg = apps[which].packageName
+                if (isChecked) RulesStore.addBypassApp(this, pkg) else RulesStore.removeBypassApp(this, pkg)
+            }
+            .setPositiveButton("Done", null)
+            .show()
+    }
+
+    private fun showRulesDialog() {
+        val allow = RulesStore.allowDomains(this).sorted()
+        val bypass = RulesStore.bypassedApps(this).sorted()
+        val msg = buildString {
+            append("Allowed domains (user):\n")
+            append(if (allow.isEmpty()) "(none)" else allow.joinToString("\n"))
+            append("\n\nBypassed apps:\n")
+            append(if (bypass.isEmpty()) "(none)" else bypass.joinToString("\n"))
+            append("\n\nBlocklist: ${Stats.rules} bundled domains; allowlist exceptions: ${TrackerMatcher.lastAllowCount}")
+        }
+        val root = ScrollView(this).apply { addView(TextView(this@MainActivity).apply { text = msg; setPadding(dp(20), dp(16), dp(20), dp(8)); textSize = 12f; typeface = Typeface.MONOSPACE }) }
+        android.app.AlertDialog.Builder(this)
+            .setTitle("Rules / allowlist")
+            .setView(root)
+            .setNeutralButton("Export") { _, _ -> exportRules() }
+            .setNegativeButton("Import") { _, _ -> promptImportRules() }
+            .setPositiveButton("Close", null)
+            .show()
+    }
+
+    private fun exportRules() {
+        try {
+            val f = java.io.File(getExternalFilesDir(null), "protect-rules.json")
+            f.writeText(RulesStore.exportJson(this))
+            Stats.lastError = "Exported rules to ${f.absolutePath}"
+            render()
+        } catch (e: Exception) {
+            Stats.lastError = "Export failed: ${e.message}"; render()
+        }
+    }
+
+    private fun promptImportRules() {
+        val input = android.widget.EditText(this).apply { hint = "Paste JSON export here" }
+        android.app.AlertDialog.Builder(this)
+            .setTitle("Import rules JSON")
+            .setView(input)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Import") { _, _ ->
+                val res = RulesStore.importJson(this, input.text.toString())
+                Stats.lastError = res.fold(onSuccess = { "Rules imported" }, onFailure = { "Import failed: ${it.message}" })
+                render()
+            }
+            .show()
+    }
+
+    private fun showFixBreakageDialog() {
+        val recentBlocked = Stats.snapshot().filter { it.contains(" BLOCK ") }.take(20)
+        if (recentBlocked.isEmpty()) {
+            Stats.lastError = "No recent blocked domains to allow."
+            render(); return
+        }
+        val domains = recentBlocked.map { line -> line.substringAfterLast("  ").trim() }.distinct().take(15)
+        val items = domains.toTypedArray()
+        android.app.AlertDialog.Builder(this)
+            .setTitle("Allow a recently blocked domain")
+            .setItems(items) { _, which ->
+                val d = domains[which]
+                RulesStore.addAllowDomain(this, d)
+                Stats.lastError = "Allowed $d (applies to new lookups)."
+                render()
+            }
+            .setNegativeButton("Cancel", null)
+            .show()
     }
 
     private fun dp(value: Int): Int =
