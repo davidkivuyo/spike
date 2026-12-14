@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Same monochrome system in night mode -->
+    <!-- Bugatti monochrome - dark mode -->
     <color name="ic_launcher_background">#000000</color>
     <color name="bg">#000000</color>
     <color name="surface">#000000</color>
