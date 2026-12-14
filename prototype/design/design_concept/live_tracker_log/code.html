@@ -1,0 +1,287 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Tracker Log — Barricade</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#ffffff',
+        'on-primary': '#000000',
+        'secondary': '#999999',
+        'on-secondary': '#000000',
+        'surface': '#000000',
+        'on-surface': '#ffffff',
+        'on-surface-variant': '#999999',
+        'outline': '#999999',
+        'outline-variant': '#333333',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '6px',
+        'DEFAULT': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '6px',
+        'md': '12px',
+        'lg': '24px',
+        'xl': '36px',
+        '2xl': '48px',
+        '3xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"Unbounded"', 'sans-serif'],
+        'headline': ['"Unbounded"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['104px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-md': ['60px', { lineHeight: '1.05', letterSpacing: '1.4px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '1.08', letterSpacing: '1.2px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '1.11', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '1.11', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['20px', { lineHeight: '1.4', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.5', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '1.43', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '1.43', letterSpacing: '1.4px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '1.33', letterSpacing: '1.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.33', letterSpacing: '1.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&amp;family=Space+Mono:wght@400&amp;family=Unbounded:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+
+  <div class="min-h-[884px] flex flex-col justify-between max-w-md mx-auto bg-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Shell (verbatim parity) -->
+    <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-lg py-md flex items-center justify-between gap-md">
+      <div class="flex items-center gap-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmKbgdX4lrhqRDXj88QiANBar0M6P6qZY8gMjlfr_ycq2sbsRSd1SpH6pwk5uul9VXFv74_Ks9q4Yp6AGqnZbJyEtTo1D10QaitpZvKS13Y8p72fvr0urI1zgajAYh4-GZhVW8qba83MTXZYYWRheXDkEWajYzCcrxl99vH4p8RHEQMZtiUZeXkG-bnMECU6-DGxkrDbm6JB_XNtQCOHXWEp52YYfjP-g16zIijm4aiw2DVvhmDtfnf2I" alt="Barricade logo" class="w-9 h-9 object-contain bg-primary rounded-sm p-xs shrink-0">
+        
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="VPN and DNS settings" class="inline-flex items-center justify-center rounded-sm border border-outline bg-transparent text-on-surface p-sm hover:border-primary active:opacity-70 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">tune</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-2xl px-lg py-xl pb-2xl">
+
+      <!-- Hero Telemetry Header -->
+      <section aria-labelledby="log-hero-label" class="flex flex-col items-start gap-lg pt-md pb-xl border-b border-outline-variant">
+        <span id="log-hero-label" class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">
+          REAL-TIME TELEMETRY STREAM
+        </span>
+
+        <div class="flex flex-col gap-xs">
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface uppercase tabular-nums">1,428 DROPPED</h1>
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty max-w-prose">Packet-level DNS and SNI requests intercepted before leaving your Android device.</p>
+        </div>
+
+        <!-- Vendor Filter Pills -->
+        <div class="flex flex-wrap items-center gap-md pt-xs" role="group" aria-label="Filter tracker log by vendor">
+          <button type="button" data-filter="all" aria-pressed="true" class="log-filter-btn inline-flex items-center justify-center rounded-full border border-primary bg-primary text-on-primary px-lg py-sm font-label text-label-md uppercase transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">ALL</span>
+          </button>
+          <button type="button" data-filter="meta" aria-pressed="false" class="log-filter-btn inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-lg py-sm font-label text-label-md uppercase hover:border-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">META</span>
+          </button>
+          <button type="button" data-filter="google" aria-pressed="false" class="log-filter-btn inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-lg py-sm font-label text-label-md uppercase hover:border-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">GOOGLE</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Intercepted Stream -->
+      <section aria-labelledby="stream-heading" class="flex flex-col gap-md">
+        <div class="flex items-center justify-between gap-md">
+          <h2 id="stream-heading" class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">
+            INTERCEPTED REQUESTS
+          </h2>
+          <span id="stream-count" class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">
+            6 SHOWN
+          </span>
+        </div>
+
+        <!-- COMPONENT: list-two-line -->
+        <ul id="tracker-log-list" data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="divide-y divide-outline-variant border-t border-b border-outline-variant">
+          <li class="log-row py-md flex items-center justify-between gap-md" data-vendor="meta">
+            <div class="flex flex-col gap-xs min-w-0">
+              <div class="flex items-center gap-md">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Instagram</span>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">01:14:22</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase truncate" data-design-text-token="label-sm">GRAPH.FACEBOOK.COM · META</span>
+            </div>
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase shrink-0">
+              <span data-design-text-token="label-sm">DROPPED</span>
+            </span>
+          </li>
+
+          <li class="log-row py-md flex items-center justify-between gap-md" data-vendor="google">
+            <div class="flex flex-col gap-xs min-w-0">
+              <div class="flex items-center gap-md">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Spotify</span>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">01:14:19</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase truncate" data-design-text-token="label-sm">APP-MEASUREMENT.COM · GOOGLE</span>
+            </div>
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase shrink-0">
+              <span data-design-text-token="label-sm">DROPPED</span>
+            </span>
+          </li>
+
+          <li class="log-row py-md flex items-center justify-between gap-md" data-vendor="meta">
+            <div class="flex flex-col gap-xs min-w-0">
+              <div class="flex items-center gap-md">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Uber</span>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">01:14:11</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase truncate" data-design-text-token="label-sm">ANALYTICS.FACEBOOK.COM · META</span>
+            </div>
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase shrink-0">
+              <span data-design-text-token="label-sm">DROPPED</span>
+            </span>
+          </li>
+
+          <li class="log-row py-md flex items-center justify-between gap-md" data-vendor="google">
+            <div class="flex flex-col gap-xs min-w-0">
+              <div class="flex items-center gap-md">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Duolingo</span>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">01:13:58</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase truncate" data-design-text-token="label-sm">GOOGLEADS.G.DOUBLECLICK.NET</span>
+            </div>
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase shrink-0">
+              <span data-design-text-token="label-sm">DROPPED</span>
+            </span>
+          </li>
+
+          <li class="log-row py-md flex items-center justify-between gap-md" data-vendor="meta">
+            <div class="flex flex-col gap-xs min-w-0">
+              <div class="flex items-center gap-md">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">TikTok</span>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">01:13:44</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase truncate" data-design-text-token="label-sm">CONNECT.FACEBOOK.NET · META</span>
+            </div>
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase shrink-0">
+              <span data-design-text-token="label-sm">DROPPED</span>
+            </span>
+          </li>
+
+          <li class="log-row py-md flex items-center justify-between gap-md" data-vendor="google">
+            <div class="flex flex-col gap-xs min-w-0">
+              <div class="flex items-center gap-md">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Strava</span>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">01:13:31</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase truncate" data-design-text-token="label-sm">FIREBASE-SETTINGS.CRASHLYTICS</span>
+            </div>
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase shrink-0">
+              <span data-design-text-token="label-sm">DROPPED</span>
+            </span>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- Bottom App Navigation (verbatim shell, LIVE LOG active) -->
+    <nav aria-label="Primary navigation" class="sticky bottom-0 z-20 bg-surface border-t border-outline-variant px-lg py-md">
+      <ul class="grid grid-cols-3 gap-md">
+        <li>
+          <a href="../protection-home/ProtectionHome.html" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shield</span>
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">SHIELD</span>
+          </a>
+        </li>
+        <li>
+          <a href="#log" aria-current="page" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface border-b border-primary">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">terminal</span>
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">LIVE LOG</span>
+          </a>
+        </li>
+        <li>
+          <a href="../apps/Apps.html" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">apps</span>
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">APPS</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.log-filter-btn');
+      var rows = document.querySelectorAll('.log-row');
+      var countEl = document.getElementById('stream-count');
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', String(active));
+            if (active) {
+              b.classList.remove('border-outline', 'bg-surface', 'text-on-surface');
+              b.classList.add('border-primary', 'bg-primary', 'text-on-primary');
+            } else {
+              b.classList.remove('border-primary', 'bg-primary', 'text-on-primary');
+              b.classList.add('border-outline', 'bg-surface', 'text-on-surface');
+            }
+          });
+
+          var visible = 0;
+          rows.forEach(function (row) {
+            var vendor = row.getAttribute('data-vendor');
+            var show = filter === 'all' || vendor === filter;
+            row.hidden = !show;
+            if (show) visible += 1;
+          });
+          if (countEl) {
+            countEl.textContent = visible + ' SHOWN';
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protection Home — Barricade</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#ffffff',
+        'on-primary': '#000000',
+        'secondary': '#999999',
+        'on-secondary': '#000000',
+        'surface': '#000000',
+        'on-surface': '#ffffff',
+        'on-surface-variant': '#999999',
+        'outline': '#999999',
+        'outline-variant': '#333333',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '6px',
+        'DEFAULT': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '6px',
+        'md': '12px',
+        'lg': '24px',
+        'xl': '36px',
+        '2xl': '48px',
+        '3xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"Unbounded"', 'sans-serif'],
+        'headline': ['"Unbounded"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['104px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.05', letterSpacing: '0px', fontWeight: '400' }],
+        'display-md': ['60px', { lineHeight: '1.05', letterSpacing: '1.4px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '1.08', letterSpacing: '1.2px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '1.11', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '1.11', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['20px', { lineHeight: '1.4', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.5', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '1.43', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '1.43', letterSpacing: '1.4px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '1.33', letterSpacing: '1.2px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.33', letterSpacing: '1.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&amp;family=Space+Mono:wght@400&amp;family=Unbounded:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+
+  <div class="min-h-[884px] flex flex-col justify-between max-w-md mx-auto bg-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Shell -->
+    <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-lg py-md flex items-center justify-between gap-md">
+      <div class="flex items-center gap-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmKbgdX4lrhqRDXj88QiANBar0M6P6qZY8gMjlfr_ycq2sbsRSd1SpH6pwk5uul9VXFv74_Ks9q4Yp6AGqnZbJyEtTo1D10QaitpZvKS13Y8p72fvr0urI1zgajAYh4-GZhVW8qba83MTXZYYWRheXDkEWajYzCcrxl99vH4p8RHEQMZtiUZeXkG-bnMECU6-DGxkrDbm6JB_XNtQCOHXWEp52YYfjP-g16zIijm4aiw2DVvhmDtfnf2I" alt="Barricade logo" class="w-9 h-9 object-contain bg-primary rounded-sm p-xs shrink-0">
+        
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="VPN and DNS settings" class="inline-flex items-center justify-center rounded-sm border border-outline bg-transparent text-on-surface p-sm hover:border-primary active:opacity-70 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">tune</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col gap-2xl px-lg py-xl pb-2xl">
+
+      <!-- Hero Protection Focal Point -->
+      <section aria-labelledby="hero-metric-label" class="flex flex-col items-start gap-lg pt-md pb-xl border-b border-outline-variant">
+        <span id="hero-metric-label" class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">
+          AUTO-BLOCK · GOOGLE &amp; META
+        </span>
+
+        <div class="flex flex-col gap-xs">
+          <!-- COMPONENT: typography-display -->
+          <h1 id="blocked-counter" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface uppercase tabular-nums">1,428 BLOCKED</h1>
+          <!-- COMPONENT: typography-body -->
+          <p id="shield-summary" data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty max-w-prose">Silent background telemetry to Google and Meta endpoints is dropped locally before leaving your device.</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-md pt-xs">
+          <!-- COMPONENT: button-with-icon -->
+          <button id="global-shield-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" aria-pressed="true" class="inline-flex items-center justify-center gap-md rounded-full border border-primary bg-transparent text-primary px-lg py-md font-label text-label-lg uppercase hover:bg-primary hover:text-on-primary active:opacity-70 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+            <span id="shield-btn-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">shield</span>
+            <span id="shield-btn-label" data-design-text-token="label-lg">PAUSE SHIELD</span>
+          </button>
+
+          <!-- COMPONENT: badge-status -->
+          <span id="shield-mode-badge" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase">
+            <span data-design-text-token="label-sm">NO-CONSENT GUARD</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- Auto-Block Engines -->
+      <section aria-labelledby="engines-heading" class="flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <h2 id="engines-heading" class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">
+            TRACKER ENGINES
+          </h2>
+          <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">
+            2 ACTIVE
+          </span>
+        </div>
+
+        <div class="border-t border-outline-variant">
+          <!-- COMPONENT: toggle-description -->
+          <label data-component-id="toggle-description" data-component-type="toggle" data-component-variant="with-description" class="flex items-center justify-between gap-md py-md border-b border-outline-variant cursor-pointer">
+            <div class="flex flex-col gap-xs">
+              <div class="flex items-center gap-md">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Meta Graph &amp; Pixel</span>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">894</span>
+              </div>
+              <span class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm" id="toggle-desc-meta">Blocks Facebook SDK, Instagram telemetry, and graph.facebook.com.</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-describedby="toggle-desc-meta" class="engine-switch relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border border-primary bg-primary p-xs transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary">
+              <span class="switch-thumb inline-block h-4 w-4 rounded-full bg-on-primary transition-transform duration-state-change ease-state-change translate-x-5"></span>
+            </button>
+          </label>
+
+          <!-- COMPONENT: toggle-description -->
+          <label data-component-id="toggle-description" data-component-type="toggle" data-component-variant="with-description" class="flex items-center justify-between gap-md py-md border-b border-outline-variant cursor-pointer">
+            <div class="flex flex-col gap-xs">
+              <div class="flex items-center gap-md">
+                <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Google AdMob &amp; Firebase</span>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tabular-nums" data-design-text-token="label-sm">534</span>
+              </div>
+              <span class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm" id="toggle-desc-google">Drops app-measurement.com, DoubleClick, and silent analytics.</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-describedby="toggle-desc-google" class="engine-switch relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border border-primary bg-primary p-xs transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary">
+              <span class="switch-thumb inline-block h-4 w-4 rounded-full bg-on-primary transition-transform duration-state-change ease-state-change translate-x-5"></span>
+            </button>
+          </label>
+        </div>
+      </section>
+
+      <!-- Recent App Interceptions -->
+      <section aria-labelledby="interceptions-heading" class="flex flex-col gap-md">
+        <div class="flex items-center justify-between gap-md">
+          <h2 id="interceptions-heading" class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">
+            RECENT INTERCEPTIONS
+          </h2>
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center rounded-sm border border-outline bg-transparent text-on-surface px-md py-xs font-label text-label-sm uppercase hover:border-primary active:opacity-70 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">VIEW ALL</span>
+          </button>
+        </div>
+
+        <!-- COMPONENT: list-two-line -->
+        <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="divide-y divide-outline-variant border-t border-b border-outline-variant">
+          <li class="py-md flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Instagram</span>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">GRAPH.FACEBOOK.COM · NO CONSENT</span>
+            </div>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase tabular-nums shrink-0">
+              <span data-design-text-token="label-sm">412</span>
+            </span>
+          </li>
+
+          <li class="py-md flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Spotify</span>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">APP-MEASUREMENT.COM · BACKGROUND</span>
+            </div>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase tabular-nums shrink-0">
+              <span data-design-text-token="label-sm">286</span>
+            </span>
+          </li>
+
+          <li class="py-md flex items-center justify-between gap-md">
+            <div class="flex flex-col gap-xs">
+              <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Uber</span>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">META SDK &amp; FIREBASE · TELEMETRY</span>
+            </div>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center rounded-full border border-outline bg-surface text-on-surface px-md py-xs font-label text-label-sm uppercase tabular-nums shrink-0">
+              <span data-design-text-token="label-sm">194</span>
+            </span>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- Bottom App Navigation -->
+    <nav aria-label="Primary navigation" class="sticky bottom-0 z-20 bg-surface border-t border-outline-variant px-lg py-md">
+      <ul class="grid grid-cols-3 gap-md">
+        <li>
+          <a href="#shield" aria-current="page" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface border-b border-primary">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shield</span>
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">SHIELD</span>
+          </a>
+        </li>
+        <li>
+          <a href="#log" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">terminal</span>
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">LIVE LOG</span>
+          </a>
+        </li>
+        <li>
+          <a href="#apps" class="flex flex-col items-center justify-center gap-xs py-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">apps</span>
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">APPS</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var shieldBtn = document.getElementById('global-shield-btn');
+      var shieldLabel = document.getElementById('shield-btn-label');
+      var shieldIcon = document.getElementById('shield-btn-icon');
+      var statusText = document.getElementById('vpn-status-text');
+      var statusDot = document.getElementById('vpn-status-dot');
+      var summary = document.getElementById('shield-summary');
+      var active = true;
+
+      if (shieldBtn) {
+        shieldBtn.addEventListener('click', function () {
+          active = !active;
+          shieldBtn.setAttribute('aria-pressed', String(active));
+          if (active) {
+            shieldLabel.textContent = 'PAUSE SHIELD';
+            shieldIcon.textContent = 'shield';
+            statusText.textContent = 'LOCAL VPN ACTIVE';
+            statusDot.classList.remove('bg-on-surface-variant');
+            statusDot.classList.add('bg-primary');
+            summary.textContent = 'Silent background telemetry to Google and Meta endpoints is dropped locally before leaving your device.';
+          } else {
+            shieldLabel.textContent = 'RESUME SHIELD';
+            shieldIcon.textContent = 'gpp_maybe';
+            statusText.textContent = 'SHIELD PAUSED';
+            statusDot.classList.remove('bg-primary');
+            statusDot.classList.add('bg-on-surface-variant');
+            summary.textContent = 'Local VPN filtering is paused. Apps can reach Google and Meta endpoints directly.';
+          }
+        });
+      }
+
+      var switches = document.querySelectorAll('.engine-switch');
+      switches.forEach(function (sw) {
+        sw.addEventListener('click', function (e) {
+          e.preventDefault();
+          var checked = sw.getAttribute('aria-checked') === 'true';
+          var next = !checked;
+          sw.setAttribute('aria-checked', String(next));
+          var thumb = sw.querySelector('.switch-thumb');
+          if (next) {
+            sw.classList.remove('border-outline', 'bg-surface');
+            sw.classList.add('border-primary', 'bg-primary');
+            thumb.classList.remove('bg-on-surface-variant', 'translate-x-0');
+            thumb.classList.add('bg-on-primary', 'translate-x-5');
+          } else {
+            sw.classList.remove('border-primary', 'bg-primary');
+            sw.classList.add('border-outline', 'bg-surface');
+            thumb.classList.remove('bg-on-primary', 'translate-x-5');
+            thumb.classList.add('bg-on-surface-variant', 'translate-x-0');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
