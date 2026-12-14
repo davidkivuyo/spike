@@ -1,8 +1,12 @@
-name: Android CI
+name: Android Release
 
 on:
   push:
-  pull_request:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
 
 jobs:
   build:
@@ -22,3 +26,120 @@ jobs:
         with:
           name: protect-debug-apk
           path: prototype/app/build/outputs/apk/debug/app-debug.apk
+
+  release:
+    # Runs only for tag pushes (the workflow trigger above). Builds the APK
+    # first, then publishes a GitHub release with the signed blocklist assets.
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      # Public HTTPS base URL that proxies the latest release assets.
+      # Override with a repository variable if the domain ever changes.
+      BLOCKLIST_BASE_URL: ${{ vars.BLOCKLIST_BASE_URL || 'https://spike.larason.space' }}
+      # Monotonic version used in the signed manifest.
+      MANIFEST_VERSION: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install signing dependency
+        run: python3 -m pip install --upgrade pip cryptography
+      - name: Prepare release assets
+        run: |
+          # data/blocklist.txt is the reviewed, committed catalog output.
+          # Regenerate it with tools/build_tracker_catalog.py before tagging.
+          test -s data/blocklist.txt || { echo "::error::data/blocklist.txt is missing or empty"; exit 1; }
+          mkdir -p dist
+          cp data/blocklist.txt dist/blocklist.txt
+      - name: Write signing key
+        env:
+          BLOCKLIST_SIGNING_KEY: ${{ secrets.BLOCKLIST_SIGNING_KEY }}
+        run: |
+          if [ -z "$BLOCKLIST_SIGNING_KEY" ]; then
+            echo "::error::Repository secret BLOCKLIST_SIGNING_KEY (Ed25519 PEM) is required."
+            exit 1
+          fi
+          # Accept either real newlines or literal \n escapes in the secret.
+          printf '%s\n' "$BLOCKLIST_SIGNING_KEY" | sed 's/\\n/\n/g' > "$RUNNER_TEMP/blocklist-signing-key.pem"
+      - name: Sign manifest
+        run: |
+          BASE_URL="${BLOCKLIST_BASE_URL%/}"
+          case "$BASE_URL" in
+            https://*) ;;
+            *) echo "::error::BLOCKLIST_BASE_URL must start with https://"; exit 1 ;;
+          esac
+          python3 tools/sign_blocklist_manifest.py \
+            --version "$MANIFEST_VERSION" \
+            --blocklist-url "$BASE_URL/blocklist.txt" \
+            --blocklist-file dist/blocklist.txt \
+            --private-key-pem "$RUNNER_TEMP/blocklist-signing-key.pem" \
+            --out dist/manifest.json
+      - name: Verify manifest, hash, signature and pinned key
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, re, sys
+          from cryptography.hazmat.primitives import serialization
+
+          dist = pathlib.Path("dist")
+          manifest = json.loads((dist / "manifest.json").read_text())
+          block = (dist / "blocklist.txt").read_bytes()
+
+          if hashlib.sha256(block).hexdigest() != manifest["sha256"]:
+              sys.exit("::error::manifest sha256 does not match blocklist.txt")
+
+          msg = f"{manifest['version']}\n{manifest['sha256']}\n{manifest['url']}".encode()
+          key_path = pathlib.Path(os.environ["RUNNER_TEMP"]) / "blocklist-signing-key.pem"
+          key = serialization.load_pem_private_key(key_path.read_bytes(), password=None)
+          pub = key.public_key()
+          pub.verify(base64.b64decode(manifest["signature"]), msg)
+
+          der_b64 = base64.b64encode(
+              pub.public_bytes(
+                  serialization.Encoding.DER,
+                  serialization.PublicFormat.SubjectPublicKeyInfo,
+              )
+          ).decode()
+          src = pathlib.Path(
+              "prototype/app/src/main/java/app/protect/spike/BlocklistUpdater.kt"
+          ).read_text()
+          match = re.search(r'PINNED_PUBLIC_KEY_B64\s*=\s*"([^"]+)"', src)
+          if not match:
+              sys.exit("::error::PINNED_PUBLIC_KEY_B64 not found in BlocklistUpdater.kt")
+          pinned = match.group(1)
+          if pinned != der_b64:
+              print("::error::Signing key does not match PINNED_PUBLIC_KEY_B64; the app would reject this manifest.")
+              print(f"pinned : {pinned}")
+              print(f"signing: {der_b64}")
+              print("Update PINNED_PUBLIC_KEY_B64 (and docs) to the public key derived from the release secret.")
+              sys.exit(1)
+
+          print("Manifest signature verified; signing key matches the pinned public key.")
+          PY
+      - name: Download APK
+        uses: actions/download-artifact@v4
+        with:
+          name: protect-debug-apk
+          path: dist
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: ${{ github.ref_name }}
+          body: |
+            Signed blocklist assets for the Protect DNS-only tracker blocker.
+
+            - `manifest.json` — Ed25519-signed manifest (version ${{ github.run_number }})
+            - `blocklist.txt` — domain list, SHA-256 pinned in the manifest
+            - `app-debug.apk` — debug-signed prototype build
+
+            Custom-domain endpoints (proxied to the latest release):
+
+            - Manifest: `${{ vars.BLOCKLIST_BASE_URL || 'https://spike.larason.space' }}/manifest.json`
+            - Blocklist: `${{ vars.BLOCKLIST_BASE_URL || 'https://spike.larason.space' }}/blocklist.txt`
+          files: |
+            dist/blocklist.txt
+            dist/manifest.json
+            dist/app-debug.apk

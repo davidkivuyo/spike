@@ -699,7 +699,7 @@ class MainActivity : Activity() {
 
     private fun checkBlocklistUpdate() {
         val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
-        val current = prefs.getString(KEY_UPDATE_MANIFEST_URL, DEFAULT_MANIFEST_URL) ?: DEFAULT_MANIFEST_URL
+        val current = UpdateScheduler.manifestUrl(this)
         val input = android.widget.EditText(this).apply {
             hint = "https://.../manifest.json"
             setText(current)
@@ -834,7 +834,6 @@ Limitations
         private const val KEY_DISCLOSURE_ACCEPTED = "disclosure_accepted_v1"
         private const val KEY_ENABLED = "protection_enabled"
         private const val KEY_UPDATE_MANIFEST_URL = "blocklist_manifest_url"
-        private const val DEFAULT_MANIFEST_URL = "https://example.invalid/protect-blocklist-manifest.json"
         private const val KEY_THEME_MODE = "theme_mode"
         private const val THEME_DARK = "dark"
         private const val THEME_LIGHT = "light"

@@ -35,7 +35,7 @@ object BlocklistUpdater {
     // Pinned public key (X.509 SPKI, Base64). Replace with real release key.
     // Default uses Ed25519 when available; falls back to SHA256withECDSA for the same key type.
     // Placeholder key is valid-format; updates will verify only when manifest is signed by matching private key.
-    private const val PINNED_PUBLIC_KEY_B64 = "MCowBQYDK2VwAyEA11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo="
+    private const val PINNED_PUBLIC_KEY_B64 = "MCowBQYDK2VwAyEACnbccv1lkhNXDg9IKbY3NTIwu1/QKx8nzAVlf8LZ0xs="
 
     data class Manifest(val version: Long, val sha256: String, val url: String, val signatureB64: String)
 
@@ -114,8 +114,11 @@ object BlocklistUpdater {
         val key = try {
             KeyFactory.getInstance("Ed25519").generatePublic(keySpec)
         } catch (_: Exception) {
-            try { KeyFactory.getInstance("EC").generatePublic(keySpec) }
-            catch (_: Exception) { KeyFactory.getInstance("RSA").generatePublic(keySpec) }
+            try {
+                KeyFactory.getInstance("EC").generatePublic(keySpec)
+            } catch (_: Exception) {
+                KeyFactory.getInstance("RSA").generatePublic(keySpec)
+            }
         }
         val candidates = when (key.algorithm.uppercase()) {
             "ED25519", "EDDSA", "1.3.101.112" -> listOf("Ed25519")
@@ -131,7 +134,9 @@ object BlocklistUpdater {
                 val sig = Signature.getInstance(alg)
                 sig.initVerify(key)
                 sig.update(msg)
-                if (sig.verify(sigBytes)) { verified = true; break }
+                if (sig.verify(sigBytes)) {
+                    verified = true; break
+                }
             } catch (e: Exception) {
                 lastErr = e
             }
