@@ -2,8 +2,8 @@ package app.protect.spike
 
 import android.app.Activity
 import android.content.Intent
+import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
-import android.graphics.Color
 import android.graphics.Typeface
 import android.net.VpnService
 import android.os.Build
@@ -13,14 +13,16 @@ import android.os.Looper
 import android.view.Gravity
 import android.view.View
 import android.widget.Button
+import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ScrollView
+import android.widget.Switch
 import android.widget.TextView
 
 /**
- * Spike UI. A production build would use Compose and a ViewModel; this screen is
- * deliberately dependency-free so the prototype builds fast and is easy to audit.
+ * Bugatti-styled main UI. Layout follows design_concept structure (header + tune sidebar,
+ * home/live log/apps tabs) while preserving existing prototype functionality.
  */
 class MainActivity : Activity() {
 
@@ -29,8 +31,18 @@ class MainActivity : Activity() {
     private lateinit var rules: TextView
     private lateinit var error: TextView
     private lateinit var events: TextView
-    private lateinit var enableButton: Button
-    private lateinit var disableButton: Button
+    private lateinit var heroCount: TextView
+    private lateinit var primaryButton: Button
+    private lateinit var homeSection: View
+    private lateinit var liveLogSection: View
+    private lateinit var appsSection: View
+    private lateinit var appsListContainer: LinearLayout
+    private lateinit var appsCountLabel: TextView
+    private lateinit var navHome: TextView
+    private lateinit var navLive: TextView
+    private lateinit var navApps: TextView
+    private lateinit var sidebar: View
+    private lateinit var scrim: View
 
     private val handler = Handler(Looper.getMainLooper())
     private val tick = object : Runnable {
@@ -43,6 +55,8 @@ class MainActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         Stats.init(this)
+        window.statusBarColor = getColor(R.color.bg)
+        window.navigationBarColor = getColor(R.color.bg)
         setContentView(buildUi())
         askForNotifications()
         maybeShowDisclosure()
@@ -62,479 +76,366 @@ class MainActivity : Activity() {
     }
 
     private fun buildUi(): View {
-        val root = LinearLayout(this).apply {
+        val root = FrameLayout(this).apply { setBackgroundColor(getColor(R.color.bg)) }
+
+        val content = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(dp(24), dp(32), dp(24), dp(32))
+            setBackgroundColor(getColor(R.color.bg))
         }
 
-        root.addView(ImageView(this).apply {
+        content.addView(buildHeader())
+        content.addView(View(this).apply {
+            setBackgroundColor(getColor(R.color.outline_variant))
+            layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(1))
+        })
+
+        val body = FrameLayout(this).apply {
+            layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f)
+        }
+        homeSection = buildHome()
+        liveLogSection = buildLiveLog()
+        appsSection = buildApps()
+        body.addView(homeSection)
+        body.addView(liveLogSection)
+        body.addView(appsSection)
+        content.addView(body)
+
+        content.addView(View(this).apply {
+            setBackgroundColor(getColor(R.color.outline_variant))
+            layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(1))
+        })
+        content.addView(buildBottomNav())
+
+        root.addView(content, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT))
+
+        scrim = View(this).apply {
+            setBackgroundColor(0x88000000.toInt())
+            visibility = View.GONE
+            setOnClickListener { closeSidebar() }
+        }
+        root.addView(scrim, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT))
+
+        sidebar = buildSidebar()
+        root.addView(sidebar, FrameLayout.LayoutParams((resources.displayMetrics.widthPixels * 0.82f).toInt().coerceAtMost(dp(340)), FrameLayout.LayoutParams.MATCH_PARENT, Gravity.END))
+
+        showTab(Tab.HOME)
+        return root
+    }
+
+    private fun buildHeader(): View {
+        val header = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(dp(24), dp(18), dp(16), dp(14))
+            setBackgroundColor(getColor(R.color.bg))
+        }
+        header.addView(ImageView(this).apply {
             setImageResource(R.drawable.logo)
             contentDescription = "Protect logo"
             adjustViewBounds = true
             scaleType = ImageView.ScaleType.FIT_CENTER
-        }, LinearLayout.LayoutParams(dp(88), dp(88)).apply {
-            bottomMargin = dp(12)
-        })
-
-        root.addView(TextView(this).apply {
-            text = getString(R.string.app_name)
-            textSize = 32f
-            setTypeface(typeface, Typeface.BOLD)
-        })
-
-        root.addView(TextView(this).apply {
-            text = "Local DNS tracker blocker — no remote server, no account, no telemetry."
+        }, LinearLayout.LayoutParams(dp(36), dp(36)))
+        header.addView(TextView(this).apply {
+            text = "PROTECT"
+            typeface = Typeface.MONOSPACE
+            letterSpacing = 0.12f
             textSize = 14f
-            setTextColor(getColor(R.color.text_secondary))
-            setPadding(0, dp(6), 0, dp(20))
-        })
+            setTextColor(getColor(R.color.text_primary))
+            setPadding(dp(12), 0, 0, 0)
+        }, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
 
-        status = TextView(this).apply {
-            textSize = 20f
-            setTypeface(typeface, Typeface.BOLD)
+        val tune = TextView(this).apply {
+            text = "TUNE"
+            typeface = Typeface.MONOSPACE
+            letterSpacing = 0.10f
+            textSize = 11f
+            setTextColor(getColor(R.color.text_primary))
+            background = getDrawable(R.drawable.bg_button_secondary)
+            setPadding(dp(14), dp(10), dp(14), dp(10))
+            contentDescription = "Settings and controls"
+            setOnClickListener { if (sidebar.visibility == View.VISIBLE) closeSidebar() else openSidebar() }
         }
+        header.addView(tune)
+        return header
+    }
+
+    private fun buildSidebar(): View {
+        val panel = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setBackgroundColor(getColor(R.color.bg))
+            visibility = View.GONE
+            isClickable = true
+            setPadding(dp(20), dp(28), dp(20), dp(24))
+        }
+        panel.addView(monoLabel("CONTROLS", 12f, R.color.text_secondary).apply { letterSpacing = 0.12f; setPadding(0,0,0,dp(8)) })
+        panel.addView(bodyText("Rules, updates, and app controls.", 13f, R.color.text_secondary).apply { setPadding(0,0,0,dp(16)) })
+        panel.addView(divider())
+        fun addAction(label: String, action: () -> Unit) {
+            val b = secondaryButton(label) { closeSidebar(); action() }
+            panel.addView(b, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(44)).apply { topMargin = dp(10) })
+        }
+        addAction(getString(R.string.disable)) { disableProtection() }
+        addAction(getString(R.string.rules)) { showRulesDialog() }
+        addAction(getString(R.string.fix_breakage)) { showFixBreakageDialog() }
+        addAction(getString(R.string.check_updates)) { checkBlocklistUpdate() }
+        addAction(getString(R.string.licences)) { showLicencesDialog() }
+        addAction(getString(R.string.privacy)) { showPrivacyDialog() }
+        panel.addView(View(this), LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f))
+        panel.addView(bodyText("Protect runs locally on this device.", 12f, R.color.text_secondary))
+        return panel
+    }
+
+    private fun openSidebar() { scrim.visibility = View.VISIBLE; sidebar.visibility = View.VISIBLE }
+    private fun closeSidebar() { scrim.visibility = View.GONE; sidebar.visibility = View.GONE }
+
+    private fun buildHome(): View {
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setBackgroundColor(getColor(R.color.bg))
+            setPadding(dp(24), dp(24), dp(24), dp(24))
+        }
+
+        root.addView(monoLabel("LOCAL DNS TRACKER BLOCKER", 12f, R.color.text_secondary).apply {
+            setPadding(0, 0, 0, dp(10)); letterSpacing = 0.12f
+        })
+        heroCount = TextView(this).apply {
+            text = "0 BLOCKED"
+            typeface = Typeface.create("sans-serif", Typeface.NORMAL)
+            textSize = 42f
+            setTextColor(getColor(R.color.text_primary))
+            letterSpacing = 0.02f
+            setLineSpacing(0f, 1.0f)
+        }
+        root.addView(heroCount)
+        root.addView(bodyText("Silent tracker DNS requests are blocked locally on this device before they leave. No account, no telemetry.", 14f, R.color.text_secondary).apply {
+            setPadding(0, dp(10), 0, dp(16))
+        })
+        status = monoLabel(getString(R.string.status_off), 12f, R.color.status_off).apply { letterSpacing = 0.12f }
         root.addView(status)
 
-        rules = TextView(this).apply {
-            textSize = 14f
-            setTextColor(getColor(R.color.text_secondary))
-            setPadding(0, dp(6), 0, 0)
-        }
-        root.addView(rules)
+        primaryButton = primaryPill(getString(R.string.enable_protection)) { onPrimaryAction() }
+        root.addView(primaryButton, LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(48)).apply { topMargin = dp(16) })
 
-        counts = TextView(this).apply {
-            textSize = 16f
-            setPadding(0, dp(12), 0, dp(16))
-        }
+        root.addView(divider(dp(24)))
+        root.addView(monoLabel("PROTECTION STATUS", 12f, R.color.text_secondary).apply { setPadding(0, dp(20), 0, dp(8)); letterSpacing = 0.12f })
+        counts = bodyText("", 16f, R.color.text_primary)
         root.addView(counts)
-
-        val buttons = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            gravity = Gravity.CENTER_VERTICAL
-        }
-
-        enableButton = Button(this).apply {
-            text = getString(R.string.enable_protection)
-            setOnClickListener { enableProtection() }
-        }
-        buttons.addView(enableButton, LinearLayout.LayoutParams(0, dp(48), 1f).apply {
-            marginEnd = dp(8)
-        })
-
-        disableButton = Button(this).apply {
-            text = getString(R.string.disable)
-            setOnClickListener { disableProtection() }
-        }
-        buttons.addView(disableButton, LinearLayout.LayoutParams(0, dp(48), 1f).apply {
-            marginStart = dp(8)
-        })
-        root.addView(buttons)
-
-        val pauseRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        val pauseBtn = Button(this).apply { text = getString(R.string.pause_1h); setOnClickListener { pauseProtection(60) } }
-        val resumeBtn = Button(this).apply { text = getString(R.string.resume); setOnClickListener { resumeProtection() } }
-        pauseRow.addView(pauseBtn, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(8); topMargin = dp(8) })
-        pauseRow.addView(resumeBtn, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginStart = dp(8); topMargin = dp(8) })
-        root.addView(pauseRow)
-
-        val toolsRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        fun toolBtn(label: String, cb: () -> Unit) = Button(this).apply {
-            text = label
-            textSize = 12f
-            isAllCaps = false
-            setTextColor(getColor(R.color.text_primary))
-            setOnClickListener { cb() }
-        }
-        toolsRow.addView(toolBtn(getString(R.string.apps)) { showAppsDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
-        toolsRow.addView(toolBtn(getString(R.string.rules)) { showRulesDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
-        toolsRow.addView(toolBtn(getString(R.string.fix_breakage)) { showFixBreakageDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { topMargin = dp(8) })
-        root.addView(toolsRow)
-
-        val toolsRow2 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        toolsRow2.addView(toolBtn(getString(R.string.check_updates)) { checkBlocklistUpdate() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
-        toolsRow2.addView(toolBtn(getString(R.string.licences)) { showLicencesDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
-        toolsRow2.addView(toolBtn(getString(R.string.privacy)) { showPrivacyDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { topMargin = dp(8) })
-        root.addView(toolsRow2)
-
-        error = TextView(this).apply {
-            textSize = 13f
-            setTextColor(getColor(R.color.danger))
-            setPadding(0, dp(10), 0, 0)
-            visibility = View.GONE
-        }
+        rules = bodyText("", 13f, R.color.text_secondary).apply { setPadding(0, dp(6), 0, 0) }
+        root.addView(rules)
+        error = bodyText("", 13f, R.color.danger).apply { setPadding(0, dp(10), 0, 0); visibility = View.GONE }
         root.addView(error)
 
-        root.addView(TextView(this).apply {
-            text = getString(R.string.recent_activity)
-            textSize = 16f
-            setTypeface(typeface, Typeface.BOLD)
-            setPadding(0, dp(24), 0, dp(8))
-        })
-
-        events = TextView(this).apply {
-            textSize = 12f
-            typeface = Typeface.MONOSPACE
-            setTextColor(getColor(R.color.text_primary))
-            setLineSpacing(0f, 1.25f)
-        }
-        root.addView(events)
-
-        root.addView(Button(this).apply {
-            text = getString(R.string.reset_counters)
-            setOnClickListener {
-                Stats.reset()
-                render()
-            }
-        }, LinearLayout.LayoutParams(
-            LinearLayout.LayoutParams.WRAP_CONTENT,
-            LinearLayout.LayoutParams.WRAP_CONTENT,
-        ).apply {
-            topMargin = dp(20)
-        })
-
-        root.addView(TextView(this).apply {
-            text = "Limitations: DNS lookups only. Apps can bypass via DNS-over-HTTPS, " +
-                "hardcoded IPs, or Private DNS hostname (strict) mode. Strict Private DNS " +
-                "is incompatible with this DNS-only mode (use Automatic/Off). " +
-                "Per-app bypass/allow rules apply to new DNS lookups."
-            textSize = 12f
-            setTextColor(getColor(R.color.text_secondary))
-            setPadding(0, dp(24), 0, 0)
-        })
+        root.addView(divider(dp(20)))
+        root.addView(bodyText(
+            "Limitations: DNS lookups only. Apps can bypass via DNS-over-HTTPS, hardcoded IPs, or Private DNS hostname (strict) mode. Strict Private DNS is incompatible with this DNS-only mode (use Automatic/Off).",
+            12f, R.color.text_secondary
+        ).apply { setPadding(0, dp(16), 0, 0) })
 
         return ScrollView(this).apply {
             isFillViewport = true
+            setBackgroundColor(getColor(R.color.bg))
             addView(root)
         }
     }
 
-    private fun enableProtection() {
-        val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
-        if (!prefs.getBoolean(KEY_DISCLOSURE_ACCEPTED, false)) {
-            maybeShowDisclosure(force = true)
-            return
+    private fun buildLiveLog(): View {
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setBackgroundColor(getColor(R.color.bg))
+            setPadding(dp(24), dp(24), dp(24), dp(24))
         }
-        val prepareIntent = VpnService.prepare(this)
-        if (prepareIntent != null) {
-            startActivityForResult(prepareIntent, REQUEST_VPN)
-        } else {
-            startVpn()
+        root.addView(monoLabel("REAL-TIME DNS ACTIVITY", 12f, R.color.text_secondary).apply { letterSpacing = 0.12f; setPadding(0,0,0,dp(10)) })
+        root.addView(bodyText("Recent DNS lookups handled by Protect on this device.", 14f, R.color.text_secondary).apply { setPadding(0,0,0,dp(16)) })
+        root.addView(divider())
+        root.addView(monoLabel(getString(R.string.recent_activity).uppercase(), 12f, R.color.text_secondary).apply { setPadding(0, dp(16), 0, dp(10)); letterSpacing = 0.12f })
+        events = TextView(this).apply {
+            textSize = 12f
+            typeface = Typeface.MONOSPACE
+            setTextColor(getColor(R.color.text_primary))
+            setLineSpacing(0f, 1.3f)
+            text = getString(R.string.no_activity)
         }
+        root.addView(events)
+        val reset = secondaryButton(getString(R.string.reset_counters)) { Stats.reset(); render() }.apply { setPadding(dp(16), 0, dp(16), 0) }
+        root.addView(reset, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, dp(44)).apply { topMargin = dp(20) })
+        return ScrollView(this).apply { isFillViewport = true; setBackgroundColor(getColor(R.color.bg)); addView(root) }
     }
 
-    private fun maybeShowDisclosure(force: Boolean = false) {
-        val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
-        if (!force && prefs.getBoolean(KEY_DISCLOSURE_ACCEPTED, false)) return
-        val message = getString(R.string.disclosure_message)
-
-        val root = ScrollView(this).apply {
-            addView(TextView(this@MainActivity).apply {
-                text = message
-                setPadding(dp(24), dp(20), dp(24), dp(8))
-                textSize = 14f
-            })
+    private fun buildApps(): View {
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setBackgroundColor(getColor(R.color.bg))
+            setPadding(dp(24), dp(24), dp(24), dp(24))
         }
-        android.app.AlertDialog.Builder(this)
-            .setTitle(getString(R.string.disclosure_title))
-            .setView(root)
-            .setCancelable(!force)
-            .setNegativeButton(getString(R.string.disclosure_decline)) { d, _ -> d.dismiss() }
-            .setPositiveButton(getString(R.string.disclosure_accept)) { d, _ ->
-                prefs.edit().putBoolean(KEY_DISCLOSURE_ACCEPTED, true).apply()
-                d.dismiss()
-            }
-            .show()
+        root.addView(monoLabel("PER-APP PROTECTION", 12f, R.color.text_secondary).apply { letterSpacing = 0.12f; setPadding(0,0,0,dp(10)) })
+        root.addView(bodyText("Turn off to bypass Protect for an app. Bypassed apps are not filtered by local DNS blocking.", 14f, R.color.text_secondary).apply { setPadding(0,0,0,dp(16)) })
+        appsCountLabel = monoLabel("", 11f, R.color.text_secondary).apply { letterSpacing = 0.10f; setPadding(0,0,0,dp(10)) }
+        root.addView(appsCountLabel)
+        root.addView(divider())
+        appsListContainer = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        root.addView(appsListContainer)
+        return ScrollView(this).apply { isFillViewport = true; setBackgroundColor(getColor(R.color.bg)); addView(root) }
     }
 
-    private fun startVpn() {
-        getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(KEY_ENABLED, true).apply()
-        val intent = Intent(this, ProtectVpnService::class.java)
-        startForegroundService(intent)
-        status.postDelayed({ render() }, 500)
-    }
-
-    private fun disableProtection() {
-        getSharedPreferences(PREFS, MODE_PRIVATE).edit().putBoolean(KEY_ENABLED, false).apply()
-        val intent = Intent(this, ProtectVpnService::class.java)
-            .setAction(ProtectVpnService.ACTION_STOP)
-        startService(intent)
-        Stats.resume()
-        status.postDelayed({ render() }, 500)
-    }
-
-    private fun pauseProtection(minutes: Int) {
-        if (!Stats.running) return
-        Stats.pauseMinutes(minutes)
-        startService(Intent(this, ProtectVpnService::class.java).setAction(ProtectVpnService.ACTION_PAUSE))
-        render()
-    }
-
-    private fun resumeProtection() {
-        if (!Stats.running) return
-        Stats.resume()
-        startService(Intent(this, ProtectVpnService::class.java).setAction(ProtectVpnService.ACTION_RESUME))
-        render()
-    }
-
-    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
-        super.onActivityResult(requestCode, resultCode, data)
-        if (requestCode == REQUEST_VPN && resultCode == RESULT_OK) {
-            startVpn()
-        } else if (requestCode == REQUEST_VPN) {
-            Stats.lastError = "VPN permission was denied"
-            render()
-        }
-    }
-
-    private fun render() {
-        val running = Stats.running
-        val paused = Stats.isPaused()
-        status.text = when {
-            !running -> getString(R.string.status_off)
-            paused -> getString(R.string.status_paused)
-            else -> getString(R.string.status_on)
-        }
-        status.setTextColor(getColor(when {
-            !running -> R.color.status_off
-            paused -> R.color.status_paused
-            else -> R.color.status_on
-        }))
-        rules.text = "Blocklist: ${Stats.rules} domains · allow ${TrackerMatcher.lastAllowCount} FCM/platform exceptions"
-        counts.text = "Blocked ${Stats.blocked.get()}   ·   Allowed ${Stats.allowed.get()}"
-
-        val message = Stats.lastError
-        if (message.isNullOrBlank()) {
-            error.visibility = View.GONE
-        } else {
-            error.visibility = View.VISIBLE
-            error.text = message
-        }
-
-        val top = Stats.topBlockedApps(5)
-        val topText = if (top.isEmpty()) "" else {
-            "\n\nTop blocked apps:\n" + top.joinToString("\n") { (pkg, n) -> "  $n  ${pkg.substringAfterLast('.')}" }
-        }
-        val lines = Stats.snapshot()
-        events.text = if (lines.isEmpty()) {
-            getString(R.string.no_activity) + topText
-        } else {
-            lines.joinToString("\n") + topText
-        }
-
-        enableButton.isEnabled = !running
-        disableButton.isEnabled = running
-    }
-
-    private fun askForNotifications() {
-        if (Build.VERSION.SDK_INT >= 33 &&
-            checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) !=
-            PackageManager.PERMISSION_GRANTED
-        ) {
-            requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 7)
-        }
-    }
-
-    private fun showAppsDialog() {
+    private fun refreshAppsList() {
+        if (!::appsListContainer.isInitialized) return
         val pm = packageManager
         val apps = pm.getInstalledApplications(0)
-            .filter { pm.getLaunchIntentForPackage(it.packageName) != null || (it.flags and android.content.pm.ApplicationInfo.FLAG_SYSTEM) == 0 }
+            .filter { pm.getLaunchIntentForPackage(it.packageName) != null || (it.flags and ApplicationInfo.FLAG_SYSTEM) == 0 }
             .sortedBy { (pm.getApplicationLabel(it) ?: it.packageName).toString().lowercase() }
             .take(120)
-        val labels = apps.map {
-            val name = pm.getApplicationLabel(it).toString()
-            val bypass = RulesStore.isAppBypassed(this, it.packageName)
-            (if (bypass) "[BYPASS] " else "") + name + "\n" + it.packageName
-        }.toTypedArray()
-        val checked = apps.map { RulesStore.isAppBypassed(this, it.packageName) }.toBooleanArray()
-        android.app.AlertDialog.Builder(this)
-            .setTitle("Apps (checked = bypass Protect)")
-            .setMultiChoiceItems(labels, checked) { _, which, isChecked ->
-                val pkg = apps[which].packageName
-                if (isChecked) RulesStore.addBypassApp(this, pkg) else RulesStore.removeBypassApp(this, pkg)
+        appsListContainer.removeAllViews()
+        var protectedCount = 0
+        for (app in apps) {
+            val pkg = app.packageName
+            val name = pm.getApplicationLabel(app).toString()
+            val bypassed = RulesStore.isAppBypassed(this, pkg)
+            val protecting = !bypassed
+            if (protecting) protectedCount++
+            val blocked = Stats.topBlockedApps(200).firstOrNull { it.first == pkg }?.second ?: 0L
+
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
+                setPadding(0, dp(14), 0, dp(14))
             }
-            .setPositiveButton("Done", null)
-            .show()
-    }
+            val textCol = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+            textCol.addView(TextView(this).apply {
+                text = name
+                textSize = 16f
+                setTextColor(getColor(R.color.text_primary))
+                typeface = Typeface.SANS_SERIF
+            })
+            val meta = if (blocked > 0) "${blocked} BLOCKED · ${pkg}" else pkg
+            textCol.addView(TextView(this).apply {
+                text = meta.uppercase()
+                textSize = 10f
+                typeface = Typeface.MONOSPACE
+                letterSpacing = 0.08f
+                setTextColor(getColor(R.color.text_secondary))
+                setPadding(0, dp(4), 0, 0)
+            })
+            row.addView(textCol, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply { marginEnd = dp(12) })
 
-    private fun showRulesDialog() {
-        val allow = RulesStore.allowDomains(this).sorted()
-        val bypass = RulesStore.bypassedApps(this).sorted()
-        val msg = buildString {
-            append("Allowed domains (user):\n")
-            append(if (allow.isEmpty()) "(none)" else allow.joinToString("\n"))
-            append("\n\nBypassed apps:\n")
-            append(if (bypass.isEmpty()) "(none)" else bypass.joinToString("\n"))
-            append("\n\nBlocklist: ${Stats.rules} bundled domains; allowlist exceptions: ${TrackerMatcher.lastAllowCount}")
-        }
-        val root = ScrollView(this).apply { addView(TextView(this@MainActivity).apply { text = msg; setPadding(dp(20), dp(16), dp(20), dp(8)); textSize = 12f; typeface = Typeface.MONOSPACE }) }
-        android.app.AlertDialog.Builder(this)
-            .setTitle("Rules / allowlist")
-            .setView(root)
-            .setNeutralButton("Export") { _, _ -> exportRules() }
-            .setNegativeButton("Import") { _, _ -> promptImportRules() }
-            .setPositiveButton("Close", null)
-            .show()
-    }
-
-    private fun exportRules() {
-        try {
-            val f = java.io.File(getExternalFilesDir(null), "protect-rules.json")
-            f.writeText(RulesStore.exportJson(this))
-            Stats.lastError = "Exported rules to ${f.absolutePath}"
-            render()
-        } catch (e: Exception) {
-            Stats.lastError = "Export failed: ${e.message}"; render()
-        }
-    }
-
-    private fun promptImportRules() {
-        val input = android.widget.EditText(this).apply { hint = "Paste JSON export here" }
-        android.app.AlertDialog.Builder(this)
-            .setTitle("Import rules JSON")
-            .setView(input)
-            .setNegativeButton("Cancel", null)
-            .setPositiveButton("Import") { _, _ ->
-                val res = RulesStore.importJson(this, input.text.toString())
-                Stats.lastError = res.fold(onSuccess = { "Rules imported" }, onFailure = { "Import failed: ${it.message}" })
-                render()
-            }
-            .show()
-    }
-
-    private fun showFixBreakageDialog() {
-        val recentBlocked = Stats.snapshot().filter { it.contains(" BLOCK ") }.take(20)
-        if (recentBlocked.isEmpty()) {
-            Stats.lastError = "No recent blocked domains to allow."
-            render(); return
-        }
-        val domains = recentBlocked.map { line -> line.substringAfterLast("  ").trim() }.distinct().take(15)
-        val items = domains.toTypedArray()
-        android.app.AlertDialog.Builder(this)
-            .setTitle("Allow a recently blocked domain")
-            .setItems(items) { _, which ->
-                val d = domains[which]
-                RulesStore.addAllowDomain(this, d)
-                Stats.lastError = "Allowed $d (applies to new lookups)."
-                render()
-            }
-            .setNegativeButton("Cancel", null)
-            .show()
-    }
-
-    private fun checkBlocklistUpdate() {
-        val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
-        val current = prefs.getString(KEY_UPDATE_MANIFEST_URL, DEFAULT_MANIFEST_URL) ?: DEFAULT_MANIFEST_URL
-        val input = android.widget.EditText(this).apply {
-            hint = "https://.../manifest.json"
-            setText(current)
-        }
-        val auto = android.widget.CheckBox(this).apply {
-            text = "Auto-check daily (signed manifest only; no telemetry)"
-            isChecked = prefs.getBoolean(UpdateScheduler.KEY_AUTO_UPDATE, false)
-        }
-        val status = BlocklistUpdater.status(this)
-        val msg = "Current: ${status.version} (${status.source})\nLast check: ${if (status.lastCheck == 0L) "never" else java.util.Date(status.lastCheck)}\nLast error: ${status.lastError ?: "none"}\n\nEnter signed manifest URL:"
-        val container = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(dp(20), dp(12), dp(20), 0)
-            addView(TextView(this@MainActivity).apply { text = msg; textSize = 12f; setTextColor(getColor(R.color.text_secondary)) })
-            addView(input)
-            addView(auto)
-        }
-        android.app.AlertDialog.Builder(this)
-            .setTitle("Blocklist update")
-            .setView(container)
-            .setNegativeButton("Cancel", null)
-            .setPositiveButton("Check & apply") { _, _ ->
-                val url = input.text.toString().trim()
-                prefs.edit()
-                    .putString(KEY_UPDATE_MANIFEST_URL, url)
-                    .putBoolean(UpdateScheduler.KEY_AUTO_UPDATE, auto.isChecked)
-                    .apply()
-                UpdateScheduler.schedule(this)
-                if (!url.startsWith("https://")) {
-                    Stats.lastError = "Manifest URL must be HTTPS."; render(); return@setPositiveButton
-                }
-                Stats.lastError = "Checking for blocklist update..."
-                render()
-                Thread {
-                    val result = BlocklistUpdater.checkAndApply(this, url)
-                    runOnUiThread {
-                        Stats.lastError = result.fold(onSuccess = { it }, onFailure = { "Update failed: ${it.message}" })
-                        render()
+            val sw = Switch(this).apply {
+                isChecked = protecting
+                contentDescription = "Protect $name"
+                setOnCheckedChangeListener { _, isChecked ->
+                    if (isChecked) RulesStore.removeBypassApp(this@MainActivity, pkg) else RulesStore.addBypassApp(this@MainActivity, pkg)
+                    // update counts without rebuilding whole list
+                    val newProtected = (0 until appsListContainer.childCount).count { i ->
+                        val child = appsListContainer.getChildAt(i) as? LinearLayout
+                        val s = child?.getChildAt(1) as? Switch
+                        s?.isChecked == true
                     }
-                }.start()
+                    appsCountLabel.text = "$newProtected OF ${apps.size} PROTECTED"
+                }
             }
-            .show()
-    }
-
-    private fun showLicencesDialog() {
-        val body = """
-Protect is open-source (GPL-3.0). No account, no telemetry, no remote VPN.
-
-Blocklist data sources (bundled catalog):
-- DuckDuckGo Tracker Radar / tracker-blocklists (CC BY-NC-SA 4.0) — domain ownership/categories.
-- Exodus Privacy ETIP signatures (ODbL 1.0) — tracker SDK signatures.
-- Local allowlist includes FCM/platform exceptions required for push delivery.
-
-This build uses a local DNS-only VPN (VpnService). It does not inspect or decrypt HTTPS content.
-
-Third-party Android/Gradle build tools are used under their respective licenses.
-""".trimIndent()
-        val root = ScrollView(this).apply {
-            addView(TextView(this@MainActivity).apply {
-                this.text = body
-                setPadding(dp(20), dp(16), dp(20), dp(16))
-                textSize = 13f
-                setTextColor(getColor(R.color.text_primary))
-                setTextIsSelectable(true)
+            row.addView(sw, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT))
+            appsListContainer.addView(row)
+            appsListContainer.addView(View(this).apply {
+                setBackgroundColor(getColor(R.color.outline_variant))
+                layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(1))
             })
         }
-        android.app.AlertDialog.Builder(this).setTitle("Licences & attribution").setView(root).setPositiveButton("Close", null).show()
+        appsCountLabel.text = "$protectedCount OF ${apps.size} PROTECTED"
     }
 
-    private fun showPrivacyDialog() {
-        val status = BlocklistUpdater.status(this)
-        val body = """
-Privacy
-- Protect runs locally on your device. No account, no analytics, no telemetry.
-- DNS queries handled by the local VPN are used only to decide block/allow and show local counters.
-- Recent activity/counters are stored locally on-device (prototype JSON file) and can be reset.
-- Rules/allowlist/bypass settings are stored locally on-device.
-- Network access is used for DNS forwarding and only when you manually check a signed blocklist update.
-
-Blocklist status
-- Version: ${status.version}
-- Source: ${status.source}
-- Last check: ${if (status.lastCheck == 0L) "never" else java.util.Date(status.lastCheck)}
-- Last error: ${status.lastError ?: "none"}
-
-Limitations
-- DNS-only mode cannot see/block trackers using hardcoded IPs or app-internal DoH.
-- Strict Private DNS (hostname mode) is incompatible with this DNS-only mode.
-""".trimIndent()
-        val root = ScrollView(this).apply {
-            addView(TextView(this@MainActivity).apply {
-                this.text = body
-                setPadding(dp(20), dp(16), dp(20), dp(16))
-                textSize = 13f
-                setTextColor(getColor(R.color.text_primary))
-                setTextIsSelectable(true)
-            })
+    private fun buildBottomNav(): View {
+        val nav = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            setBackgroundColor(getColor(R.color.bg))
+            setPadding(dp(8), dp(10), dp(8), dp(10))
+            weightSum = 3f
         }
-        android.app.AlertDialog.Builder(this).setTitle("Privacy").setView(root).setPositiveButton("Close", null).show()
+        navHome = navItem("SHIELD", Tab.HOME)
+        navLive = navItem("LIVE LOG", Tab.LIVE)
+        navApps = navItem("APPS", Tab.APPS)
+        nav.addView(navHome, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+        nav.addView(navLive, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+        nav.addView(navApps, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+        return nav
     }
 
-    private fun dp(value: Int): Int =
-        (value * resources.displayMetrics.density).toInt()
-
-    companion object {
-        private const val REQUEST_VPN = 1
-        private const val PREFS = "protect_prefs"
-        private const val KEY_DISCLOSURE_ACCEPTED = "disclosure_accepted_v1"
-        private const val KEY_ENABLED = "protection_enabled"
-        private const val KEY_UPDATE_MANIFEST_URL = "blocklist_manifest_url"
-        private const val DEFAULT_MANIFEST_URL = "https://example.invalid/protect-blocklist-manifest.json"
-        const val EXTRA_AUTO_START = "auto_start"
+    private fun navItem(label: String, tab: Tab): TextView = TextView(this).apply {
+        text = label
+        gravity = Gravity.CENTER
+        typeface = Typeface.MONOSPACE
+        textSize = 11f
+        letterSpacing = 0.10f
+        setPadding(dp(8), dp(12), dp(8), dp(12))
+        setOnClickListener { showTab(tab) }
     }
-}
+
+    private fun showTab(tab: Tab) {
+        homeSection.visibility = if (tab == Tab.HOME) View.VISIBLE else View.GONE
+        liveLogSection.visibility = if (tab == Tab.LIVE) View.VISIBLE else View.GONE
+        appsSection.visibility = if (tab == Tab.APPS) View.VISIBLE else View.GONE
+        styleNav(navHome, tab == Tab.HOME)
+        styleNav(navLive, tab == Tab.LIVE)
+        styleNav(navApps, tab == Tab.APPS)
+        if (tab == Tab.APPS) refreshAppsList()
+        if (tab != Tab.HOME) closeSidebar()
+    }
+
+    private fun styleNav(view: TextView, active: Boolean) {
+        view.setTextColor(getColor(if (active) R.color.text_primary else R.color.text_secondary))
+        view.setBackgroundColor(getColor(R.color.bg))
+        // underline active with a bottom border effect via compound drawable not worth it; use prefix
+        view.paint.isUnderlineText = active
+    }
+
+    private fun divider(topMarginDp: Int = 0): View = View(this).apply {
+        setBackgroundColor(getColor(R.color.outline_variant))
+        layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(1)).apply { topMargin = dp(topMarginDp) }
+    }
+
+    private fun monoLabel(textValue: String, sizeSp: Float, colorRes: Int): TextView = TextView(this).apply {
+        text = textValue
+        textSize = sizeSp
+        typeface = Typeface.MONOSPACE
+        setTextColor(getColor(colorRes))
+    }
+
+    private fun bodyText(textValue: String, sizeSp: Float, colorRes: Int): TextView = TextView(this).apply {
+        text = textValue
+        textSize = sizeSp
+        typeface = Typeface.SANS_SERIF
+        setTextColor(getColor(colorRes))
+    }
+
+    private fun primaryPill(label: String, onClick: () -> Unit): Button = Button(this).apply {
+        text = label.uppercase()
+        typeface = Typeface.MONOSPACE
+        letterSpacing = 0.12f
+        textSize = 12f
+        isAllCaps = true
+        setTextColor(getColor(R.color.primary))
+        background = getDrawable(R.drawable.bg_pill_primary)
+        setPadding(dp(20), 0, dp(20), 0)
+        stateListAnimator = null
+        setOnClickListener { onClick() }
+    }
+
+    private fun secondaryButton(label: String, onClick: () -> Unit): Button = Button(this).apply {
+        text = label.uppercase()
+        typeface = Typeface.MONOSPACE
+        letterSpacing = 0.08f
+        textSize = 10f
+        isAllCaps = true
+        setTextColor(getColor(R.color.text_primary))
+        background = getDrawable(R.drawable.bg_button_secondary)
+        setPadding(dp(10), 0, dp(10), 0)
+        minWidth = 0
+        minimumWidth = 0
+        stateListAnimator = null
+        setOnClickListener { onClick() }
+    }
+
+    private fun onPrimaryAction() {
+        when {
+            !Stats.running -> enableProtection()
+            Stats.isPaused() -> resumeProtection()
+            else -> pauseProtection(60)
+        }
+    }

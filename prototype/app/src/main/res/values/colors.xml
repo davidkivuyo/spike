@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="ic_launcher_background">#FFFFFF</color>
-    <color name="bg">#FAFAFA</color>
-    <color name="text_primary">#1A1A1A</color>
-    <color name="text_secondary">#5A5A5A</color>
-    <color name="status_on">#008246</color>
-    <color name="status_off">#AA2828</color>
-    <color name="status_paused">#B47800</color>
-    <color name="danger">#B00020</color>
-    <color name="card">#FFFFFF</color>
+    <!-- Bugatti monochrome tokens -->
+    <color name="ic_launcher_background">#000000</color>
+    <color name="bg">#000000</color>
+    <color name="surface">#000000</color>
+    <color name="primary">#FFFFFF</color>
+    <color name="on_primary">#000000</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#999999</color>
+    <color name="outline">#999999</color>
+    <color name="outline_variant">#333333</color>
+    <color name="status_on">#FFFFFF</color>
+    <color name="status_off">#999999</color>
+    <color name="status_paused">#999999</color>
+    <color name="danger">#FFFFFF</color>
+    <color name="card">#000000</color>
 </resources>
