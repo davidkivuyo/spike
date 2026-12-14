@@ -18,9 +18,8 @@ import android.util.Log
 /**
  * Foreground VpnService that owns the DNS-only tunnel.
  *
- * This is intentionally a spike, not the production service: it has no per-app
- * controls, no boot receiver and no watchdog. It exists to prove that a local VPN can
- * block tracker DNS lookups without routing any traffic off the device.
+ * DNS-only spike: blocks tracker domains via local DNS. Bypassed apps are excluded
+ * from the VPN tunnel at establish() time (toggle requires VPN restart to apply).
  */
 class ProtectVpnService : VpnService() {
 
@@ -45,6 +44,11 @@ class ProtectVpnService : VpnService() {
             }
             ACTION_RESUME -> {
                 Stats.resume(); updateNotification(); return START_STICKY
+            }
+            ACTION_RESTART -> {
+                // Re-establish to apply rule changes (e.g. per-app bypass list).
+                shutdown()
+                // fall through to normal start
             }
         }
 
@@ -77,6 +81,15 @@ class ProtectVpnService : VpnService() {
 
             // Do not capture our own DNS forwarding traffic.
             builder.addDisallowedApplication(packageName)
+            // Bypassed apps are excluded from the VPN tunnel (their DNS is not filtered).
+            for (pkg in RulesStore.bypassedApps(this)) {
+                if (pkg == packageName) continue
+                try {
+                    builder.addDisallowedApplication(pkg)
+                } catch (e: Exception) {
+                    Log.w(TAG, "Could not bypass package $pkg", e)
+                }
+            }
 
             val descriptor = builder.establish()
             if (descriptor == null) {
@@ -221,6 +234,7 @@ class ProtectVpnService : VpnService() {
         const val ACTION_STOP = "app.protect.spike.STOP"
         const val ACTION_PAUSE = "app.protect.spike.PAUSE"
         const val ACTION_RESUME = "app.protect.spike.RESUME"
+        const val ACTION_RESTART = "app.protect.spike.RESTART"
 
         private const val STRICT_PRIVATE_DNS_ERROR =
             "Private DNS is set to a specific provider (strict mode). " +

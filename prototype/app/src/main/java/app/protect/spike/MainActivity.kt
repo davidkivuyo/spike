@@ -40,6 +40,9 @@ class MainActivity : Activity() {
     private lateinit var appsSection: View
     private lateinit var appsListContainer: LinearLayout
     private lateinit var appsCountLabel: TextView
+    private lateinit var appsDashCounts: TextView
+    private lateinit var appsDashTop: TextView
+    private lateinit var appsDashLast: TextView
     private lateinit var navHome: TextView
     private lateinit var navLive: TextView
     private lateinit var navApps: TextView
@@ -311,8 +314,18 @@ class MainActivity : Activity() {
             setBackgroundColor(getColor(R.color.bg))
             setPadding(dp(24), dp(24), dp(24), dp(24))
         }
-        root.addView(monoLabel("PER-APP PROTECTION", 12f, R.color.text_secondary).apply { letterSpacing = 0.12f; setPadding(0,0,0,dp(10)) })
-        root.addView(bodyText("Turn off to bypass Protect for an app. Bypassed apps are not filtered by local DNS blocking.", 14f, R.color.text_secondary).apply { setPadding(0,0,0,dp(16)) })
+        // Dashboard (MVP): status/counts/top/last event — placed below the top app bar.
+        root.addView(monoLabel("DASHBOARD", 12f, R.color.text_secondary).apply { letterSpacing = 0.12f; setPadding(0,0,0,dp(10)) })
+        appsDashCounts = bodyText("", 16f, R.color.text_primary)
+        root.addView(appsDashCounts)
+        appsDashTop = bodyText("", 13f, R.color.text_secondary).apply { setPadding(0, dp(8), 0, 0) }
+        root.addView(appsDashTop)
+        appsDashLast = bodyText("", 12f, R.color.text_secondary).apply { setPadding(0, dp(8), 0, dp(16)) }
+        root.addView(appsDashLast)
+
+        root.addView(divider())
+        root.addView(monoLabel("PER-APP PROTECTION", 12f, R.color.text_secondary).apply { letterSpacing = 0.12f; setPadding(0,dp(16),0,dp(10)) })
+        root.addView(bodyText("Turn off to bypass Protect for an app. Bypassed apps leave the VPN tunnel and are not DNS-filtered. Changes apply by restarting protection.", 14f, R.color.text_secondary).apply { setPadding(0,0,0,dp(16)) })
         appsCountLabel = monoLabel("", 11f, R.color.text_secondary).apply { letterSpacing = 0.10f; setPadding(0,0,0,dp(10)) }
         root.addView(appsCountLabel)
         root.addView(divider())
@@ -366,14 +379,26 @@ class MainActivity : Activity() {
                 contentDescription = "Protect $name"
                 applySwitchTint(this)
                 setOnCheckedChangeListener { _, isChecked ->
-                    if (isChecked) RulesStore.removeBypassApp(this@MainActivity, pkg) else RulesStore.addBypassApp(this@MainActivity, pkg)
-                    // update counts without rebuilding whole list
+                    val wasBypassed = RulesStore.isAppBypassed(this@MainActivity, pkg)
+                    val shouldBypass = !isChecked
+                    if (wasBypassed == shouldBypass) return@setOnCheckedChangeListener
+                    if (shouldBypass) RulesStore.addBypassApp(this@MainActivity, pkg) else RulesStore.removeBypassApp(this@MainActivity, pkg)
                     val newProtected = (0 until appsListContainer.childCount).count { i ->
                         val child = appsListContainer.getChildAt(i) as? LinearLayout
                         val s = child?.getChildAt(1) as? Switch
                         s?.isChecked == true
                     }
                     appsCountLabel.text = "$newProtected OF ${apps.size} PROTECTED"
+                    if (Stats.running) {
+                        val action = if (shouldBypass) "Bypassed" else "Protected"
+                        val restarted = restartVpnForRuleChange()
+                        Stats.lastError = if (restarted) {
+                            "$action $name. Restarted protection to apply."
+                        } else {
+                            "$action $name. Restart protection to apply."
+                        }
+                        render()
+                    }
                 }
             }
             row.addView(sw, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT))
@@ -496,10 +521,33 @@ class MainActivity : Activity() {
         }
     }
 
+    private fun restartVpnForRuleChange(): Boolean {
+        val prepareIntent = VpnService.prepare(this)
+        if (prepareIntent != null) return false
+        val intent = Intent(this, ProtectVpnService::class.java).setAction(ProtectVpnService.ACTION_RESTART)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            startForegroundService(intent)
+        } else {
+            startService(intent)
+        }
+        return true
+    }
+
     private fun enableProtection() {
         val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
         if (!prefs.getBoolean(KEY_DISCLOSURE_ACCEPTED, false)) {
             maybeShowDisclosure(force = true)
+            return
+        }
+        val conflict = detectVpnConflict()
+        if (conflict != null) {
+            Stats.lastError = conflict
+            render()
+            android.app.AlertDialog.Builder(android.view.ContextThemeWrapper(this, R.style.ProtectDialog))
+                .setTitle("VPN conflict")
+                .setMessage(conflict)
+                .setPositiveButton("OK", null)
+                .show()
             return
         }
         val prepareIntent = VpnService.prepare(this)
@@ -508,6 +556,22 @@ class MainActivity : Activity() {
         } else {
             startVpn()
         }
+    }
+
+    private fun detectVpnConflict(): String? {
+        if (Stats.running) return null
+        val cm = getSystemService(android.net.ConnectivityManager::class.java) ?: return null
+        val activeVpn = try {
+            cm.allNetworks.any { n ->
+                val caps = cm.getNetworkCapabilities(n) ?: return@any false
+                caps.hasTransport(android.net.NetworkCapabilities.TRANSPORT_VPN)
+            }
+        } catch (_: Exception) {
+            false
+        }
+        return if (activeVpn) {
+            "Another VPN is active. Android allows only one VPN at a time. Disconnect the other VPN, then enable Protect."
+        } else null
     }
 
     private fun maybeShowDisclosure(force: Boolean = false) {
@@ -614,6 +678,19 @@ class MainActivity : Activity() {
             lines.joinToString("\n") + topText
         }
 
+        if (::appsDashCounts.isInitialized) {
+            val state = when { paused -> "PAUSED"; running -> "ON"; else -> "OFF" }
+            appsDashCounts.text = "$state · Blocked $blockedCount · Allowed ${Stats.allowed.get()}"
+            val top3 = Stats.topBlockedApps(3)
+            appsDashTop.text = if (top3.isEmpty()) {
+                "Top blocked apps: none yet"
+            } else {
+                val names = top3.joinToString("  ") { (pkg, n) -> "${appLabel(pkg)} ($n)" }
+                "Top blocked apps: $names"
+            }
+            appsDashLast.text = "Last event: ${lines.firstOrNull() ?: "none"}"
+        }
+
         val primaryLabel = when {
             !running -> getString(R.string.enable_protection)
             paused -> getString(R.string.resume)
@@ -621,6 +698,14 @@ class MainActivity : Activity() {
         }.uppercase()
         primaryButton.text = primaryLabel
         primaryButton.alpha = 1.0f
+    }
+
+    private fun appLabel(pkg: String): String = try {
+        val pm = packageManager
+        val ai = pm.getApplicationInfo(pkg, 0)
+        pm.getApplicationLabel(ai).toString()
+    } catch (_: Exception) {
+        pkg.substringAfterLast('.')
     }
 
     private fun askForNotifications() {
@@ -641,14 +726,57 @@ class MainActivity : Activity() {
             append("\n\nBypassed apps:\n")
             append(if (bypass.isEmpty()) "(none)" else bypass.joinToString("\n"))
             append("\n\nBlocklist: ${Stats.rules} bundled domains; allowlist exceptions: ${TrackerMatcher.lastAllowCount}")
+            append("\n\nTip: use Fix breakage to allow a blocked domain. Removing an allowed domain here re-enables blocking.")
         }
         val root = ScrollView(this).apply { setBackgroundColor(getColor(R.color.bg)); addView(TextView(this@MainActivity).apply { text = msg; setPadding(dp(20), dp(16), dp(20), dp(8)); textSize = 12f; typeface = Typeface.MONOSPACE; setTextColor(getColor(R.color.text_primary)) }) }
         android.app.AlertDialog.Builder(android.view.ContextThemeWrapper(this, R.style.ProtectDialog))
             .setTitle("Rules / allowlist")
             .setView(root)
             .setNeutralButton("Export") { _, _ -> exportRules() }
-            .setNegativeButton("Import") { _, _ -> promptImportRules() }
+            .setNegativeButton("Manage allowlist") { _, _ -> showAllowlistManager() }
             .setPositiveButton("Close", null)
+            .show()
+    }
+
+    private fun showAllowlistManager() {
+        val allow = RulesStore.allowDomains(this).sorted()
+        val options = mutableListOf("Add allowed domain…")
+        options.addAll(allow.map { "Remove: $it" })
+        val items = options.toTypedArray()
+        android.app.AlertDialog.Builder(android.view.ContextThemeWrapper(this, R.style.ProtectDialog))
+            .setTitle("Manage allowlist")
+            .setItems(items) { _, which ->
+                if (which == 0) {
+                    promptAddAllowedDomain()
+                } else {
+                    val domain = allow[which - 1]
+                    RulesStore.removeAllowDomain(this, domain)
+                    Stats.lastError = "Removed allow rule for $domain (blocking re-enabled for new lookups)."
+                    render()
+                }
+            }
+            .setNeutralButton("Import JSON") { _, _ -> promptImportRules() }
+            .setNegativeButton("Close", null)
+            .show()
+    }
+
+    private fun promptAddAllowedDomain() {
+        val input = android.widget.EditText(this).apply {
+            hint = "example.com"
+            setTextColor(getColor(R.color.text_primary))
+            setHintTextColor(getColor(R.color.text_secondary))
+        }
+        android.app.AlertDialog.Builder(android.view.ContextThemeWrapper(this, R.style.ProtectDialog))
+            .setTitle("Allow domain")
+            .setView(input)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Allow") { _, _ ->
+                val d = input.text.toString().trim().lowercase()
+                if (d.isEmpty()) return@setPositiveButton
+                RulesStore.addAllowDomain(this, d)
+                Stats.lastError = "Allowed $d (applies to new lookups)."
+                render()
+            }
             .show()
     }
 
