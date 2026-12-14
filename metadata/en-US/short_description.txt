@@ -1,0 +1,1 @@
+Local DNS tracker blocker. No account, no telemetry.

@@ -72,10 +72,12 @@ class TrackerMatcher private constructor(
             return TrackerMatcher(domains, allow)
         }
 
-        private fun readDomainList(context: Context, asset: String, capacity: Int): Set<String> {
+        private fun readDomainList(context: Context, name: String, capacity: Int): Set<String> {
             val domains = HashSet<String>(capacity)
+            val local = java.io.File(context.filesDir, name)
             try {
-                context.assets.open(asset).bufferedReader().useLines { lines ->
+                val reader = if (local.exists()) local.bufferedReader() else context.assets.open(name).bufferedReader()
+                reader.useLines { lines ->
                     lines.forEach { raw ->
                         val line = raw.substringBefore('#').trim()
                         if (line.isNotEmpty()) domains.add(line.lowercase())

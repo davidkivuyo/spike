@@ -1,0 +1,9 @@
+Protect blocks known third-party tracker domains locally using Android's VpnService DNS-only mode.
+
+- Local-only: no account, no remote VPN, no telemetry.
+- Shows blocked/allowed DNS activity and top blocked apps.
+- Per-app bypass, domain allowlist ("fix breakage"), pause/resume.
+- Signed blocklist update check (opt-in/manual).
+- Open source (GPL-3.0).
+
+Limitations: DNS-only mode cannot block trackers using hardcoded IPs or in-app DNS-over-HTTPS. Strict Private DNS (hostname mode) is incompatible.

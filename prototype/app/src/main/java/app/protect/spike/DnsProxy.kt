@@ -33,6 +33,7 @@ class DnsProxy(
     private val bypass: () -> Boolean = { false },
 ) {
     private val input = FileInputStream(tun.fileDescriptor)
+    val inputStream: FileInputStream get() = input
     private val output = FileOutputStream(tun.fileDescriptor)
     private val writeLock = Any()
 
@@ -59,6 +60,7 @@ class DnsProxy(
 
     fun stop() {
         running = false
+        try { input.close() } catch (_: Exception) {}
     }
 
     private fun handle(packet: ByteArray) {
@@ -90,10 +92,9 @@ class DnsProxy(
         val query = frame.copyOfRange(ihl + 8, dnsEnd)
         val question = parseQuestion(query) ?: return
         val pkg = resolvePackage(srcIp, srcPort, dstIp, dstPort)
-        val appBypassed = pkg != null && RulesStore.isAppBypassed(vpn, pkg)
-        val userAllow = RulesStore.allowDomains(vpn)
-        val userBlock = RulesStore.blockDomains(vpn)
-        val blocked = !bypass() && !appBypassed && matcher.isBlocked(question.name, userAllow, userBlock)
+        val rules = RulesStore.snapshot(vpn)
+        val appBypassed = pkg != null && pkg in rules.bypass
+        val blocked = !bypass() && !appBypassed && matcher.isBlocked(question.name, rules.allow, rules.block)
 
         val response = if (blocked) {
             buildNxdomain(query, question)
@@ -247,6 +248,10 @@ class DnsProxy(
         return sum.inv() and 0xFFFF
     }
 
+    private val uidPkgCache = object : LinkedHashMap<Int, String?>(64, 0.75f, true) {
+        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<Int, String?>?): Boolean = size > 128
+    }
+
     private fun resolvePackage(srcIp: ByteArray, srcPort: Int, dstIp: ByteArray, dstPort: Int): String? {
         if (Build.VERSION.SDK_INT < 29) return null
         return try {
@@ -257,7 +262,12 @@ class DnsProxy(
                     java.net.InetSocketAddress(java.net.InetAddress.getByAddress(dstIp), dstPort),
                 )
             if (uid == android.os.Process.INVALID_UID || uid < 0) return null
-            vpn.packageManager.getPackagesForUid(uid)?.firstOrNull()
+            synchronized(uidPkgCache) {
+                if (uidPkgCache.containsKey(uid)) return uidPkgCache[uid]
+                val pkg = vpn.packageManager.getPackagesForUid(uid)?.firstOrNull()
+                uidPkgCache[uid] = pkg
+                pkg
+            }
         } catch (_: Exception) {
             null
         }

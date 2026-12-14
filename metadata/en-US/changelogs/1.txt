@@ -1,0 +1,1 @@
+Initial prototype: local DNS-only tracker blocking, allowlist/fix-breakage, pause/resume, signed update check.

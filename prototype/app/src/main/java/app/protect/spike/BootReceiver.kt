@@ -38,6 +38,7 @@ class BootReceiver : BroadcastReceiver() {
         } catch (e: Exception) {
             Log.w(TAG, "Boot: failed to restart", e)
         }
+        UpdateScheduler.schedule(context)
     }
 
     companion object {

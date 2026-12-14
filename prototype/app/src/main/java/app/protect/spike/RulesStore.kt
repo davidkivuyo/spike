@@ -14,22 +14,36 @@ object RulesStore {
     private const val KEY_BLOCK_DOMAINS = "block_domains"
     private const val KEY_BYPASS_APPS = "bypass_apps"
 
-    fun allowDomains(context: Context): Set<String> = readSet(context, KEY_ALLOW_DOMAINS)
-    fun blockDomains(context: Context): Set<String> = readSet(context, KEY_BLOCK_DOMAINS)
-    fun bypassedApps(context: Context): Set<String> = readSet(context, KEY_BYPASS_APPS)
+    data class Snapshot(val allow: Set<String>, val block: Set<String>, val bypass: Set<String>)
+
+    @Volatile private var cache: Snapshot? = null
+
+    fun snapshot(context: Context): Snapshot {
+        val c = cache
+        if (c != null) return c
+        return synchronized(this) {
+            cache ?: Snapshot(readSet(context, KEY_ALLOW_DOMAINS), readSet(context, KEY_BLOCK_DOMAINS), readSet(context, KEY_BYPASS_APPS)).also { cache = it }
+        }
+    }
+
+    fun invalidate() { cache = null }
+
+    fun allowDomains(context: Context): Set<String> = snapshot(context).allow
+    fun blockDomains(context: Context): Set<String> = snapshot(context).block
+    fun bypassedApps(context: Context): Set<String> = snapshot(context).bypass
 
     fun isDomainAllowed(context: Context, host: String): Boolean = norm(host) in allowDomains(context)
     fun isDomainBlocked(context: Context, host: String): Boolean = norm(host) in blockDomains(context)
     fun isAppBypassed(context: Context, packageName: String): Boolean = packageName in bypassedApps(context)
 
-    fun addAllowDomain(context: Context, domain: String) = add(context, KEY_ALLOW_DOMAINS, norm(domain))
-    fun removeAllowDomain(context: Context, domain: String) = remove(context, KEY_ALLOW_DOMAINS, norm(domain))
+    fun addAllowDomain(context: Context, domain: String) { add(context, KEY_ALLOW_DOMAINS, norm(domain)); invalidate() }
+    fun removeAllowDomain(context: Context, domain: String) { remove(context, KEY_ALLOW_DOMAINS, norm(domain)); invalidate() }
 
-    fun addBlockDomain(context: Context, domain: String) = add(context, KEY_BLOCK_DOMAINS, norm(domain))
-    fun removeBlockDomain(context: Context, domain: String) = remove(context, KEY_BLOCK_DOMAINS, norm(domain))
+    fun addBlockDomain(context: Context, domain: String) { add(context, KEY_BLOCK_DOMAINS, norm(domain)); invalidate() }
+    fun removeBlockDomain(context: Context, domain: String) { remove(context, KEY_BLOCK_DOMAINS, norm(domain)); invalidate() }
 
-    fun addBypassApp(context: Context, pkg: String) = add(context, KEY_BYPASS_APPS, pkg.trim())
-    fun removeBypassApp(context: Context, pkg: String) = remove(context, KEY_BYPASS_APPS, pkg.trim())
+    fun addBypassApp(context: Context, pkg: String) { add(context, KEY_BYPASS_APPS, pkg.trim()); invalidate() }
+    fun removeBypassApp(context: Context, pkg: String) { remove(context, KEY_BYPASS_APPS, pkg.trim()); invalidate() }
 
     fun exportJson(context: Context): String {
         val o = JSONObject()

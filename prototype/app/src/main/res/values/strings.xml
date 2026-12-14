@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Protect</string>
+    <string name="status_off">OFF</string>
+    <string name="status_paused">PAUSED — traffic allowed</string>
+    <string name="status_on">ON — blocking locally</string>
+    <string name="enable_protection">Enable protection</string>
+    <string name="disable">Disable</string>
+    <string name="pause_1h">Pause 1h</string>
+    <string name="resume">Resume</string>
+    <string name="apps">Apps</string>
+    <string name="rules">Rules</string>
+    <string name="fix_breakage">Fix breakage</string>
+    <string name="reset_counters">Reset counters</string>
+    <string name="check_updates">Check blocklist update</string>
+    <string name="licences">Licences</string>
+    <string name="privacy">Privacy</string>
+    <string name="recent_activity">Recent DNS activity</string>
+    <string name="no_activity">No DNS activity yet. Enable protection, then open another app.</string>
+    <string name="disclosure_title">Before enabling protection</string>
+    <string name="disclosure_message">Protect uses Android\'s local VPN to see DNS names that apps try to contact.\n\n• It runs on this device only. No remote server, no account, no telemetry.\n• It blocks known tracker domains and lets other traffic continue.\n• It cannot read encrypted HTTPS content.\n• Private DNS provider hostname (strict) is incompatible with this DNS-only mode. Use Automatic or Off.\n• DNS-only mode cannot block trackers that use hardcoded IPs/DoH inside apps.\n\nEnable only if you understand and consent.</string>
+    <string name="disclosure_accept">I understand</string>
+    <string name="disclosure_decline">Not now</string>
+    <string name="notif_channel">Protection status</string>
+    <string name="notif_running_title">Protect is on</string>
+    <string name="notif_running_text">Blocking known tracker domains on this device</string>
+    <string name="notif_paused_title">Protect is paused</string>
+    <string name="notif_paused_text">Tracking protection paused. Tap to resume.</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="vpn_revoked">VPN permission was revoked by the system or another VPN.</string>
+    <string name="exported_rules">Exported rules to %1$s</string>
+    <string name="import_failed">Import failed: %1$s</string>
+    <string name="rules_imported">Rules imported</string>
+</resources>

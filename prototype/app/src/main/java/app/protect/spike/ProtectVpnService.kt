@@ -27,9 +27,11 @@ class ProtectVpnService : VpnService() {
     private var tun: ParcelFileDescriptor? = null
     private var proxy: DnsProxy? = null
     private var thread: Thread? = null
+    private var inputCloseable: java.io.FileInputStream? = null
 
     override fun onCreate() {
         super.onCreate()
+        Stats.init(this)
         createChannel()
     }
 
@@ -88,6 +90,7 @@ class ProtectVpnService : VpnService() {
 
             tun = descriptor
             proxy = DnsProxy(this, descriptor, matcher, bypass = { Stats.isPaused() }).also { dnsProxy ->
+                inputCloseable = dnsProxy.inputStream
                 thread = Thread({ dnsProxy.run() }, "protect-dns").also { it.start() }
             }
 
@@ -123,10 +126,13 @@ class ProtectVpnService : VpnService() {
         Stats.running = false
         proxy?.stop()
         proxy = null
+        try { inputCloseable?.close() } catch (_: Exception) {}
+        inputCloseable = null
         tun?.close()
         tun = null
         thread?.let { worker ->
-            worker.join(500)
+            worker.join(800)
+            if (worker.isAlive) worker.interrupt()
         }
         thread = null
     }
@@ -135,7 +141,7 @@ class ProtectVpnService : VpnService() {
         val manager = getSystemService(NotificationManager::class.java)
         val channel = NotificationChannel(
             CHANNEL_ID,
-            "Protection status",
+            getString(R.string.notif_channel),
             NotificationManager.IMPORTANCE_LOW,
         ).apply {
             description = "Shows whether local tracker blocking is running"
@@ -145,10 +151,12 @@ class ProtectVpnService : VpnService() {
     }
 
     private fun startInForeground(
-        title: String = "Protect is on",
-        text: String = "Blocking known tracker domains on this device",
+        title: String = "",
+        text: String = "",
     ) {
-        val notification = buildNotification(title, text)
+        val t = title.ifEmpty { getString(R.string.notif_running_title) }
+        val x = text.ifEmpty { getString(R.string.notif_running_text) }
+        val notification = buildNotification(t, x)
         if (Build.VERSION.SDK_INT >= 34) {
             startForeground(NOTIFICATION_ID, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE)
         } else {
@@ -159,9 +167,9 @@ class ProtectVpnService : VpnService() {
     private fun updateNotification() {
         val nm = getSystemService(NotificationManager::class.java)
         val paused = Stats.isPaused()
-        val title = if (paused) "Protect is paused" else "Protect is on"
+        val title = if (paused) getString(R.string.notif_paused_title) else getString(R.string.notif_running_title)
         val text = if (paused) {
-            "Tracking protection paused. Tap to resume."
+            getString(R.string.notif_paused_text)
         } else {
             "Blocked ${Stats.blocked.get()} · Allowed ${Stats.allowed.get()}"
         }
@@ -179,7 +187,7 @@ class ProtectVpnService : VpnService() {
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
         val largeIcon = BitmapFactory.decodeResource(resources, R.drawable.logo)
-        val actionLabel = if (Stats.isPaused()) "Resume" else "Pause"
+        val actionLabel = if (Stats.isPaused()) getString(R.string.notif_action_resume) else getString(R.string.notif_action_pause)
         return Notification.Builder(this, CHANNEL_ID)
             .setContentTitle(title)
             .setContentText(text)

@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="bg">#FAFAFA</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#5A5A5A</color>
+    <color name="status_on">#008246</color>
+    <color name="status_off">#AA2828</color>
+    <color name="status_paused">#B47800</color>
+    <color name="danger">#B00020</color>
+    <color name="card">#FFFFFF</color>
 </resources>

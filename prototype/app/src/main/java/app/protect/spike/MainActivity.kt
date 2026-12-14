@@ -42,6 +42,7 @@ class MainActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Stats.init(this)
         setContentView(buildUi())
         askForNotifications()
         maybeShowDisclosure()
@@ -76,7 +77,7 @@ class MainActivity : Activity() {
         })
 
         root.addView(TextView(this).apply {
-            text = "Protect"
+            text = getString(R.string.app_name)
             textSize = 32f
             setTypeface(typeface, Typeface.BOLD)
         })
@@ -84,7 +85,7 @@ class MainActivity : Activity() {
         root.addView(TextView(this).apply {
             text = "Local DNS tracker blocker — no remote server, no account, no telemetry."
             textSize = 14f
-            setTextColor(Color.DKGRAY)
+            setTextColor(getColor(R.color.text_secondary))
             setPadding(0, dp(6), 0, dp(20))
         })
 
@@ -96,7 +97,7 @@ class MainActivity : Activity() {
 
         rules = TextView(this).apply {
             textSize = 14f
-            setTextColor(Color.DKGRAY)
+            setTextColor(getColor(R.color.text_secondary))
             setPadding(0, dp(6), 0, 0)
         }
         root.addView(rules)
@@ -113,7 +114,7 @@ class MainActivity : Activity() {
         }
 
         enableButton = Button(this).apply {
-            text = "Enable protection"
+            text = getString(R.string.enable_protection)
             setOnClickListener { enableProtection() }
         }
         buttons.addView(enableButton, LinearLayout.LayoutParams(0, dp(48), 1f).apply {
@@ -121,7 +122,7 @@ class MainActivity : Activity() {
         })
 
         disableButton = Button(this).apply {
-            text = "Disable"
+            text = getString(R.string.disable)
             setOnClickListener { disableProtection() }
         }
         buttons.addView(disableButton, LinearLayout.LayoutParams(0, dp(48), 1f).apply {
@@ -130,29 +131,41 @@ class MainActivity : Activity() {
         root.addView(buttons)
 
         val pauseRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        val pauseBtn = Button(this).apply { text = "Pause 1h"; setOnClickListener { pauseProtection(60) } }
-        val resumeBtn = Button(this).apply { text = "Resume"; setOnClickListener { resumeProtection() } }
+        val pauseBtn = Button(this).apply { text = getString(R.string.pause_1h); setOnClickListener { pauseProtection(60) } }
+        val resumeBtn = Button(this).apply { text = getString(R.string.resume); setOnClickListener { resumeProtection() } }
         pauseRow.addView(pauseBtn, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(8); topMargin = dp(8) })
         pauseRow.addView(resumeBtn, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginStart = dp(8); topMargin = dp(8) })
         root.addView(pauseRow)
 
         val toolsRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        fun toolBtn(label: String, cb: () -> Unit) = Button(this).apply { text = label; textSize = 12f; setOnClickListener { cb() } }
-        toolsRow.addView(toolBtn("Apps") { showAppsDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
-        toolsRow.addView(toolBtn("Rules") { showRulesDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
-        toolsRow.addView(toolBtn("Fix breakage") { showFixBreakageDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { topMargin = dp(8) })
+        fun toolBtn(label: String, cb: () -> Unit) = Button(this).apply {
+            text = label
+            textSize = 12f
+            isAllCaps = false
+            setTextColor(getColor(R.color.text_primary))
+            setOnClickListener { cb() }
+        }
+        toolsRow.addView(toolBtn(getString(R.string.apps)) { showAppsDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
+        toolsRow.addView(toolBtn(getString(R.string.rules)) { showRulesDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
+        toolsRow.addView(toolBtn(getString(R.string.fix_breakage)) { showFixBreakageDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { topMargin = dp(8) })
         root.addView(toolsRow)
+
+        val toolsRow2 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        toolsRow2.addView(toolBtn(getString(R.string.check_updates)) { checkBlocklistUpdate() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
+        toolsRow2.addView(toolBtn(getString(R.string.licences)) { showLicencesDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { marginEnd = dp(6); topMargin = dp(8) })
+        toolsRow2.addView(toolBtn(getString(R.string.privacy)) { showPrivacyDialog() }, LinearLayout.LayoutParams(0, dp(44), 1f).apply { topMargin = dp(8) })
+        root.addView(toolsRow2)
 
         error = TextView(this).apply {
             textSize = 13f
-            setTextColor(Color.rgb(180, 0, 0))
+            setTextColor(getColor(R.color.danger))
             setPadding(0, dp(10), 0, 0)
             visibility = View.GONE
         }
         root.addView(error)
 
         root.addView(TextView(this).apply {
-            text = "Recent DNS activity"
+            text = getString(R.string.recent_activity)
             textSize = 16f
             setTypeface(typeface, Typeface.BOLD)
             setPadding(0, dp(24), 0, dp(8))
@@ -161,13 +174,13 @@ class MainActivity : Activity() {
         events = TextView(this).apply {
             textSize = 12f
             typeface = Typeface.MONOSPACE
-            setTextColor(Color.rgb(40, 40, 40))
+            setTextColor(getColor(R.color.text_primary))
             setLineSpacing(0f, 1.25f)
         }
         root.addView(events)
 
         root.addView(Button(this).apply {
-            text = "Reset counters"
+            text = getString(R.string.reset_counters)
             setOnClickListener {
                 Stats.reset()
                 render()
@@ -185,7 +198,7 @@ class MainActivity : Activity() {
                 "is incompatible with this DNS-only mode (use Automatic/Off). " +
                 "Per-app bypass/allow rules apply to new DNS lookups."
             textSize = 12f
-            setTextColor(Color.GRAY)
+            setTextColor(getColor(R.color.text_secondary))
             setPadding(0, dp(24), 0, 0)
         })
 
@@ -212,13 +225,8 @@ class MainActivity : Activity() {
     private fun maybeShowDisclosure(force: Boolean = false) {
         val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
         if (!force && prefs.getBoolean(KEY_DISCLOSURE_ACCEPTED, false)) return
-        val message = "Protect uses Android's local VPN to see DNS names that apps try to contact.\n\n" +
-            "• It runs on this device only. No remote server, no account, no telemetry.\n" +
-            "• It blocks known tracker domains and lets other traffic continue.\n" +
-            "• It cannot read encrypted HTTPS content.\n" +
-            "• Private DNS provider hostname (strict) is incompatible with this DNS-only mode. Use Automatic or Off.\n" +
-            "• DNS-only mode cannot block trackers that use hardcoded IPs/DoH inside apps.\n\n" +
-            "Enable only if you understand and consent."
+        val message = getString(R.string.disclosure_message)
+
         val root = ScrollView(this).apply {
             addView(TextView(this@MainActivity).apply {
                 text = message
@@ -227,11 +235,11 @@ class MainActivity : Activity() {
             })
         }
         android.app.AlertDialog.Builder(this)
-            .setTitle("Before enabling protection")
+            .setTitle(getString(R.string.disclosure_title))
             .setView(root)
             .setCancelable(!force)
-            .setNegativeButton("Not now") { d, _ -> d.dismiss() }
-            .setPositiveButton("I understand") { d, _ ->
+            .setNegativeButton(getString(R.string.disclosure_decline)) { d, _ -> d.dismiss() }
+            .setPositiveButton(getString(R.string.disclosure_accept)) { d, _ ->
                 prefs.edit().putBoolean(KEY_DISCLOSURE_ACCEPTED, true).apply()
                 d.dismiss()
             }
@@ -282,17 +290,15 @@ class MainActivity : Activity() {
         val running = Stats.running
         val paused = Stats.isPaused()
         status.text = when {
-            !running -> "OFF"
-            paused -> "PAUSED — traffic allowed"
-            else -> "ON — blocking locally"
+            !running -> getString(R.string.status_off)
+            paused -> getString(R.string.status_paused)
+            else -> getString(R.string.status_on)
         }
-        status.setTextColor(
-            when {
-                !running -> Color.rgb(170, 40, 40)
-                paused -> Color.rgb(180, 120, 0)
-                else -> Color.rgb(0, 130, 70)
-            }
-        )
+        status.setTextColor(getColor(when {
+            !running -> R.color.status_off
+            paused -> R.color.status_paused
+            else -> R.color.status_on
+        }))
         rules.text = "Blocklist: ${Stats.rules} domains · allow ${TrackerMatcher.lastAllowCount} FCM/platform exceptions"
         counts.text = "Blocked ${Stats.blocked.get()}   ·   Allowed ${Stats.allowed.get()}"
 
@@ -310,7 +316,7 @@ class MainActivity : Activity() {
         }
         val lines = Stats.snapshot()
         events.text = if (lines.isEmpty()) {
-            "No DNS activity yet. Enable protection, then open another app.$topText"
+            getString(R.string.no_activity) + topText
         } else {
             lines.joinToString("\n") + topText
         }
@@ -415,6 +421,110 @@ class MainActivity : Activity() {
             .show()
     }
 
+    private fun checkBlocklistUpdate() {
+        val prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
+        val current = prefs.getString(KEY_UPDATE_MANIFEST_URL, DEFAULT_MANIFEST_URL) ?: DEFAULT_MANIFEST_URL
+        val input = android.widget.EditText(this).apply {
+            hint = "https://.../manifest.json"
+            setText(current)
+        }
+        val auto = android.widget.CheckBox(this).apply {
+            text = "Auto-check daily (signed manifest only; no telemetry)"
+            isChecked = prefs.getBoolean(UpdateScheduler.KEY_AUTO_UPDATE, false)
+        }
+        val status = BlocklistUpdater.status(this)
+        val msg = "Current: ${status.version} (${status.source})\nLast check: ${if (status.lastCheck == 0L) "never" else java.util.Date(status.lastCheck)}\nLast error: ${status.lastError ?: "none"}\n\nEnter signed manifest URL:"
+        val container = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(20), dp(12), dp(20), 0)
+            addView(TextView(this@MainActivity).apply { text = msg; textSize = 12f; setTextColor(getColor(R.color.text_secondary)) })
+            addView(input)
+            addView(auto)
+        }
+        android.app.AlertDialog.Builder(this)
+            .setTitle("Blocklist update")
+            .setView(container)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Check & apply") { _, _ ->
+                val url = input.text.toString().trim()
+                prefs.edit()
+                    .putString(KEY_UPDATE_MANIFEST_URL, url)
+                    .putBoolean(UpdateScheduler.KEY_AUTO_UPDATE, auto.isChecked)
+                    .apply()
+                UpdateScheduler.schedule(this)
+                if (!url.startsWith("https://")) {
+                    Stats.lastError = "Manifest URL must be HTTPS."; render(); return@setPositiveButton
+                }
+                Stats.lastError = "Checking for blocklist update..."
+                render()
+                Thread {
+                    val result = BlocklistUpdater.checkAndApply(this, url)
+                    runOnUiThread {
+                        Stats.lastError = result.fold(onSuccess = { it }, onFailure = { "Update failed: ${it.message}" })
+                        render()
+                    }
+                }.start()
+            }
+            .show()
+    }
+
+    private fun showLicencesDialog() {
+        val body = """
+Protect is open-source (GPL-3.0). No account, no telemetry, no remote VPN.
+
+Blocklist data sources (bundled catalog):
+- DuckDuckGo Tracker Radar / tracker-blocklists (CC BY-NC-SA 4.0) — domain ownership/categories.
+- Exodus Privacy ETIP signatures (ODbL 1.0) — tracker SDK signatures.
+- Local allowlist includes FCM/platform exceptions required for push delivery.
+
+This build uses a local DNS-only VPN (VpnService). It does not inspect or decrypt HTTPS content.
+
+Third-party Android/Gradle build tools are used under their respective licenses.
+""".trimIndent()
+        val root = ScrollView(this).apply {
+            addView(TextView(this@MainActivity).apply {
+                this.text = body
+                setPadding(dp(20), dp(16), dp(20), dp(16))
+                textSize = 13f
+                setTextColor(getColor(R.color.text_primary))
+                setTextIsSelectable(true)
+            })
+        }
+        android.app.AlertDialog.Builder(this).setTitle("Licences & attribution").setView(root).setPositiveButton("Close", null).show()
+    }
+
+    private fun showPrivacyDialog() {
+        val status = BlocklistUpdater.status(this)
+        val body = """
+Privacy
+- Protect runs locally on your device. No account, no analytics, no telemetry.
+- DNS queries handled by the local VPN are used only to decide block/allow and show local counters.
+- Recent activity/counters are stored locally on-device (prototype JSON file) and can be reset.
+- Rules/allowlist/bypass settings are stored locally on-device.
+- Network access is used for DNS forwarding and only when you manually check a signed blocklist update.
+
+Blocklist status
+- Version: ${status.version}
+- Source: ${status.source}
+- Last check: ${if (status.lastCheck == 0L) "never" else java.util.Date(status.lastCheck)}
+- Last error: ${status.lastError ?: "none"}
+
+Limitations
+- DNS-only mode cannot see/block trackers using hardcoded IPs or app-internal DoH.
+- Strict Private DNS (hostname mode) is incompatible with this DNS-only mode.
+""".trimIndent()
+        val root = ScrollView(this).apply {
+            addView(TextView(this@MainActivity).apply {
+                this.text = body
+                setPadding(dp(20), dp(16), dp(20), dp(16))
+                textSize = 13f
+                setTextColor(getColor(R.color.text_primary))
+                setTextIsSelectable(true)
+            })
+        }
+        android.app.AlertDialog.Builder(this).setTitle("Privacy").setView(root).setPositiveButton("Close", null).show()
+    }
+
     private fun dp(value: Int): Int =
         (value * resources.displayMetrics.density).toInt()
 
@@ -423,6 +533,8 @@ class MainActivity : Activity() {
         private const val PREFS = "protect_prefs"
         private const val KEY_DISCLOSURE_ACCEPTED = "disclosure_accepted_v1"
         private const val KEY_ENABLED = "protection_enabled"
+        private const val KEY_UPDATE_MANIFEST_URL = "blocklist_manifest_url"
+        private const val DEFAULT_MANIFEST_URL = "https://example.invalid/protect-blocklist-manifest.json"
         const val EXTRA_AUTO_START = "auto_start"
     }
 }
