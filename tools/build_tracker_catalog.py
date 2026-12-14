@@ -48,6 +48,11 @@ IPV4_RE = re.compile(r"^\d{1,3}(?:\.\d{1,3}){3}$")
 # platform infrastructure, and blocking them breaks unrelated apps. The app
 # checks this allowlist *before* the blocklist, and the allowlist also wins over
 # a blocked parent domain (for example, `mtalk.google.com` over `google.com`).
+#
+# IMPORTANT: only put SPECIFIC hostnames here (not major platform apexes like
+# google.com/facebook.com). Allowlist wins over the blocklist in the app, so an
+# apex allowlist entry would also unblock tracker subdomains (ads.google.com).
+# Major platform apexes belong in NEVER_BLOCK_DOMAINS below.
 ALLOWLIST: dict[str, str] = {
     "mtalk.google.com": (
         "Firebase Cloud Messaging MCS socket; push notifications use TCP 5228-5230 "
@@ -68,6 +73,90 @@ ALLOWLIST: dict[str, str] = {
     "fcmregistrations.googleapis.com": "FCM device registration / token refresh",
     "firebaseinstallations.googleapis.com": "Firebase Installations, used to scope FCM tokens",
     "fcm.googleapis.com": "FCM HTTP v1 API endpoint",
+}
+
+# Major user-facing platform/service apexes that must NEVER be whole-domain
+# blocked. Blocking these as suffix-matched blocklist entries breaks core
+# services (login, sync, push, maps, web, store, media) because TrackerMatcher
+# blocks any host that equals or is a subdomain of a blocked domain.
+#
+# Evidence / rationale (2026-12, web research):
+# - DuckDuckGo tracker blocklist does NOT block google.com/facebook.com as apex
+#   domains; it blocks specific tracker subdomains (ads.google.com,
+#   connect.facebook.net, www.facebook.com) and explicitly ignores
+#   platform-critical ones (accounts.google.com, play.google.com,
+#   graph.facebook.com, www.google.com). See duckduckgo/tracker-blocklists and
+#   duckduckgo/privacy-configuration.
+# - DNS blocklist guidance (Hagezi FAQ, OISD FAQ, Dnsium, NextDNS whitelist
+#   practice): do not whole-block major platform domains (google.com,
+#   facebook.com, microsoft.com, apple.com, amazon.com, ...); block specific
+#   tracker/telemetry hostnames and allowlist narrowly when needed.
+# - Exodus network signatures like `\.facebook\.com` / `\.google\.com` are
+#   intentionally broad for SDK identification, but converting them to apex
+#   DNS-suffix block entries causes overblocking in a DNS-only blocker.
+#
+# These domains are kept in the catalog for transparency but forced to
+# action=ignore so they are NOT emitted into blocklist.txt. Specific tracker
+# subdomains (e.g. ads.google.com, connect.facebook.net) remain blocked.
+NEVER_BLOCK_DOMAINS: dict[str, str] = {
+    # Google core services (ad-only properties like doubleclick.net remain blocked)
+    "google.com": "Major platform apex; blocking breaks Google sign-in/search/services. Block specific tracker subdomains only.",
+    "google.cn": "Google China service apex; broad Exodus Amap signature should not whole-block Google.",
+    "youtube.com": "Major platform apex.",
+    "gmail.com": "Core mail service.",
+    "googleusercontent.com": "Google user content CDN; blocking breaks many apps/sites.",
+    "gstatic.com": "Google static assets; blocking breaks Google services/sites.",
+    "googleapis.com": "Google APIs; blocking breaks sign-in/maps/Firebase APIs (FCM hosts are also explicitly allowlisted).",
+    "ggpht.com": "Google media CDN.",
+    "youtu.be": "YouTube short links.",
+    # Meta core services
+    "facebook.com": "Major platform apex; blocking breaks Facebook login/content. Block specific tracker subdomains only.",
+    "fb.com": "Meta short domain.",
+    "messenger.com": "Meta messaging service.",
+    "instagram.com": "Meta platform.",
+    "whatsapp.com": "Meta messaging service.",
+    "whatsapp.net": "WhatsApp service infrastructure.",
+    "fbcdn.net": "Meta CDN.",
+    "cdninstagram.com": "Instagram CDN.",
+    # Apple
+    "apple.com": "Major platform apex.",
+    "icloud.com": "Apple cloud service.",
+    "mzstatic.com": "Apple media CDN.",
+    # Microsoft
+    "microsoft.com": "Major platform apex.",
+    "live.com": "Microsoft account/mail services.",
+    "outlook.com": "Microsoft mail service.",
+    "office.com": "Microsoft Office services.",
+    "windows.com": "Microsoft Windows services.",
+    "windowsupdate.com": "Windows Update.",
+    "msn.com": "Microsoft service.",
+    "bing.com": "Microsoft search.",
+    "azure.com": "Microsoft cloud platform.",
+    "skype.com": "Microsoft communications service.",
+    "linkedin.com": "Microsoft-owned professional network (ad tracking uses separate subdomains).",
+    # Amazon (retail/AWS core; ad system uses amazon-adsystem.com which remains blocked)
+    "amazon.com": "Major platform apex.",
+    "amazonaws.com": "AWS infrastructure used by many apps; whole-domain blocking causes widespread breakage.",
+    # Huawei (Exodus HMS signature covers whole cloud domains; too broad for DNS suffix block)
+    "hicloud.com": "Huawei cloud/services apex; whole-domain block breaks HMS push/updates/account.",
+    "dbankcloud.com": "Huawei cloud/services apex.",
+    "dbankcloud.cn": "Huawei cloud/services apex.",
+    "dbankcloud.ru": "Huawei cloud/services apex.",
+    # Other major platforms/services
+    "yahoo.com": "Major platform apex.",
+    "twitter.com": "Major platform apex (ad API subdomains can be blocked separately).",
+    "x.com": "Major platform apex.",
+    "tiktok.com": "Major platform apex.",
+    "pinterest.com": "Major platform apex.",
+    "reddit.com": "Major platform apex.",
+    "snapchat.com": "Major platform apex.",
+    "netflix.com": "Major platform apex.",
+    "spotify.com": "Major platform apex.",
+    "github.com": "Developer platform.",
+    "cloudflare.com": "Infrastructure/CDN provider.",
+    "paypal.com": "Payments platform.",
+    "zoom.us": "Communications platform.",
+    "wikipedia.org": "Reference platform.",
 }
 
 # Conservative parent-company mapping. Tracker names in Exodus are often
@@ -281,6 +370,15 @@ def main() -> int:
             row["action"] = "allow"
             row["exempt_reason"] = ALLOWLIST[row["domain"]]
 
+    # Never block major platform/service apexes as DNS-suffix entries.
+    # They stay in the catalog for transparency but are excluded from the
+    # emitted blocklist. Specific tracker subdomains remain blocked.
+    for row in domain_rows:
+        domain = row["domain"]
+        if domain in NEVER_BLOCK_DOMAINS:
+            row["action"] = "ignore"
+            row["never_block_reason"] = NEVER_BLOCK_DOMAINS[domain]
+
     blocked = [row["domain"] for row in domain_rows if row["action"] == "block"]
     ignored = [row["domain"] for row in domain_rows if row["action"] == "ignore"]
 
@@ -321,6 +419,7 @@ def main() -> int:
             "blocked_domains": len(blocked),
             "ignored_domains": len(ignored),
             "allowlisted_domains": len(ALLOWLIST),
+            "never_block_domains": len(NEVER_BLOCK_DOMAINS),
             "unique_sdks": len(sdks),
             "domain_sources": dict(source_counter),
             "categories": dict(category_counter.most_common()),
@@ -330,6 +429,10 @@ def main() -> int:
         "allowlist": [
             {"domain": domain, "reason": reason}
             for domain, reason in sorted(ALLOWLIST.items())
+        ],
+        "never_block": [
+            {"domain": domain, "reason": reason}
+            for domain, reason in sorted(NEVER_BLOCK_DOMAINS.items())
         ],
     }
 

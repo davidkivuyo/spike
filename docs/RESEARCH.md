@@ -151,7 +151,29 @@ scanned sample on that page, not of all Play apps):
 > The long tail matters. A blocklist built only from the top 20 SDKs misses hundreds
 > of smaller ad networks, regional analytics SDKs, and white-label trackers.
 
-### 3.3 What data is collected
+### 3.3 The merged dataset in this repo
+
+Running `tools/build_tracker_catalog.py` merges the live DuckDuckGo and Exodus
+exports into a normalised catalogue (see `data/stats.json`):
+
+- **DuckDuckGo**: 337 tracker domains, 128 entities, 311 package-name mappings.
+- **Exodus ETIP**: 715 tracker entries, 432 marked "in Exodus", 308 with network
+  signatures.
+- **Merged**: **987 unique domains** (**915** blockable, **71** ignored/default-allow,
+  **14** platform allowlist exceptions, **51** never-block platform apexes),
+  **715 SDK entries**.
+- **By category** (Exodus): 293 Analytics, 219 Advertisement, 93 Location, 86
+  Profiling, 43 Identification, 28 Crash reporting.
+
+**Safety rule:** major platform/service apexes (e.g. `google.com`, `facebook.com`,
+`apple.com`, `microsoft.com`, `amazon.com`/`amazonaws.com`, Huawei cloud domains)
+are never emitted as whole-domain block entries because the app uses suffix
+matching. Specific tracker subdomains remain blocked (e.g. `ads.google.com`,
+`connect.facebook.net`, `doubleclick.net`). This follows DDG host-level behavior
+and DNS-blocklist false-positive guidance (OISD/Hagezi/Dnsium/NextDNS ecosystem):
+do not whole-block major platforms; block narrow tracker hostnames.
+
+### 3.4 What data is collected
 
 DuckDuckGo's app blocklist tags each tracker entity with the **signals** it has
 observed. Across the 128 entities in the current list, the most common signals are:

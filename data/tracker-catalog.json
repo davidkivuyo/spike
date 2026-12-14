@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T09:26:31+00:00",
+    "generated_at": "2026-12-14T13:37:17+00:00",
     "sources": {
       "duckduckgo": {
         "url": "https://raw.githubusercontent.com/duckduckgo/tracker-blocklists/main/app/android-tds.json",
@@ -19,9 +19,10 @@
     },
     "merged": {
       "unique_domains": 987,
-      "blocked_domains": 922,
-      "ignored_domains": 64,
+      "blocked_domains": 915,
+      "ignored_domains": 71,
       "allowlisted_domains": 14,
+      "never_block_domains": 51,
       "unique_sdks": 715,
       "domain_sources": {
         "duckduckgo": 337,
@@ -336,6 +337,212 @@
       {
         "domain": "mtalk4.google.com",
         "reason": "FCM MCS alternate host"
+      }
+    ],
+    "never_block": [
+      {
+        "domain": "amazon.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "amazonaws.com",
+        "reason": "AWS infrastructure used by many apps; whole-domain blocking causes widespread breakage."
+      },
+      {
+        "domain": "apple.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "azure.com",
+        "reason": "Microsoft cloud platform."
+      },
+      {
+        "domain": "bing.com",
+        "reason": "Microsoft search."
+      },
+      {
+        "domain": "cdninstagram.com",
+        "reason": "Instagram CDN."
+      },
+      {
+        "domain": "cloudflare.com",
+        "reason": "Infrastructure/CDN provider."
+      },
+      {
+        "domain": "dbankcloud.cn",
+        "reason": "Huawei cloud/services apex."
+      },
+      {
+        "domain": "dbankcloud.com",
+        "reason": "Huawei cloud/services apex."
+      },
+      {
+        "domain": "dbankcloud.ru",
+        "reason": "Huawei cloud/services apex."
+      },
+      {
+        "domain": "facebook.com",
+        "reason": "Major platform apex; blocking breaks Facebook login/content. Block specific tracker subdomains only."
+      },
+      {
+        "domain": "fb.com",
+        "reason": "Meta short domain."
+      },
+      {
+        "domain": "fbcdn.net",
+        "reason": "Meta CDN."
+      },
+      {
+        "domain": "ggpht.com",
+        "reason": "Google media CDN."
+      },
+      {
+        "domain": "github.com",
+        "reason": "Developer platform."
+      },
+      {
+        "domain": "gmail.com",
+        "reason": "Core mail service."
+      },
+      {
+        "domain": "google.cn",
+        "reason": "Google China service apex; broad Exodus Amap signature should not whole-block Google."
+      },
+      {
+        "domain": "google.com",
+        "reason": "Major platform apex; blocking breaks Google sign-in/search/services. Block specific tracker subdomains only."
+      },
+      {
+        "domain": "googleapis.com",
+        "reason": "Google APIs; blocking breaks sign-in/maps/Firebase APIs (FCM hosts are also explicitly allowlisted)."
+      },
+      {
+        "domain": "googleusercontent.com",
+        "reason": "Google user content CDN; blocking breaks many apps/sites."
+      },
+      {
+        "domain": "gstatic.com",
+        "reason": "Google static assets; blocking breaks Google services/sites."
+      },
+      {
+        "domain": "hicloud.com",
+        "reason": "Huawei cloud/services apex; whole-domain block breaks HMS push/updates/account."
+      },
+      {
+        "domain": "icloud.com",
+        "reason": "Apple cloud service."
+      },
+      {
+        "domain": "instagram.com",
+        "reason": "Meta platform."
+      },
+      {
+        "domain": "linkedin.com",
+        "reason": "Microsoft-owned professional network (ad tracking uses separate subdomains)."
+      },
+      {
+        "domain": "live.com",
+        "reason": "Microsoft account/mail services."
+      },
+      {
+        "domain": "messenger.com",
+        "reason": "Meta messaging service."
+      },
+      {
+        "domain": "microsoft.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "msn.com",
+        "reason": "Microsoft service."
+      },
+      {
+        "domain": "mzstatic.com",
+        "reason": "Apple media CDN."
+      },
+      {
+        "domain": "netflix.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "office.com",
+        "reason": "Microsoft Office services."
+      },
+      {
+        "domain": "outlook.com",
+        "reason": "Microsoft mail service."
+      },
+      {
+        "domain": "paypal.com",
+        "reason": "Payments platform."
+      },
+      {
+        "domain": "pinterest.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "reddit.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "skype.com",
+        "reason": "Microsoft communications service."
+      },
+      {
+        "domain": "snapchat.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "spotify.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "tiktok.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "twitter.com",
+        "reason": "Major platform apex (ad API subdomains can be blocked separately)."
+      },
+      {
+        "domain": "whatsapp.com",
+        "reason": "Meta messaging service."
+      },
+      {
+        "domain": "whatsapp.net",
+        "reason": "WhatsApp service infrastructure."
+      },
+      {
+        "domain": "wikipedia.org",
+        "reason": "Reference platform."
+      },
+      {
+        "domain": "windows.com",
+        "reason": "Microsoft Windows services."
+      },
+      {
+        "domain": "windowsupdate.com",
+        "reason": "Windows Update."
+      },
+      {
+        "domain": "x.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "yahoo.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "youtu.be",
+        "reason": "YouTube short links."
+      },
+      {
+        "domain": "youtube.com",
+        "reason": "Major platform apex."
+      },
+      {
+        "domain": "zoom.us",
+        "reason": "Communications platform."
       }
     ]
   },
@@ -4573,7 +4780,7 @@
       "owner": "Huawei Mobile Services (HMS) Core",
       "owner_full": "Huawei Mobile Services (HMS) Core",
       "company": "Huawei",
-      "action": "block",
+      "action": "ignore",
       "categories": [
         "Advertisement",
         "Analytics",
@@ -4581,14 +4788,15 @@
       ],
       "sources": [
         "exodus"
-      ]
+      ],
+      "never_block_reason": "Huawei cloud/services apex."
     },
     {
       "domain": "dbankcloud.com",
       "owner": "Huawei Mobile Services (HMS) Core",
       "owner_full": "Huawei Mobile Services (HMS) Core",
       "company": "Huawei",
-      "action": "block",
+      "action": "ignore",
       "categories": [
         "Advertisement",
         "Analytics",
@@ -4596,14 +4804,15 @@
       ],
       "sources": [
         "exodus"
-      ]
+      ],
+      "never_block_reason": "Huawei cloud/services apex."
     },
     {
       "domain": "dbankcloud.ru",
       "owner": "Huawei Mobile Services (HMS) Core",
       "owner_full": "Huawei Mobile Services (HMS) Core",
       "company": "Huawei",
-      "action": "block",
+      "action": "ignore",
       "categories": [
         "Advertisement",
         "Analytics",
@@ -4611,7 +4820,8 @@
       ],
       "sources": [
         "exodus"
-      ]
+      ],
+      "never_block_reason": "Huawei cloud/services apex."
     },
     {
       "domain": "dc.webtrends.com",
@@ -5421,7 +5631,7 @@
       "owner": "Facebook Ads",
       "owner_full": "Facebook Ads",
       "company": "Meta",
-      "action": "block",
+      "action": "ignore",
       "categories": [
         "Advertisement",
         "Analytics",
@@ -5429,7 +5639,8 @@
       ],
       "sources": [
         "exodus"
-      ]
+      ],
+      "never_block_reason": "Major platform apex; blocking breaks Facebook login/content. Block specific tracker subdomains only."
     },
     {
       "domain": "fastlane.rubiconproject.com",
@@ -5854,24 +6065,26 @@
       "owner": "AutoNavi / Amap",
       "owner_full": "AutoNavi / Amap",
       "company": "Google",
-      "action": "block",
+      "action": "ignore",
       "categories": [
         "Location"
       ],
       "sources": [
         "exodus"
-      ]
+      ],
+      "never_block_reason": "Google China service apex; broad Exodus Amap signature should not whole-block Google."
     },
     {
       "domain": "google.com",
       "owner": "Google Ads",
       "owner_full": "Google Ads",
       "company": "Google",
-      "action": "block",
+      "action": "ignore",
       "categories": [],
       "sources": [
         "exodus"
-      ]
+      ],
+      "never_block_reason": "Major platform apex; blocking breaks Google sign-in/search/services. Block specific tracker subdomains only."
     },
     {
       "domain": "googleads.g.doubleclick.net",
@@ -6087,7 +6300,7 @@
       "owner": "Huawei Mobile Services (HMS) Core",
       "owner_full": "Huawei Mobile Services (HMS) Core",
       "company": "Huawei",
-      "action": "block",
+      "action": "ignore",
       "categories": [
         "Advertisement",
         "Analytics",
@@ -6095,7 +6308,8 @@
       ],
       "sources": [
         "exodus"
-      ]
+      ],
+      "never_block_reason": "Huawei cloud/services apex; whole-domain block breaks HMS push/updates/account."
     },
     {
       "domain": "hockeyapp.net",
@@ -11285,7 +11499,8 @@
       "categories": [],
       "sources": [
         "duckduckgo"
-      ]
+      ],
+      "never_block_reason": "Major platform apex (ad API subdomains can be blocked separately)."
     },
     {
       "domain": "txn.ingest.crittercism.com",

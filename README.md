@@ -29,8 +29,9 @@ This repository currently contains:
 - DuckDuckGo found hidden trackers in **96%** of popular free Android apps, with
   **87%** sending data to Google and **68%** to Facebook.
 - The Exodus ETIP export contains **715 tracker entries** today (**432** flagged in
-  Exodus); our merged catalog covers **987 tracker domains**, **922** of which are
-  blockable.
+  Exodus); our merged catalog covers **987 tracker domains**, **915** of which are
+  blockable (**71** ignored; major platform/service apexes such as `google.com`/
+  `facebook.com` are never whole-domain blocked).
 - Android has no system-wide App Tracking Transparency. A local VPN is the only
   no-root way to see and block other apps' traffic.
 
@@ -78,7 +79,7 @@ python3 tools/build_tracker_catalog.py --offline
 Outputs:
 
 - `data/tracker-catalog.json` — full catalog (domains + SDKs + provenance)
-- `data/blocklist.txt` — newline-separated domains for the app
+- `data/blocklist.txt` — newline-separated blockable domains for the app (specific tracker endpoints; major platform apexes are excluded)
 - `data/tracker-sdks.csv` — SDK inventory for review
 - `data/stats.json` — counts used in the research
 
@@ -99,6 +100,17 @@ Pillow, NumPy and SciPy (`pip install pillow numpy scipy`).
 
 The **code** in this repository is intended to be GPL-3.0 (compatible with
 TrackerControl/NetGuard reuse). Generated data carries the licences of its sources:
+
+### Blocklist safety rule
+
+The DNS matcher blocks by suffix (`tracker.example` and its subdomains). To avoid
+breaking core services, the catalog generator **never whole-domain blocks major
+platform/service apexes** (e.g. `google.com`, `facebook.com`, `apple.com`,
+`microsoft.com`, `amazon.com`/`amazonaws.com`, `hicloud.com`, major social/mail/CDN
+platforms). Those apexes stay in `tracker-catalog.json` for transparency but are
+emitted as ignored, while **specific tracker subdomains remain blocked**
+(e.g. `ads.google.com`, `connect.facebook.net`, `doubleclick.net`). See
+`NEVER_BLOCK_DOMAINS` in `tools/build_tracker_catalog.py`.
 
 | Source | Licence | Commercial use |
 |---|---|---|

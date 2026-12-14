@@ -508,6 +508,14 @@ or let the user choose during onboarding.
 - "Report a broken app" flow creates a local diagnostic bundle (package, blocked
   domains, timestamps) that the user can choose to share — never automatic.
 - Maintain a public `allowlist.json` with reasons.
+- **Never whole-domain block major platform/service apexes** (e.g. `google.com`,
+  `facebook.com`, `apple.com`, `microsoft.com`, `amazon.com`/`amazonaws.com`,
+  Huawei cloud domains, major social/mail/CDN platforms). The DNS matcher is
+  suffix-based, so an apex block breaks all subdomains. Keep apexes in the
+  catalog as ignored/transparent and block only specific tracker subdomains
+  (e.g. `ads.google.com`, `connect.facebook.net`, `doubleclick.net`). The
+  generator enforces this via `NEVER_BLOCK_DOMAINS` in
+  `tools/build_tracker_catalog.py`.
 
 ---
 
