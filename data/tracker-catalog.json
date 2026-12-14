@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T13:37:17+00:00",
+    "generated_at": "2026-12-14T14:31:09+00:00",
     "sources": {
       "duckduckgo": {
         "url": "https://raw.githubusercontent.com/duckduckgo/tracker-blocklists/main/app/android-tds.json",
@@ -19,10 +19,10 @@
     },
     "merged": {
       "unique_domains": 987,
-      "blocked_domains": 915,
-      "ignored_domains": 71,
-      "allowlisted_domains": 14,
-      "never_block_domains": 51,
+      "blocked_domains": 914,
+      "ignored_domains": 70,
+      "allowlisted_domains": 18,
+      "never_block_domains": 54,
       "unique_sdks": 715,
       "domain_sources": {
         "duckduckgo": 337,
@@ -283,6 +283,10 @@
     },
     "allowlist": [
       {
+        "domain": "accounts.google.com",
+        "reason": "Google account sign-in endpoint."
+      },
+      {
         "domain": "alt1-mtalk.google.com",
         "reason": "FCM MCS alternate host"
       },
@@ -319,6 +323,10 @@
         "reason": "Legacy FCM/GCM MCS fallback endpoint used when mtalk is unreachable"
       },
       {
+        "domain": "appleid.apple.com",
+        "reason": "Apple ID sign-in endpoint."
+      },
+      {
         "domain": "fcm.googleapis.com",
         "reason": "FCM HTTP v1 API endpoint"
       },
@@ -329,6 +337,14 @@
       {
         "domain": "firebaseinstallations.googleapis.com",
         "reason": "Firebase Installations, used to scope FCM tokens"
+      },
+      {
+        "domain": "login.live.com",
+        "reason": "Microsoft account sign-in endpoint."
+      },
+      {
+        "domain": "login.microsoftonline.com",
+        "reason": "Microsoft account/Azure AD sign-in endpoint."
       },
       {
         "domain": "mtalk.google.com",
@@ -445,12 +461,20 @@
         "reason": "Microsoft account/mail services."
       },
       {
+        "domain": "live.net",
+        "reason": "Microsoft Live services/storage."
+      },
+      {
         "domain": "messenger.com",
         "reason": "Meta messaging service."
       },
       {
         "domain": "microsoft.com",
         "reason": "Major platform apex."
+      },
+      {
+        "domain": "microsoftonline.com",
+        "reason": "Microsoft identity/auth platform; blocking breaks sign-in for Microsoft 365/Azure AD."
       },
       {
         "domain": "msn.com",
@@ -467,6 +491,10 @@
       {
         "domain": "office.com",
         "reason": "Microsoft Office services."
+      },
+      {
+        "domain": "office365.com",
+        "reason": "Microsoft 365 service platform."
       },
       {
         "domain": "outlook.com",
@@ -778,11 +806,12 @@
       "owner": "Google",
       "owner_full": "Google LLC",
       "company": "Google",
-      "action": "ignore",
+      "action": "allow",
       "categories": [],
       "sources": [
         "duckduckgo"
-      ]
+      ],
+      "exempt_reason": "Google account sign-in endpoint."
     },
     {
       "domain": "acdn.adnxs.com",
@@ -7498,13 +7527,14 @@
       "owner": "Mobile Engagement",
       "owner_full": "Mobile Engagement",
       "company": "Microsoft",
-      "action": "block",
+      "action": "allow",
       "categories": [
         "Analytics"
       ],
       "sources": [
         "exodus"
-      ]
+      ],
+      "exempt_reason": "Microsoft account/Azure AD sign-in endpoint."
     },
     {
       "domain": "logs.amap.com",

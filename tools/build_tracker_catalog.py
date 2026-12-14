@@ -73,6 +73,11 @@ ALLOWLIST: dict[str, str] = {
     "fcmregistrations.googleapis.com": "FCM device registration / token refresh",
     "firebaseinstallations.googleapis.com": "Firebase Installations, used to scope FCM tokens",
     "fcm.googleapis.com": "FCM HTTP v1 API endpoint",
+    # Critical auth/platform endpoints that may appear as tracker false positives.
+    "login.microsoftonline.com": "Microsoft account/Azure AD sign-in endpoint.",
+    "login.live.com": "Microsoft account sign-in endpoint.",
+    "accounts.google.com": "Google account sign-in endpoint.",
+    "appleid.apple.com": "Apple ID sign-in endpoint.",
 }
 
 # Major user-facing platform/service apexes that must NEVER be whole-domain
@@ -157,6 +162,10 @@ NEVER_BLOCK_DOMAINS: dict[str, str] = {
     "paypal.com": "Payments platform.",
     "zoom.us": "Communications platform.",
     "wikipedia.org": "Reference platform.",
+    # Critical auth/service domains that are sometimes misclassified as trackers.
+    "microsoftonline.com": "Microsoft identity/auth platform; blocking breaks sign-in for Microsoft 365/Azure AD.",
+    "office365.com": "Microsoft 365 service platform.",
+    "live.net": "Microsoft Live services/storage.",
 }
 
 # Conservative parent-company mapping. Tracker names in Exodus are often
