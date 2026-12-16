@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:22:30+00:00",
+  "generated_at": "2026-12-16T10:25:13+00:00",
   "sources": {
     "duckduckgo": {
       "url": "https://raw.githubusercontent.com/duckduckgo/tracker-blocklists/main/app/android-tds.json",
@@ -17,17 +17,17 @@
     }
   },
   "merged": {
-    "unique_domains": 993,
-    "blocked_domains": 917,
+    "unique_domains": 1285,
+    "blocked_domains": 1209,
     "ignored_domains": 68,
     "allowlisted_domains": 29,
     "never_block_domains": 54,
-    "custom_blocked_domains": 6,
+    "custom_blocked_domains": 298,
     "unique_sdks": 715,
     "domain_sources": {
       "duckduckgo": 337,
-      "exodus": 689,
-      "custom": 6
+      "custom": 298,
+      "exodus": 689
     },
     "categories": {
       "Analytics": 293,
@@ -38,6 +38,10 @@
       "Crash reporting": 28
     },
     "top_owners_by_domain": [
+      [
+        "Custom blocklist",
+        298
+      ],
       [
         "Google",
         35
@@ -153,13 +157,13 @@
       [
         "Index Exchange",
         7
-      ],
-      [
-        "Foresee",
-        6
       ]
     ],
     "top_companies_by_domain": [
+      [
+        "Custom blocklist",
+        298
+      ],
       [
         "Google",
         55
@@ -274,10 +278,6 @@
       ],
       [
         "LiveRamp / Neustar",
-        7
-      ],
-      [
-        "Salesforce / Krux",
         7
       ]
     ]
@@ -620,7 +620,795 @@
   ],
   "custom_blocklist": [
     {
+      "domain": "21sextury.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "22bet.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "3movs.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "4chan.org",
+      "reason": "Violence; custom block."
+    },
+    {
+      "domain": "4tube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "69games.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "888casino.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "8kun.top",
+      "reason": "Violence/gore; custom block."
+    },
+    {
+      "domain": "abbywinters.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adameve.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adultdvdtalk.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adultfriendfinder.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adultprime.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adultrandomchat.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adulttime.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "africa-xxx.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "alljapanesepass.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "alohatube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "amateur.tv",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "americansexdolls.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "animatorhub.ai",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "anyshemale.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "arousr.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "ashemaletube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "ashleymadison.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "ask.fm",
+      "reason": "Violence/gore; custom block."
+    },
+    {
+      "domain": "astalavr.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "avn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "awejmp.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "babepedia.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "badjojo.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "badoinkvr.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "badoo.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "bang.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bangbros.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bangbrosnetwork.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bangstars.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "beeg.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bellesa.co",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bemyhole.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bestgore.com",
+      "reason": "Violence; custom block."
+    },
+    {
+      "domain": "bestpaypornsites.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "besttrannypornsites.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bet365.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betmgm.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betonline.ag",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betpawa.co.tz",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betpawa.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betway.co.tz",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betway.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "bigporn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bitchute.com",
+      "reason": "Harmful ideology; custom block."
+    },
+    {
+      "domain": "bovada.lv",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "boyfriendtv.com",
+      "reason": "Adult content; custom block."
+    },
+    {
       "domain": "brazzers.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bumble.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "bustybus.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "camhours.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "camsfinder.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "camsoda.ai",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "camsoda.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "candy.ai",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "chatib.us",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "chatrandom.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "chaturbate.lat",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "colliderporn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "cracked.io",
+      "reason": "Illegal/hacking; custom block."
+    },
+    {
+      "domain": "cumlouder.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "cumzone.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "czechvr.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "dailystormer.su",
+      "reason": "Harmful ideology; custom block."
+    },
+    {
+      "domain": "digitalplayground.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "dinotube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "dirtyroulette.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "dorcelclub.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "draftkings.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "eharmony.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "elegantangel.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "emeraldchat.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "eporner.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "eroticbeauties.net",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "eroticmv.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "evilangel.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "exploit.in",
+      "reason": "Illegal/hacking; custom block."
+    },
+    {
+      "domain": "fanduel.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "faphouse.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "faphouselive.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "feelex.fun",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "fhaccess.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "findafuckbuddy.net",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "fling.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "flingster.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "flirt.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "flirt4free.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "flirtify.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "forhertube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "freaktok.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "freelocalsex.net",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "freeones.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "frolicme.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "futanari.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "fyptt.to",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gab.com",
+      "reason": "Harmful ideology; custom block."
+    },
+    {
+      "domain": "gamcore.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gamesofdesire.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gay0day.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gaymaletube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gayxo.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "girlsway.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gptgirlfriend.online",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "grannytube.net",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "grindr.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "hackforums.net",
+      "reason": "Illegal/hacking; custom block."
+    },
+    {
+      "domain": "handjobhub.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "hentaied.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "highreply.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "hinge.co",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "homemadegalore.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "homepornking.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "homo.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "hotmilfsfuck.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "hotporntubes.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "hqporn.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "ichatonline.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "igenfan.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "iknowthatgirl.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "imlive.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "incels.me",
+      "reason": "Violence/gore; custom block."
+    },
+    {
+      "domain": "iporntv.net",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "itemfix.com",
+      "reason": "Violence; custom block."
+    },
+    {
+      "domain": "ixxx.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "jav.guru",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "javhd.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "jennymovies.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "jerkmate.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "jerkroulette.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "joylovedolls.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "justporn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "kaotic.com",
+      "reason": "Graphic violence; custom block."
+    },
+    {
+      "domain": "kiwifarms.net",
+      "reason": "Violence/gore; custom block."
+    },
+    {
+      "domain": "leovegas.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "lesbify.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "lesbosland.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "letsdoeit.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "letsporn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "literotica.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "lizalive.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "lobstertube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "lovehomeporn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "lushstories.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "machotube.tv",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "made.porn",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "match.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "maturetube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "meetme.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "megatube.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "melonstube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "menshealth.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "milfmovs.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "milfporn.tv",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "milfy.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "mirami.chat",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "mofos.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "monkey.app",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "monkey.cool",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "mopoga.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "mylf.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "mypornbible.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "myporngay.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "myspicyvanilla.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "naijaprey.tv",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "nakednews.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "naughtyamerica.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "naughtycdn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "net9ja.tv",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "newsensations.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "nulled.to",
+      "reason": "Illegal/hacking; custom block."
+    },
+    {
+      "domain": "nutaku.net",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "odysee.com",
+      "reason": "Harmful ideology; custom block."
+    },
+    {
+      "domain": "ok.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "okcupid.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "onlyfans.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "parler.com",
+      "reason": "Harmful ideology; custom block."
+    },
+    {
+      "domain": "penispictures.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "perfectdoll.de",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "perfectgirls.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pichunter.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "plentyoffish.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "pokerstars.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "porn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porn00.org",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porn300.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornbox.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porndoe.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porngames.tv",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porngameshub.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornhat.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornhoarder.st",
       "reason": "Adult content; custom block."
     },
     {
@@ -628,7 +1416,327 @@
       "reason": "Adult content; custom block."
     },
     {
+      "domain": "pornid.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornmd.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornone.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornpic.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornplanner.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornprosnetwork.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porntrex.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "private.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "puretaboo.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pussyspace.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "qorno.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "rabbitscams.sex",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "rat.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "realsexdoll.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "redgifs.com",
+      "reason": "Adult content; custom block."
+    },
+    {
       "domain": "redtube.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "rk.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "roobet.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "rosetoy.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "rosetoy.net",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "rosetoyofficial-us.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "royalcamslive.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "rumble.com",
+      "reason": "Harmful ideology; custom block."
+    },
+    {
+      "domain": "secrets.ai",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "seduced.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "seeking.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "sexlikereal.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sexvid.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sexy.ai",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sexymeet.tv",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "shameless.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "skyprivate.click",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "somethingawful.com",
+      "reason": "Violence/gore; custom block."
+    },
+    {
+      "domain": "spankbang.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "spicevids.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "spicychat.ai",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "spizoo.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "stake.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "staysq.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "stormfront.org",
+      "reason": "Harmful ideology; custom block."
+    },
+    {
+      "domain": "strangermeetup.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "stripchat.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sugarlab.ai",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "superporn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "swavibe.download",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sweepsex.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sxyprn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tckcandy.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "teamskeet.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "teenmegaworld.net",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "theporndude.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tiava.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tik.porn",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tinder.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "tinychat.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "tnaflix.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "toppornsites.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tranny.one",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "transvideochat.tv",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tube8.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tubegalore.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tubepornstars.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tubev.sex",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "twistysnetwork.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "txxx.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "unibet.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "videosz.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "viewgals.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vipwank.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vixen.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vjav.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vrbangers.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vrporn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vrsmash.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "wankzvr.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "williamhill.com",
+      "reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "wireclub.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "xbabe.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xcafe.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xgroovy.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xmoviesforyou.com",
       "reason": "Adult content; custom block."
     },
     {
@@ -636,11 +1744,71 @@
       "reason": "Adult content; custom block."
     },
     {
+      "domain": "xtease.com",
+      "reason": "Adult content; custom block."
+    },
+    {
       "domain": "xvideos.com",
       "reason": "Adult content; custom block."
     },
     {
+      "domain": "xvideos.red",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xxxbunker.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xxxfollow.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xxxtik.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "y99.in",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "yesporn.vip",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "youjizz.com",
+      "reason": "Adult content; custom block."
+    },
+    {
       "domain": "youporn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "yourdoll.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "youx.xxx",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "yubo.live",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "zbporn.com",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "zenra.net",
+      "reason": "Adult content; custom block."
+    },
+    {
+      "domain": "zoosk.com",
+      "reason": "Dating app; custom block."
+    },
+    {
+      "domain": "zzztube.com",
       "reason": "Adult content; custom block."
     }
   ]

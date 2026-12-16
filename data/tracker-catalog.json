@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T08:22:30+00:00",
+    "generated_at": "2026-12-16T10:25:13+00:00",
     "sources": {
       "duckduckgo": {
         "url": "https://raw.githubusercontent.com/duckduckgo/tracker-blocklists/main/app/android-tds.json",
@@ -18,17 +18,17 @@
       }
     },
     "merged": {
-      "unique_domains": 993,
-      "blocked_domains": 917,
+      "unique_domains": 1285,
+      "blocked_domains": 1209,
       "ignored_domains": 68,
       "allowlisted_domains": 29,
       "never_block_domains": 54,
-      "custom_blocked_domains": 6,
+      "custom_blocked_domains": 298,
       "unique_sdks": 715,
       "domain_sources": {
         "duckduckgo": 337,
-        "exodus": 689,
-        "custom": 6
+        "custom": 298,
+        "exodus": 689
       },
       "categories": {
         "Analytics": 293,
@@ -39,6 +39,10 @@
         "Crash reporting": 28
       },
       "top_owners_by_domain": [
+        [
+          "Custom blocklist",
+          298
+        ],
         [
           "Google",
           35
@@ -154,13 +158,13 @@
         [
           "Index Exchange",
           7
-        ],
-        [
-          "Foresee",
-          6
         ]
       ],
       "top_companies_by_domain": [
+        [
+          "Custom blocklist",
+          298
+        ],
         [
           "Google",
           55
@@ -275,10 +279,6 @@
         ],
         [
           "LiveRamp / Neustar",
-          7
-        ],
-        [
-          "Salesforce / Krux",
           7
         ]
       ]
@@ -621,7 +621,795 @@
     ],
     "custom_blocklist": [
       {
+        "domain": "21sextury.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "22bet.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "3movs.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "4chan.org",
+        "reason": "Violence; custom block."
+      },
+      {
+        "domain": "4tube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "69games.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "888casino.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "8kun.top",
+        "reason": "Violence/gore; custom block."
+      },
+      {
+        "domain": "abbywinters.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "adameve.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "adultdvdtalk.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "adultfriendfinder.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "adultprime.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "adultrandomchat.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "adulttime.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "africa-xxx.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "alljapanesepass.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "alohatube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "amateur.tv",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "americansexdolls.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "animatorhub.ai",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "anyshemale.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "arousr.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "ashemaletube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "ashleymadison.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "ask.fm",
+        "reason": "Violence/gore; custom block."
+      },
+      {
+        "domain": "astalavr.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "avn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "awejmp.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "babepedia.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "badjojo.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "badoinkvr.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "badoo.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "bang.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "bangbros.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "bangbrosnetwork.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "bangstars.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "beeg.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "bellesa.co",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "bemyhole.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "bestgore.com",
+        "reason": "Violence; custom block."
+      },
+      {
+        "domain": "bestpaypornsites.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "besttrannypornsites.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "bet365.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "betmgm.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "betonline.ag",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "betpawa.co.tz",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "betpawa.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "betway.co.tz",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "betway.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "bigporn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "bitchute.com",
+        "reason": "Harmful ideology; custom block."
+      },
+      {
+        "domain": "bovada.lv",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "boyfriendtv.com",
+        "reason": "Adult content; custom block."
+      },
+      {
         "domain": "brazzers.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "bumble.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "bustybus.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "camhours.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "camsfinder.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "camsoda.ai",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "camsoda.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "candy.ai",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "chatib.us",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "chatrandom.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "chaturbate.lat",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "colliderporn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "cracked.io",
+        "reason": "Illegal/hacking; custom block."
+      },
+      {
+        "domain": "cumlouder.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "cumzone.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "czechvr.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "dailystormer.su",
+        "reason": "Harmful ideology; custom block."
+      },
+      {
+        "domain": "digitalplayground.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "dinotube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "dirtyroulette.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "dorcelclub.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "draftkings.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "eharmony.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "elegantangel.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "emeraldchat.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "eporner.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "eroticbeauties.net",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "eroticmv.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "evilangel.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "exploit.in",
+        "reason": "Illegal/hacking; custom block."
+      },
+      {
+        "domain": "fanduel.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "faphouse.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "faphouselive.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "feelex.fun",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "fhaccess.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "findafuckbuddy.net",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "fling.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "flingster.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "flirt.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "flirt4free.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "flirtify.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "forhertube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "freaktok.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "freelocalsex.net",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "freeones.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "frolicme.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "futanari.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "fyptt.to",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "gab.com",
+        "reason": "Harmful ideology; custom block."
+      },
+      {
+        "domain": "gamcore.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "gamesofdesire.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "gay0day.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "gaymaletube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "gayxo.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "girlsway.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "gptgirlfriend.online",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "grannytube.net",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "grindr.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "hackforums.net",
+        "reason": "Illegal/hacking; custom block."
+      },
+      {
+        "domain": "handjobhub.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "hentaied.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "highreply.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "hinge.co",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "homemadegalore.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "homepornking.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "homo.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "hotmilfsfuck.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "hotporntubes.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "hqporn.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "ichatonline.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "igenfan.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "iknowthatgirl.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "imlive.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "incels.me",
+        "reason": "Violence/gore; custom block."
+      },
+      {
+        "domain": "iporntv.net",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "itemfix.com",
+        "reason": "Violence; custom block."
+      },
+      {
+        "domain": "ixxx.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "jav.guru",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "javhd.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "jennymovies.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "jerkmate.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "jerkroulette.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "joylovedolls.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "justporn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "kaotic.com",
+        "reason": "Graphic violence; custom block."
+      },
+      {
+        "domain": "kiwifarms.net",
+        "reason": "Violence/gore; custom block."
+      },
+      {
+        "domain": "leovegas.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "lesbify.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "lesbosland.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "letsdoeit.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "letsporn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "literotica.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "lizalive.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "lobstertube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "lovehomeporn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "lushstories.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "machotube.tv",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "made.porn",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "match.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "maturetube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "meetme.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "megatube.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "melonstube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "menshealth.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "milfmovs.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "milfporn.tv",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "milfy.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "mirami.chat",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "mofos.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "monkey.app",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "monkey.cool",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "mopoga.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "mylf.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "mypornbible.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "myporngay.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "myspicyvanilla.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "naijaprey.tv",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "nakednews.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "naughtyamerica.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "naughtycdn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "net9ja.tv",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "newsensations.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "nulled.to",
+        "reason": "Illegal/hacking; custom block."
+      },
+      {
+        "domain": "nutaku.net",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "odysee.com",
+        "reason": "Harmful ideology; custom block."
+      },
+      {
+        "domain": "ok.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "okcupid.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "onlyfans.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "parler.com",
+        "reason": "Harmful ideology; custom block."
+      },
+      {
+        "domain": "penispictures.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "perfectdoll.de",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "perfectgirls.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pichunter.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "plentyoffish.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "pokerstars.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "porn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "porn00.org",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "porn300.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pornbox.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "porndoe.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "porngames.tv",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "porngameshub.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pornhat.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pornhoarder.st",
         "reason": "Adult content; custom block."
       },
       {
@@ -629,7 +1417,327 @@
         "reason": "Adult content; custom block."
       },
       {
+        "domain": "pornid.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pornmd.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pornone.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pornpic.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pornplanner.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pornprosnetwork.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "porntrex.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "private.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "puretaboo.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pussyspace.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "qorno.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "rabbitscams.sex",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "rat.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "realsexdoll.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "redgifs.com",
+        "reason": "Adult content; custom block."
+      },
+      {
         "domain": "redtube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "rk.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "roobet.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "rosetoy.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "rosetoy.net",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "rosetoyofficial-us.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "royalcamslive.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "rumble.com",
+        "reason": "Harmful ideology; custom block."
+      },
+      {
+        "domain": "secrets.ai",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "seduced.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "seeking.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "sexlikereal.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "sexvid.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "sexy.ai",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "sexymeet.tv",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "shameless.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "skyprivate.click",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "somethingawful.com",
+        "reason": "Violence/gore; custom block."
+      },
+      {
+        "domain": "spankbang.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "spicevids.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "spicychat.ai",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "spizoo.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "stake.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "staysq.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "stormfront.org",
+        "reason": "Harmful ideology; custom block."
+      },
+      {
+        "domain": "strangermeetup.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "stripchat.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "sugarlab.ai",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "superporn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "swavibe.download",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "sweepsex.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "sxyprn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "tckcandy.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "teamskeet.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "teenmegaworld.net",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "theporndude.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "tiava.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "tik.porn",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "tinder.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "tinychat.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "tnaflix.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "toppornsites.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "tranny.one",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "transvideochat.tv",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "tube8.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "tubegalore.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "tubepornstars.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "tubev.sex",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "twistysnetwork.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "txxx.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "unibet.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "videosz.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "viewgals.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "vipwank.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "vixen.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "vjav.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "vrbangers.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "vrporn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "vrsmash.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "wankzvr.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "williamhill.com",
+        "reason": "Gambling/betting; custom block."
+      },
+      {
+        "domain": "wireclub.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "xbabe.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "xcafe.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "xgroovy.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "xmoviesforyou.com",
         "reason": "Adult content; custom block."
       },
       {
@@ -637,11 +1745,71 @@
         "reason": "Adult content; custom block."
       },
       {
+        "domain": "xtease.com",
+        "reason": "Adult content; custom block."
+      },
+      {
         "domain": "xvideos.com",
         "reason": "Adult content; custom block."
       },
       {
+        "domain": "xvideos.red",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "xxxbunker.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "xxxfollow.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "xxxtik.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "y99.in",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "yesporn.vip",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "youjizz.com",
+        "reason": "Adult content; custom block."
+      },
+      {
         "domain": "youporn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "yourdoll.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "youx.xxx",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "yubo.live",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "zbporn.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "zenra.net",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "zoosk.com",
+        "reason": "Dating app; custom block."
+      },
+      {
+        "domain": "zzztube.com",
         "reason": "Adult content; custom block."
       }
     ]
@@ -657,6 +1825,34 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "21sextury.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "22bet.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
     },
     {
       "domain": "247realmedia.com",
@@ -696,6 +1892,34 @@
       ]
     },
     {
+      "domain": "3movs.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "4chan.org",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Violence; custom block."
+    },
+    {
       "domain": "4seeresults.com",
       "owner": "Foresee",
       "owner_full": "Foresee",
@@ -707,6 +1931,62 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "4tube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "69games.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "888casino.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "8kun.top",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Violence/gore; custom block."
     },
     {
       "domain": "a.applovin.com",
@@ -819,6 +2099,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "abbywinters.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "abroad.apilocate.amap.com",
@@ -1034,6 +2328,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "adameve.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "adc3-launch.adcolony.com",
@@ -1628,6 +2936,76 @@
       ]
     },
     {
+      "domain": "adultdvdtalk.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adultfriendfinder.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adultprime.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adultrandomchat.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "adulttime.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "adx.adform.net",
       "owner": "Adform",
       "owner_full": "Adform",
@@ -1663,6 +3041,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "africa-xxx.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "ag.innovid.com",
@@ -1768,6 +3160,20 @@
       ]
     },
     {
+      "domain": "alljapanesepass.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "alog.umeng.com",
       "owner": "Umeng Analytics",
       "owner_full": "Umeng Analytics",
@@ -1805,6 +3211,20 @@
       ]
     },
     {
+      "domain": "alohatube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "altbeacon.org",
       "owner": "AltBeacon",
       "owner_full": "AltBeacon",
@@ -1814,6 +3234,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "amateur.tv",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "amdc.m.taobao.com",
@@ -1870,6 +3304,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "americansexdolls.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "amobee.com",
@@ -2123,6 +3571,20 @@
       ]
     },
     {
+      "domain": "animatorhub.ai",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "anvato.net",
       "owner": "Anvato (A Google Company)",
       "owner_full": "Anvato (A Google Company)",
@@ -2138,6 +3600,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "anyshemale.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "aos.wall.youmi.net",
@@ -3324,6 +4800,62 @@
       ]
     },
     {
+      "domain": "arousr.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "ashemaletube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "ashleymadison.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
+      "domain": "ask.fm",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Violence/gore; custom block."
+    },
+    {
       "domain": "assets.hcaptcha.com",
       "owner": "Intuition Machines",
       "owner_full": "Intuition Machines, Inc.",
@@ -3346,6 +4878,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "astalavr.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "ati-host.net",
@@ -3435,6 +4981,20 @@
       ]
     },
     {
+      "domain": "avn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "avocarrot.com",
       "owner": "Glispa Connect (Formerly Avocarrot)",
       "owner_full": "Glispa Connect (Formerly Avocarrot)",
@@ -3444,6 +5004,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "awejmp.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "axonix.com",
@@ -3479,6 +5053,20 @@
       ]
     },
     {
+      "domain": "babepedia.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "backelite.com",
       "owner": "Backelite",
       "owner_full": "Backelite",
@@ -3503,6 +5091,104 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "badjojo.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "badoinkvr.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "badoo.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
+      "domain": "bang.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bangbros.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bangbrosnetwork.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bangstars.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "banner.fyber.com",
@@ -3615,6 +5301,104 @@
       ]
     },
     {
+      "domain": "beeg.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bellesa.co",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bemyhole.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bestgore.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Violence; custom block."
+    },
+    {
+      "domain": "bestpaypornsites.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "besttrannypornsites.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "bet365.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
       "domain": "beta.airpush.com",
       "owner": "Airpush",
       "owner_full": "Airpush",
@@ -3626,6 +5410,90 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "betmgm.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betonline.ag",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betpawa.co.tz",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betpawa.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betway.co.tz",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "betway.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
     },
     {
       "domain": "bh.contextweb.com",
@@ -3648,6 +5516,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "bigporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "billboard.vungle.com",
@@ -3677,6 +5559,20 @@
       ]
     },
     {
+      "domain": "bitchute.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Harmful ideology; custom block."
+    },
+    {
       "domain": "bm.adentifi.com",
       "owner": "AdTheorent",
       "owner_full": "AdTheorent",
@@ -3690,6 +5586,34 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "bovada.lv",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "boyfriendtv.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "brahe.apptimize.com",
@@ -3750,6 +5674,34 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "bumble.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
+      "domain": "bustybus.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "c.amazon-adsystem.com",
@@ -3844,6 +5796,76 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "camhours.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "camsfinder.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "camsoda.ai",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "camsoda.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "candy.ai",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "cb.mopub.com",
@@ -4267,6 +6289,48 @@
       ]
     },
     {
+      "domain": "chatib.us",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
+      "domain": "chatrandom.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
+      "domain": "chaturbate.lat",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "china.inmobi.com",
       "owner": "Inmobi",
       "owner_full": "Inmobi",
@@ -4436,6 +6500,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "colliderporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "colocator.net",
@@ -4624,6 +6702,20 @@
       ]
     },
     {
+      "domain": "cracked.io",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Illegal/hacking; custom block."
+    },
+    {
       "domain": "crashlytics.com",
       "owner": "Google CrashLytics",
       "owner_full": "Google CrashLytics",
@@ -4729,6 +6821,34 @@
       ]
     },
     {
+      "domain": "cumlouder.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "cumzone.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "cws.conviva.com",
       "owner": "Conviva",
       "owner_full": "Conviva",
@@ -4749,6 +6869,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "czechvr.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "d.adroll.com",
@@ -4793,6 +6927,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "dailystormer.su",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Harmful ideology; custom block."
     },
     {
       "domain": "data-location.enhance.co",
@@ -5204,6 +7352,48 @@
       ]
     },
     {
+      "domain": "digitalplayground.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "dinotube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "dirtyroulette.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "dis.criteo.com",
       "owner": "Criteo",
       "owner_full": "Criteo SA",
@@ -5287,6 +7477,20 @@
       ]
     },
     {
+      "domain": "dorcelclub.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "doubleclick.com",
       "owner": "Google AdMob",
       "owner_full": "Google AdMob",
@@ -5335,6 +7539,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "draftkings.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
     },
     {
       "domain": "dsp.adkernel.com",
@@ -5493,6 +7711,20 @@
       ]
     },
     {
+      "domain": "eharmony.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
       "domain": "ehawk.com",
       "owner": "Ehawk",
       "owner_full": "Ehawk",
@@ -5502,6 +7734,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "elegantangel.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "emarsys.net",
@@ -5516,6 +7762,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "emeraldchat.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
     },
     {
       "domain": "en.papayamobile.com",
@@ -5566,6 +7826,20 @@
       ]
     },
     {
+      "domain": "eporner.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "eqx.smartadserver.com",
       "owner": "Smart",
       "owner_full": "Smart",
@@ -5575,6 +7849,34 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "eroticbeauties.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "eroticmv.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "estimote.com",
@@ -5717,6 +8019,20 @@
       ]
     },
     {
+      "domain": "evilangel.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "evt.tamoco.com",
       "owner": "Tamoco",
       "owner_full": "Tamoco",
@@ -5742,6 +8058,20 @@
       ]
     },
     {
+      "domain": "exploit.in",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Illegal/hacking; custom block."
+    },
+    {
       "domain": "facebook.com",
       "owner": "Facebook Ads",
       "owner_full": "Facebook Ads",
@@ -5758,6 +8088,48 @@
       "never_block_reason": "Major platform apex; blocking breaks Facebook login/content. Block specific tracker subdomains only."
     },
     {
+      "domain": "fanduel.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "faphouse.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "faphouselive.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "fastlane.rubiconproject.com",
       "owner": "Magnite",
       "owner_full": "Magnite, Inc.",
@@ -5772,6 +8144,34 @@
       ]
     },
     {
+      "domain": "feelex.fun",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "fhaccess.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "files.adform.net",
       "owner": "Adform",
       "owner_full": "Adform",
@@ -5781,6 +8181,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "findafuckbuddy.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "firebase.com",
@@ -5848,6 +8262,76 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "fling.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "flingster.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "flirt.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "flirt4free.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "flirtify.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "fls.doubleclick.net",
@@ -5923,6 +8407,20 @@
       ]
     },
     {
+      "domain": "forhertube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "fra-01.braze.eu",
       "owner": "Braze",
       "owner_full": "Braze, Inc.",
@@ -5932,6 +8430,48 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "freaktok.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "freelocalsex.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "freeones.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "frm.acuant.net",
@@ -5947,6 +8487,20 @@
       ]
     },
     {
+      "domain": "frolicme.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "fundingchoicesmessages.google.com",
       "owner": "Google",
       "owner_full": "Google LLC",
@@ -5956,6 +8510,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "futanari.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "fw.adsafeprotected.com",
@@ -5993,6 +8561,20 @@
       ]
     },
     {
+      "domain": "fyptt.to",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "g.doubleclick.net",
       "owner": "Google",
       "owner_full": "Google LLC",
@@ -6013,6 +8595,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "gab.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Harmful ideology; custom block."
     },
     {
       "domain": "gads.pubmatic.com",
@@ -6037,6 +8633,76 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "gamcore.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gamesofdesire.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gay0day.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gaymaletube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "gayxo.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "gcdsdk.appsflyer.com",
@@ -6108,6 +8774,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "girlsway.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "glassboxdigital.io",
@@ -6241,6 +8921,20 @@
       ]
     },
     {
+      "domain": "gptgirlfriend.online",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "gql.reddit.com",
       "owner": "Reddit",
       "owner_full": "Reddit Inc.",
@@ -6250,6 +8944,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "grannytube.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "graph.accountkit.com",
@@ -6287,6 +8995,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "grindr.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
     },
     {
       "domain": "guide-acs.m.taobao.com",
@@ -6328,6 +9050,34 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "hackforums.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Illegal/hacking; custom block."
+    },
+    {
+      "domain": "handjobhub.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "hb-minify-juc1ugur1qwqqqo4.stackpathdns.com",
@@ -6400,6 +9150,20 @@
       ]
     },
     {
+      "domain": "hentaied.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "hexagon-analytics.com",
       "owner": "Hexagon Data",
       "owner_full": "Hexagon Data, S.A.P.I. de C.V.",
@@ -6427,6 +9191,34 @@
       "never_block_reason": "Huawei cloud/services apex; whole-domain block breaks HMS push/updates/account."
     },
     {
+      "domain": "highreply.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "hinge.co",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
       "domain": "hockeyapp.net",
       "owner": "HockeyApp",
       "owner_full": "HockeyApp",
@@ -6438,6 +9230,76 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "homemadegalore.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "homepornking.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "homo.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "hotmilfsfuck.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "hotporntubes.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "houndify.com",
@@ -6452,6 +9314,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "hqporn.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "htlb.casalemedia.com",
@@ -6631,6 +9507,20 @@
       ]
     },
     {
+      "domain": "ichatonline.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "id.rlcdn.com",
       "owner": "LiveRamp",
       "owner_full": "LiveRamp Holdings, Inc.",
@@ -6662,6 +9552,34 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "igenfan.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "iknowthatgirl.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "im2.smartadserver.com",
@@ -6802,6 +9720,20 @@
       ]
     },
     {
+      "domain": "imlive.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "imp.startappservice.com",
       "owner": "Startapp",
       "owner_full": "Startapp",
@@ -6869,6 +9801,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "incels.me",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Violence/gore; custom block."
     },
     {
       "domain": "incoming-data-sense360.s3.amazonaws.com",
@@ -7143,6 +10089,20 @@
       ]
     },
     {
+      "domain": "iporntv.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "ipqualityscore.com",
       "owner": "IPQualityScore",
       "owner_full": "IPQualityScore",
@@ -7220,6 +10180,20 @@
       ]
     },
     {
+      "domain": "itemfix.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Violence; custom block."
+    },
+    {
       "domain": "itx5-publicidad.smartadserver.com",
       "owner": "Smart",
       "owner_full": "Smart",
@@ -7240,6 +10214,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "ixxx.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "jaeger.vungle.com",
@@ -7266,6 +10254,76 @@
       ]
     },
     {
+      "domain": "jav.guru",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "javhd.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "jennymovies.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "jerkmate.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "jerkroulette.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "jiguang.cn",
       "owner": "JiGuang Aurora Mobile JPush",
       "owner_full": "JiGuang Aurora Mobile JPush",
@@ -7277,6 +10335,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "joylovedolls.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "js-agent.newrelic.com",
@@ -7343,6 +10415,20 @@
       ]
     },
     {
+      "domain": "justporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "jwpltx.com",
       "owner": "JW Player",
       "owner_full": "JW Player",
@@ -7352,6 +10438,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "kaotic.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Graphic violence; custom block."
     },
     {
       "domain": "kapi.kakao.com",
@@ -7387,6 +10487,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "kiwifarms.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Violence/gore; custom block."
     },
     {
       "domain": "kontakt.io",
@@ -7470,6 +10584,76 @@
       ]
     },
     {
+      "domain": "leovegas.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "lesbify.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "lesbosland.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "letsdoeit.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "letsporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "lh3.googleusercontent.com",
       "owner": "Google",
       "owner_full": "Google LLC",
@@ -7505,6 +10689,20 @@
       ]
     },
     {
+      "domain": "literotica.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "live.chartboost.com",
       "owner": "Take-Two Interactive Software",
       "owner_full": "Take-Two Interactive Software, Inc.",
@@ -7514,6 +10712,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "lizalive.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "load77.exelator.com",
@@ -7548,6 +10760,20 @@
         "duckduckgo",
         "exodus"
       ]
+    },
+    {
+      "domain": "lobstertube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "locuslabs.com",
@@ -7680,6 +10906,20 @@
       ]
     },
     {
+      "domain": "lovehomeporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "ltv-data-api.kube-prod.vungle.com",
       "owner": "Vungle",
       "owner_full": "Vungle",
@@ -7691,6 +10931,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "lushstories.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "m.airpush.com",
@@ -7767,6 +11021,34 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "machotube.tv",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "made.porn",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "management.azure.com",
@@ -7878,6 +11160,20 @@
       ]
     },
     {
+      "domain": "match.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
       "domain": "match.deepintent.com",
       "owner": "DeepIntent",
       "owner_full": "DeepIntent Inc",
@@ -7911,6 +11207,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "maturetube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "mb.moatads.com",
@@ -8039,6 +11349,62 @@
       ]
     },
     {
+      "domain": "meetme.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
+      "domain": "megatube.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "melonstube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "menshealth.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "metrics.adflake.com",
       "owner": "Adflake",
       "owner_full": "Adflake",
@@ -8061,6 +11427,48 @@
       ]
     },
     {
+      "domain": "milfmovs.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "milfporn.tv",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "milfy.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "millennialmedia.com",
       "owner": "Millennial Media",
       "owner_full": "Millennial Media",
@@ -8070,6 +11478,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "mirami.chat",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "mixpanel.com",
@@ -8310,6 +11732,20 @@
       ]
     },
     {
+      "domain": "mofos.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "monitoring.vungle.com",
       "owner": "Vungle",
       "owner_full": "Vungle",
@@ -8321,6 +11757,34 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "monkey.app",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
+      "domain": "monkey.cool",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
     },
     {
       "domain": "moodpresence.com",
@@ -8335,6 +11799,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "mopoga.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "mopub.com",
@@ -8408,6 +11886,90 @@
       ]
     },
     {
+      "domain": "mylf.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "mypornbible.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "myporngay.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "myspicyvanilla.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "naijaprey.tv",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "nakednews.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "nativex.com",
       "owner": "NativeX",
       "owner_full": "NativeX",
@@ -8417,6 +11979,34 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "naughtyamerica.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "naughtycdn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "nep.advangelists.com",
@@ -8444,6 +12034,20 @@
       ]
     },
     {
+      "domain": "net9ja.tv",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "networksdk.ssacdn.com",
       "owner": "ironSource",
       "owner_full": "ironSource Ltd",
@@ -8466,6 +12070,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "newsensations.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "nexage.com",
@@ -8516,6 +12134,34 @@
       ]
     },
     {
+      "domain": "nulled.to",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Illegal/hacking; custom block."
+    },
+    {
+      "domain": "nutaku.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "nv-sdk.jumio.com",
       "owner": "Jumio",
       "owner_full": "Jumio",
@@ -8562,6 +12208,20 @@
       ]
     },
     {
+      "domain": "odysee.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Harmful ideology; custom block."
+    },
+    {
       "domain": "offer.fyber.com",
       "owner": "Fyber",
       "owner_full": "Fyber",
@@ -8573,6 +12233,34 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "ok.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "okcupid.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
     },
     {
       "domain": "omniture.com",
@@ -8637,6 +12325,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "onlyfans.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "ooyala.com",
@@ -8900,6 +12602,20 @@
       ]
     },
     {
+      "domain": "parler.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Harmful ideology; custom block."
+    },
+    {
       "domain": "partner-service.link",
       "owner": "Lenddo",
       "owner_full": "Lenddo",
@@ -8915,6 +12631,48 @@
       ]
     },
     {
+      "domain": "penispictures.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "perfectdoll.de",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "perfectgirls.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "persona.ly",
       "owner": "Persona.ly",
       "owner_full": "Persona.ly",
@@ -8924,6 +12682,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "pichunter.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "ping.tapylitics.com",
@@ -9177,6 +12949,20 @@
       ]
     },
     {
+      "domain": "plentyoffish.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
       "domain": "pm-gateway.supersonicads.com",
       "owner": "ironSource",
       "owner_full": "ironSource Ltd",
@@ -9199,7 +12985,245 @@
       ]
     },
     {
+      "domain": "pokerstars.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "porn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porn00.org",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porn300.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornbox.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porndoe.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porngames.tv",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porngameshub.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornhat.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornhoarder.st",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "pornhub.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornid.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornmd.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornone.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornpic.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornplanner.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "pornprosnetwork.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "porntrex.com",
       "owner": "Custom blocklist",
       "owner_full": "Custom blocklist",
       "company": "Custom blocklist",
@@ -9279,6 +13303,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "private.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "prod-a.applovin.com",
@@ -9413,6 +13451,20 @@
       ]
     },
     {
+      "domain": "puretaboo.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "push.xdrig.com",
       "owner": "TalkingData",
       "owner_full": "TalkingData",
@@ -9436,6 +13488,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "pussyspace.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "px.dynamicyield.com",
@@ -9499,6 +13565,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "qorno.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "qualtrics.com",
@@ -9576,6 +13656,20 @@
       ]
     },
     {
+      "domain": "rabbitscams.sex",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "radar.cedexis.com",
       "owner": "Cedexis Radar",
       "owner_full": "Cedexis Radar",
@@ -9587,6 +13681,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "rat.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "rayjump.com",
@@ -9601,6 +13709,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "realsexdoll.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "rec.replay.answerscloud.com",
@@ -9625,6 +13747,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "redgifs.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "redtube.com",
@@ -9727,6 +13863,90 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "rk.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "roobet.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
+      "domain": "rosetoy.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "rosetoy.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "rosetoyofficial-us.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "royalcamslive.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "rpc.tapjoy.com",
@@ -9832,6 +14052,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "rumble.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Harmful ideology; custom block."
     },
     {
       "domain": "rv-gateway.supersonicads.com",
@@ -10315,6 +14549,20 @@
       ]
     },
     {
+      "domain": "secrets.ai",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "secure-dcr.imrworldwide.com",
       "owner": "The Nielsen Company",
       "owner_full": "The Nielsen Company",
@@ -10357,6 +14605,34 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "seduced.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "seeking.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
     },
     {
       "domain": "segment.com",
@@ -10497,6 +14773,62 @@
       ]
     },
     {
+      "domain": "sexlikereal.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sexvid.xxx",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sexy.ai",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sexymeet.tv",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "sg-mtrack.rayjump.com",
       "owner": "Mintegral",
       "owner_full": "Mintegral",
@@ -10537,6 +14869,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "shameless.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "sharer.kakao.com",
@@ -10653,6 +14999,20 @@
       ]
     },
     {
+      "domain": "skyprivate.click",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "smaato.net",
       "owner": "Smaato",
       "owner_full": "Smaato",
@@ -10725,6 +15085,20 @@
       ]
     },
     {
+      "domain": "somethingawful.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Violence/gore; custom block."
+    },
+    {
       "domain": "sonic-us.supersonicads.com",
       "owner": "ironSource",
       "owner_full": "ironSource Ltd",
@@ -10758,6 +15132,62 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "spankbang.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "spicevids.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "spicychat.ai",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "spizoo.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "spl.zeotap.com",
@@ -10864,6 +15294,20 @@
         "duckduckgo",
         "exodus"
       ]
+    },
+    {
+      "domain": "stake.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
     },
     {
       "domain": "startappservice.com",
@@ -10976,6 +15420,20 @@
       ]
     },
     {
+      "domain": "staysq.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "storage.googleapis.com",
       "owner": "Google",
       "owner_full": "Google LLC",
@@ -10985,6 +15443,76 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "stormfront.org",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Harmful ideology; custom block."
+    },
+    {
+      "domain": "strangermeetup.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
+      "domain": "stripchat.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sugarlab.ai",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "superporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "supersonic.com",
@@ -11009,6 +15537,34 @@
       ]
     },
     {
+      "domain": "swavibe.download",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "sweepsex.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "switchboard.mixpanel.com",
       "owner": "MixPanel",
       "owner_full": "MixPanel",
@@ -11020,6 +15576,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "sxyprn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "sygic-api.infinario.com",
@@ -11331,6 +15901,20 @@
       ]
     },
     {
+      "domain": "tckcandy.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "tdm.qq.com",
       "owner": "Tencent TDA",
       "owner_full": "Tencent TDA",
@@ -11368,6 +15952,34 @@
       ]
     },
     {
+      "domain": "teamskeet.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "teenmegaworld.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "tele.fm",
       "owner": "Cifrasoft",
       "owner_full": "Cifrasoft",
@@ -11392,6 +16004,76 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "theporndude.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tiava.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tik.porn",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tinder.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
+      "domain": "tinychat.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
     },
     {
       "domain": "tiqcdn.com",
@@ -11456,6 +16138,20 @@
       ]
     },
     {
+      "domain": "tnaflix.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "token.rubiconproject.com",
       "owner": "Magnite",
       "owner_full": "Magnite, Inc.",
@@ -11465,6 +16161,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "toppornsites.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "tpc.googlesyndication.com",
@@ -11557,6 +16267,34 @@
       ]
     },
     {
+      "domain": "tranny.one",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "transvideochat.tv",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "trc-events.taboola.com",
       "owner": "Taboola",
       "owner_full": "Taboola, Inc.",
@@ -11625,6 +16363,62 @@
       ]
     },
     {
+      "domain": "tube8.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tubegalore.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tubepornstars.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "tubev.sex",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "tusdk.com",
       "owner": "Tutucloud",
       "owner_full": "Tutucloud",
@@ -11634,6 +16428,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "twistysnetwork.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "twitter.com",
@@ -11657,6 +16465,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "txxx.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "ua.supersonicads.com",
@@ -11775,6 +16597,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "unibet.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
     },
     {
       "domain": "unityads.unity3d.com",
@@ -12059,6 +16895,20 @@
       ]
     },
     {
+      "domain": "videosz.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "vidstat.taboola.com",
       "owner": "Taboola",
       "owner_full": "Taboola, Inc.",
@@ -12081,6 +16931,104 @@
       ]
     },
     {
+      "domain": "viewgals.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vipwank.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vixen.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vjav.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vrbangers.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vrporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "vrsmash.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "w.inmobi.com",
       "owner": "Inmobi",
       "owner_full": "Inmobi",
@@ -12090,6 +17038,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "wankzvr.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "wap.amap.com",
@@ -12254,6 +17216,20 @@
       ]
     },
     {
+      "domain": "williamhill.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Gambling/betting; custom block."
+    },
+    {
       "domain": "wins.isprog.com",
       "owner": "ironSource",
       "owner_full": "ironSource Ltd",
@@ -12263,6 +17239,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "wireclub.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
     },
     {
       "domain": "wootric.com",
@@ -12551,7 +17541,77 @@
       ]
     },
     {
+      "domain": "xbabe.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xcafe.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xgroovy.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xmoviesforyou.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "xnxx.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xtease.com",
       "owner": "Custom blocklist",
       "owner_full": "Custom blocklist",
       "company": "Custom blocklist",
@@ -12579,6 +17639,76 @@
       "custom_reason": "Adult content; custom block."
     },
     {
+      "domain": "xvideos.red",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xxxbunker.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xxxfollow.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xxxtik.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "y99.in",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
       "domain": "ybp.yahoo.com",
       "owner": "Verizon Media",
       "owner_full": "Verizon Media",
@@ -12588,6 +17718,20 @@
       "sources": [
         "duckduckgo"
       ]
+    },
+    {
+      "domain": "yesporn.vip",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "yieldlab.net.edgekey.net",
@@ -12627,6 +17771,20 @@
       ]
     },
     {
+      "domain": "youjizz.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "youmi.net",
       "owner": "Youmi",
       "owner_full": "Youmi",
@@ -12639,6 +17797,34 @@
     },
     {
       "domain": "youporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "yourdoll.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "youx.xxx",
       "owner": "Custom blocklist",
       "owner_full": "Custom blocklist",
       "company": "Custom blocklist",
@@ -12678,6 +17864,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "yubo.live",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
     },
     {
       "domain": "yuntuapi.amap.com",
@@ -12722,6 +17922,48 @@
       ]
     },
     {
+      "domain": "zbporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "zenra.net",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "zoosk.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Dating app; custom block."
+    },
+    {
       "domain": "zucks.net",
       "owner": "Zucks",
       "owner_full": "Zucks",
@@ -12731,6 +17973,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "zzztube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     }
   ],
   "sdks": [
