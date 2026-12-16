@@ -719,22 +719,45 @@ class MainActivity : Activity() {
 
     private fun showRulesDialog() {
         val allow = RulesStore.allowDomains(this).sorted()
+        val block = RulesStore.blockDomains(this).sorted()
         val bypass = RulesStore.bypassedApps(this).sorted()
         val msg = buildString {
             append("Allowed domains (user):\n")
             append(if (allow.isEmpty()) "(none)" else allow.joinToString("\n"))
+            append("\n\nBlocked domains (user):\n")
+            append(if (block.isEmpty()) "(none)" else block.joinToString("\n"))
             append("\n\nBypassed apps:\n")
             append(if (bypass.isEmpty()) "(none)" else bypass.joinToString("\n"))
-            append("\n\nBlocklist: ${Stats.rules} bundled domains; allowlist exceptions: ${TrackerMatcher.lastAllowCount}")
-            append("\n\nTip: use Fix breakage to allow a blocked domain. Removing an allowed domain here re-enables blocking.")
+            append("\n\nBundled blocklist: ${Stats.rules} domains; built-in allowlist: ${TrackerMatcher.lastAllowCount}")
+            append("\n\nUser block wins over the bundled list and built-in allowlist. Add an apex domain (example.com) to block it and all subdomains. User allow wins over user block.")
         }
         val root = ScrollView(this).apply { setBackgroundColor(getColor(R.color.bg)); addView(TextView(this@MainActivity).apply { text = msg; setPadding(dp(20), dp(16), dp(20), dp(8)); textSize = 12f; typeface = Typeface.MONOSPACE; setTextColor(getColor(R.color.text_primary)) }) }
         android.app.AlertDialog.Builder(android.view.ContextThemeWrapper(this, R.style.ProtectDialog))
-            .setTitle("Rules / allowlist")
+            .setTitle("Rules / allowlist / blocklist")
             .setView(root)
-            .setNeutralButton("Export") { _, _ -> exportRules() }
-            .setNegativeButton("Manage allowlist") { _, _ -> showAllowlistManager() }
+            .setNeutralButton("Manage rules") { _, _ -> showManageRulesMenu() }
             .setPositiveButton("Close", null)
+            .show()
+    }
+
+    private fun showManageRulesMenu() {
+        val items = arrayOf(
+            "Manage allowlist",
+            "Manage blocklist",
+            "Import JSON rules",
+            "Export JSON rules",
+        )
+        android.app.AlertDialog.Builder(android.view.ContextThemeWrapper(this, R.style.ProtectDialog))
+            .setTitle("Manage rules")
+            .setItems(items) { _, which ->
+                when (which) {
+                    0 -> showAllowlistManager()
+                    1 -> showBlocklistManager()
+                    2 -> promptImportRules()
+                    3 -> exportRules()
+                }
+            }
+            .setNegativeButton("Close", null)
             .show()
     }
 
@@ -755,7 +778,27 @@ class MainActivity : Activity() {
                     render()
                 }
             }
-            .setNeutralButton("Import JSON") { _, _ -> promptImportRules() }
+            .setNegativeButton("Close", null)
+            .show()
+    }
+
+    private fun showBlocklistManager() {
+        val block = RulesStore.blockDomains(this).sorted()
+        val options = mutableListOf("Add blocked domain…")
+        options.addAll(block.map { "Remove: $it" })
+        val items = options.toTypedArray()
+        android.app.AlertDialog.Builder(android.view.ContextThemeWrapper(this, R.style.ProtectDialog))
+            .setTitle("Manage blocklist")
+            .setItems(items) { _, which ->
+                if (which == 0) {
+                    promptAddBlockedDomain()
+                } else {
+                    val domain = block[which - 1]
+                    RulesStore.removeBlockDomain(this, domain)
+                    Stats.lastError = "Removed user block for $domain (bundled list applies again)."
+                    render()
+                }
+            }
             .setNegativeButton("Close", null)
             .show()
     }
@@ -768,16 +811,48 @@ class MainActivity : Activity() {
         }
         android.app.AlertDialog.Builder(android.view.ContextThemeWrapper(this, R.style.ProtectDialog))
             .setTitle("Allow domain")
+            .setMessage("Allows this domain and its subdomains, overriding the blocklist. Your allow rule wins over your block rule.")
             .setView(input)
             .setNegativeButton("Cancel", null)
             .setPositiveButton("Allow") { _, _ ->
-                val d = input.text.toString().trim().lowercase()
+                val d = normalizeDomainInput(input.text.toString())
                 if (d.isEmpty()) return@setPositiveButton
+                RulesStore.removeBlockDomain(this, d)
                 RulesStore.addAllowDomain(this, d)
                 Stats.lastError = "Allowed $d (applies to new lookups)."
                 render()
             }
             .show()
+    }
+
+    private fun promptAddBlockedDomain() {
+        val input = android.widget.EditText(this).apply {
+            hint = "example.com"
+            setTextColor(getColor(R.color.text_primary))
+            setHintTextColor(getColor(R.color.text_secondary))
+        }
+        android.app.AlertDialog.Builder(android.view.ContextThemeWrapper(this, R.style.ProtectDialog))
+            .setTitle("Block domain")
+            .setMessage("Blocks this domain and all subdomains on this device. Use the site apex (example.com) to cover www and other subdomains. Your block rule wins over the bundled list and built-in allowlist.")
+            .setView(input)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Block") { _, _ ->
+                val d = normalizeDomainInput(input.text.toString())
+                if (d.isEmpty()) return@setPositiveButton
+                RulesStore.removeAllowDomain(this, d)
+                RulesStore.addBlockDomain(this, d)
+                Stats.lastError = "Blocked $d and its subdomains (applies to new lookups)."
+                render()
+            }
+            .show()
+    }
+
+    private fun normalizeDomainInput(raw: String): String {
+        var h = raw.trim().lowercase()
+        h = h.substringAfter("://", h)
+        h = h.substringBefore('/').substringBefore('?').substringBefore('#')
+        h = h.substringBefore(':')
+        return h.trim().trimEnd('.').removePrefix("*.").removePrefix(".")
     }
 
     private fun exportRules() {

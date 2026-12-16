@@ -14,8 +14,10 @@ This repository currently contains:
 |---|---|
 | [`docs/RESEARCH.md`](docs/RESEARCH.md) | The tracker landscape, consent evidence, existing blockers, technical deep dive, Play policy, licensing |
 | [`docs/PLAN.md`](docs/PLAN.md) | Product scope, UX, architecture, data model, blocklist pipeline, roadmap, risks |
+| [`docs/MANUAL-RULES.md`](docs/MANUAL-RULES.md) | How to add block/allow domains in the app or in the bundled lists |
+| [`docs/YOUTUBE-ADS.md`](docs/YOUTUBE-ADS.md) | How YouTube delivers in-video and feed ads, and why a DNS filter cannot remove them |
 | [`tools/build_tracker_catalog.py`](tools/build_tracker_catalog.py) | Merges DuckDuckGo + Exodus datasets into a normalized catalog |
-| [`data/`](data/) | Generated catalog, 922-domain blocklist, SDK inventory, stats |
+| [`data/`](data/) | Generated catalog, 911-domain blocklist, SDK inventory, stats |
 | [`prototype/`](prototype/) | A small, buildable Android spike that blocks tracker DNS locally |
 
 ---
@@ -29,9 +31,11 @@ This repository currently contains:
 - DuckDuckGo found hidden trackers in **96%** of popular free Android apps, with
   **87%** sending data to Google and **68%** to Facebook.
 - The Exodus ETIP export contains **715 tracker entries** today (**432** flagged in
-  Exodus); our merged catalog covers **987 tracker domains**, **915** of which are
-  blockable (**71** ignored; major platform/service apexes such as `google.com`/
-  `facebook.com` are never whole-domain blocked).
+  Exodus); our merged catalog covers **987 tracker domains**, **911** of which are
+  blockable (**68** ignored; major platform/service apexes such as `google.com`/
+  `facebook.com` are never whole-domain blocked). Content hosts such as
+  `www.facebook.com` and `www.instagram.com` are allowlisted, while tracker
+  endpoints such as `connect.facebook.net` remain blocked.
 - Android has no system-wide App Tracking Transparency. A local VPN is the only
   no-root way to see and block other apps' traffic.
 
@@ -64,9 +68,10 @@ app and watch events appear. To test blocking directly:
 adb shell ping -c 1 doubleclick.net     # may be blocked / unresolved
 ```
 
-> **Spike limitations:** DNS only. Apps using DNS-over-HTTPS, hardcoded IPs, QUIC, or
-> a private DNS server can bypass it. It has no per-app controls, no boot receiver,
-> and no blocklist updates. The production design is in [`docs/PLAN.md`](docs/PLAN.md).
+> **Limitations:** DNS only. Apps using DNS-over-HTTPS, hardcoded IPs, QUIC, or a
+> private DNS server can bypass it. It cannot remove YouTube in-stream/feed ads
+> (see [`docs/YOUTUBE-ADS.md`](docs/YOUTUBE-ADS.md)) and cannot inspect HTTPS
+> content. The production design is in [`docs/PLAN.md`](docs/PLAN.md).
 
 Regenerate:
 
@@ -74,7 +79,12 @@ Regenerate:
 python3 tools/build_tracker_catalog.py
 # offline:
 python3 tools/build_tracker_catalog.py --offline
+# list developer-curated custom blocks (CUSTOM_BLOCKLIST):
+python3 tools/build_tracker_catalog.py --list-custom-blocks
 ```
+
+Add custom default-blocked sites to `CUSTOM_BLOCKLIST` in
+`tools/build_tracker_catalog.py` (see [`docs/MANUAL-RULES.md`](docs/MANUAL-RULES.md)).
 
 Outputs:
 

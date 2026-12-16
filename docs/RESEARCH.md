@@ -132,7 +132,7 @@ scanned sample on that page, not of all Play apps):
 
 **Our merged dataset** (DuckDuckGo app blocklist + Exodus ETIP, 7 Dec 2026):
 
-- **987 unique tracker domains** after normalisation (922 marked block, 65 marked
+- **987 unique tracker domains** after normalisation (911 marked block, 68 marked
   ignore for breakage).
 - **715 tracker entries** (**432** flagged in Exodus), **308 with network
   signatures**, **745 signature patterns**.
@@ -159,8 +159,8 @@ exports into a normalised catalogue (see `data/stats.json`):
 - **DuckDuckGo**: 337 tracker domains, 128 entities, 311 package-name mappings.
 - **Exodus ETIP**: 715 tracker entries, 432 marked "in Exodus", 308 with network
   signatures.
-- **Merged**: **987 unique domains** (**915** blockable, **71** ignored/default-allow,
-  **14** platform allowlist exceptions, **51** never-block platform apexes),
+- **Merged**: **987 unique domains** (**911** blockable, **68** ignored/default-allow,
+  **29** platform allowlist exceptions, **54** never-block platform apexes),
   **715 SDK entries**.
 - **By category** (Exodus): 293 Analytics, 219 Advertisement, 93 Location, 86
   Profiling, 43 Identification, 28 Crash reporting.

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T14:31:09+00:00",
+    "generated_at": "2026-12-16T08:22:30+00:00",
     "sources": {
       "duckduckgo": {
         "url": "https://raw.githubusercontent.com/duckduckgo/tracker-blocklists/main/app/android-tds.json",
@@ -18,15 +18,17 @@
       }
     },
     "merged": {
-      "unique_domains": 987,
-      "blocked_domains": 914,
-      "ignored_domains": 70,
-      "allowlisted_domains": 18,
+      "unique_domains": 993,
+      "blocked_domains": 917,
+      "ignored_domains": 68,
+      "allowlisted_domains": 29,
       "never_block_domains": 54,
+      "custom_blocked_domains": 6,
       "unique_sdks": 715,
       "domain_sources": {
         "duckduckgo": 337,
-        "exodus": 689
+        "exodus": 689,
+        "custom": 6
       },
       "categories": {
         "Analytics": 293,
@@ -327,6 +329,14 @@
         "reason": "Apple ID sign-in endpoint."
       },
       {
+        "domain": "cdninstagram.com",
+        "reason": "Instagram content CDN (photos/video); not a tracker-only domain."
+      },
+      {
+        "domain": "fbcdn.net",
+        "reason": "Meta content CDN (photos/video); not a tracker-only domain."
+      },
+      {
         "domain": "fcm.googleapis.com",
         "reason": "FCM HTTP v1 API endpoint"
       },
@@ -339,6 +349,10 @@
         "reason": "Firebase Installations, used to scope FCM tokens"
       },
       {
+        "domain": "googlevideo.com",
+        "reason": "YouTube media CDN (content and in-stream ads share this host); blocking breaks playback."
+      },
+      {
         "domain": "login.live.com",
         "reason": "Microsoft account sign-in endpoint."
       },
@@ -347,12 +361,44 @@
         "reason": "Microsoft account/Azure AD sign-in endpoint."
       },
       {
+        "domain": "m.facebook.com",
+        "reason": "Facebook mobile web content host; not a tracker-only endpoint."
+      },
+      {
+        "domain": "m.youtube.com",
+        "reason": "YouTube mobile web content host; blocking breaks the app."
+      },
+      {
         "domain": "mtalk.google.com",
         "reason": "Firebase Cloud Messaging MCS socket; push notifications use TCP 5228-5230 to this host"
       },
       {
         "domain": "mtalk4.google.com",
         "reason": "FCM MCS alternate host"
+      },
+      {
+        "domain": "web.facebook.com",
+        "reason": "Facebook web app content host; not a tracker-only endpoint."
+      },
+      {
+        "domain": "www.facebook.com",
+        "reason": "Facebook web/app content host; tracker endpoint connect.facebook.net stays blocked."
+      },
+      {
+        "domain": "www.instagram.com",
+        "reason": "Instagram web/app content host; Meta tracker endpoints are separate hosts."
+      },
+      {
+        "domain": "www.youtube.com",
+        "reason": "YouTube web/app content host; blocking breaks the app."
+      },
+      {
+        "domain": "youtubei.googleapis.com",
+        "reason": "YouTube player/API host; blocking breaks playback and feeds."
+      },
+      {
+        "domain": "ytimg.com",
+        "reason": "YouTube thumbnails/static media; blocking breaks the UI."
       }
     ],
     "never_block": [
@@ -571,6 +617,32 @@
       {
         "domain": "zoom.us",
         "reason": "Communications platform."
+      }
+    ],
+    "custom_blocklist": [
+      {
+        "domain": "brazzers.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "pornhub.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "redtube.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "xnxx.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "xvideos.com",
+        "reason": "Adult content; custom block."
+      },
+      {
+        "domain": "youporn.com",
+        "reason": "Adult content; custom block."
       }
     ]
   },
@@ -3631,6 +3703,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "brazzers.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "btlr.sharethrough.com",
@@ -7624,11 +7710,12 @@
       "owner": "Facebook",
       "owner_full": "Facebook, Inc.",
       "company": "Meta",
-      "action": "ignore",
+      "action": "allow",
       "categories": [],
       "sources": [
         "duckduckgo"
-      ]
+      ],
+      "exempt_reason": "Facebook mobile web content host; not a tracker-only endpoint."
     },
     {
       "domain": "m.talkingdata.com",
@@ -9112,6 +9199,20 @@
       ]
     },
     {
+      "domain": "pornhub.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
       "domain": "prebid-server.rubiconproject.com",
       "owner": "Magnite",
       "owner_full": "Magnite, Inc.",
@@ -9524,6 +9625,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "redtube.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "register.appsflyer.com",
@@ -12020,11 +12135,12 @@
       "owner": "Facebook",
       "owner_full": "Facebook, Inc.",
       "company": "Meta",
-      "action": "block",
+      "action": "allow",
       "categories": [],
       "sources": [
         "duckduckgo"
-      ]
+      ],
+      "exempt_reason": "Facebook web app content host; not a tracker-only endpoint."
     },
     {
       "domain": "weborama.fr",
@@ -12250,11 +12366,12 @@
       "owner": "Facebook",
       "owner_full": "Facebook, Inc.",
       "company": "Meta",
-      "action": "block",
+      "action": "allow",
       "categories": [],
       "sources": [
         "duckduckgo"
-      ]
+      ],
+      "exempt_reason": "Facebook web/app content host; tracker endpoint connect.facebook.net stays blocked."
     },
     {
       "domain": "www.google-analytics.com",
@@ -12355,11 +12472,12 @@
       "owner": "Facebook",
       "owner_full": "Facebook, Inc.",
       "company": "Meta",
-      "action": "block",
+      "action": "allow",
       "categories": [],
       "sources": [
         "duckduckgo"
-      ]
+      ],
+      "exempt_reason": "Instagram web/app content host; Meta tracker endpoints are separate hosts."
     },
     {
       "domain": "www.linkedin.com",
@@ -12388,11 +12506,12 @@
       "owner": "Google",
       "owner_full": "Google LLC",
       "company": "Google",
-      "action": "ignore",
+      "action": "allow",
       "categories": [],
       "sources": [
         "duckduckgo"
-      ]
+      ],
+      "exempt_reason": "YouTube web/app content host; blocking breaks the app."
     },
     {
       "domain": "wzrkt.com",
@@ -12430,6 +12549,34 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "xnxx.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
+    },
+    {
+      "domain": "xvideos.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "ybp.yahoo.com",
@@ -12489,6 +12636,20 @@
       "sources": [
         "exodus"
       ]
+    },
+    {
+      "domain": "youporn.com",
+      "owner": "Custom blocklist",
+      "owner_full": "Custom blocklist",
+      "company": "Custom blocklist",
+      "action": "block",
+      "categories": [
+        "custom"
+      ],
+      "sources": [
+        "custom"
+      ],
+      "custom_reason": "Adult content; custom block."
     },
     {
       "domain": "yt.moatads.com",

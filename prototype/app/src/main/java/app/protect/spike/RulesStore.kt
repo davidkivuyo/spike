@@ -65,7 +65,13 @@ object RulesStore {
         return (0 until arr.length()).mapNotNull { arr.optString(it, null) }
     }
 
-    private fun norm(host: String): String = host.lowercase().trim().trimEnd('.').removePrefix("*.")
+    private fun norm(host: String): String {
+        var h = host.trim().lowercase()
+        h = h.substringAfter("://", h)
+        h = h.substringBefore('/').substringBefore('?').substringBefore('#')
+        h = h.substringBefore(':')
+        return h.trim().trimEnd('.').removePrefix("*.").removePrefix(".")
+    }
 
     private fun prefs(context: Context) = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
